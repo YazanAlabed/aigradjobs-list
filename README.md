@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**1726 active listings · 167 first seen in the past 24h · 141 remote listings**
-Last refreshed: 2026-11-28 16:52 UTC.
+**1791 active listings · 109 first seen in the past 24h · 153 remote listings**
+Last refreshed: 2026-11-29 04:20 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,11 +11,77 @@ Last refreshed: 2026-11-28 16:52 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Lendable | 🆕 Credit Analyst Intern (Jan 2027) | London · Hybrid | £48,000 (per annum) | [View & apply](https://aigradjobs.com/jobs/lendable-credit-analyst-intern-jan-2027-eabb1e2a-86c/) |
+| Lendable | 🆕 Summer Intern 2027 | London · Hybrid | £50,000 (per annum) | [View & apply](https://aigradjobs.com/jobs/lendable-summer-intern-2027-e001dc0b-6e0/) |
+| Lendable | 🆕 Credit Analyst Intern (June 2027) | London · Hybrid | £50,000 (per annum) | [View & apply](https://aigradjobs.com/jobs/lendable-credit-analyst-intern-june-2027-a2214edc-39e/) |
+| Graphcore | 🆕 Cloud Platform Summer Intern 2027 | Bristol, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/graphcore-cloud-platform-summer-intern-2027-8894965002/) |
+| Graphcore | 🆕 UX Design Summer Intern 2027 | Bristol, UK | £2500 per month | [View & apply](https://aigradjobs.com/jobs/graphcore-ux-design-summer-intern-2027-8894797002/) |
+| Graphcore | 🆕 Firmware Summer Intern 2027 | Bristol, UK | £2500 per month | [View & apply](https://aigradjobs.com/jobs/graphcore-firmware-summer-intern-2027-8894770002/) |
+| Graphcore | 🆕 Hardware Summer Intern 2027 | Bristol, UK | £2500 per month | [View & apply](https://aigradjobs.com/jobs/graphcore-hardware-summer-intern-2027-8894753002/) |
+| Graphcore | 🆕 Graduate Software Engineer, System Software QA 2027 | Bristol, UK; Cambridge, UK | £45,000 per annum | [View & apply](https://aigradjobs.com/jobs/graphcore-graduate-software-engineer-system-software-qa-2027-8894574002/) |
+| Graphcore | 🆕 Graduate Software Engineer, Frameworks 2027 | Bristol, UK | £45,000 per annum | [View & apply](https://aigradjobs.com/jobs/graphcore-graduate-software-engineer-frameworks-2027-8894466002/) |
+| Graphcore | 🆕 Software Engineering Summer Intern, Drivers and Utilities 2027 | Bristol, UK | £2500 per month | [View & apply](https://aigradjobs.com/jobs/graphcore-software-engineering-summer-intern-drivers-and-utilities-202-8894376002/) |
+| Graphcore | 🆕 Manufacturing Operations Summer Intern 2027 | Bristol, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/graphcore-manufacturing-operations-summer-intern-2027-8894375002/) |
+| Graphcore | 🆕 Manufacturing Operations (Product Test) Summer Intern 2027 | Bristol, UK | £2500 per month | [View & apply](https://aigradjobs.com/jobs/graphcore-manufacturing-operations-product-test-summer-intern-2027-8894363002/) |
+| Graphcore | 🆕 Graduate Hardware Engineer 2027 | Bristol, UK | £45,000 per annum | [View & apply](https://aigradjobs.com/jobs/graphcore-graduate-hardware-engineer-2027-8894149002/) |
+| Graphcore | 🆕 Graduate Software Engineer, Analysis Tools 2027 | Bristol, UK | £45,000 per annum | [View & apply](https://aigradjobs.com/jobs/graphcore-graduate-software-engineer-analysis-tools-2027-8894145002/) |
+| Graphcore | 🆕 Graduate Infrastructure Solutions Engineer 2027 | Bristol, UK | £45,000 per annum | [View & apply](https://aigradjobs.com/jobs/graphcore-graduate-infrastructure-solutions-engineer-2027-8894042002/) |
+| Graphcore | 🆕 Silicon Summer Intern 2027 | Bristol, UK; Cambridge, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/graphcore-silicon-summer-intern-2027-8879329002/) |
+| Graphcore | 🆕 Knowledge Management and Training Project Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/graphcore-knowledge-management-and-training-project-intern-8857642002/) |
+| Graphcore | 🆕 Graduate Silicon Engineer 2027 | Bristol, UK; Cambridge, UK | £45,000 per annum | [View & apply](https://aigradjobs.com/jobs/graphcore-graduate-silicon-engineer-2027-8843258002/) |
+| European-Dynamics | 🆕 Junior AI/ML Engineer - Python Developer | Thessaloniki, Central Macedonia, Greece · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/european-dynamics-junior-ai-ml-engineer-python-developer-D53EAA65D5/) |
+| European-Dynamics | 🆕 Junior Python Developer | Athens, Attica, Greece · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/european-dynamics-junior-python-developer-13BD4F0D41/) |
+| Grvty | 🆕 2027 Intern &#38; New Graduate Pipeline Opportunity | McLean, Virginia, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grvty-2027-intern-new-graduate-pipeline-opportunity-4404766009/) |
+| Igh | 🆕 Junior AI consultant | Utrecht, Utrecht, Nederland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/igh-junior-ai-consultant-2666308/) |
+| Igh | 🆕 Junior Data Engineer | Utrecht, Utrecht, Nederland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/igh-junior-data-engineer-2079261/) |
+| Pivotal | 🆕 Computer Vision Engineer – Autonomy &#38; Perception | Palo Alto, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/pivotal-computer-vision-engineer-autonomy-perception-9fe618b9-cf8/) |
+| Leoni1 | 🆕 Industrial AI Engineering Trainee | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/leoni1-industrial-ai-engineering-trainee-744000154878/) |
+| Gotogroup | 🆕 Data Scientist Intern | Jakarta | Not disclosed | [View & apply](https://aigradjobs.com/jobs/gotogroup-data-scientist-intern-816f2d4c-5ff/) |
+| Metyisag | 🆕 Data &#38; Analytics Intern - January 2027 | Barcelona, Catalunya &#91;Cataluña&#93;, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metyisag-data-analytics-intern-january-2027-2803979/) |
+| Metyisag | 🆕 Data &#38; Analytics Intern - January 2027 | Madrid, Comunidad de Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metyisag-data-analytics-intern-january-2027-2800088/) |
+| Metyisag | 🆕 AI Solutions Engineering Analyst | Porto, Porto, Portugal | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metyisag-ai-solutions-engineering-analyst-2741343/) |
+| Metyisag | 🆕 AI Solutions Engineering Analyst | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metyisag-ai-solutions-engineering-analyst-2740064/) |
+| Metyisag | 🆕 Data Engineering Intern | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metyisag-data-engineering-intern-1838645/) |
+| Metyisag | 🆕 Business Intelligence Intern | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metyisag-business-intelligence-intern-1787196/) |
+| Scoutmotors | 🆕 Intern, Production | Blythewood, South Carolina, United States | $18 per hour | [View & apply](https://aigradjobs.com/jobs/scoutmotors-intern-production-5287139007/) |
+| Scoutmotors | 🆕 Intern, Digital Products | Charlotte, North Carolina, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scoutmotors-intern-digital-products-5287137007/) |
+| Scoutmotors | 🆕 Intern, Quality | Novi, Michigan, United States | $25 per hour | [View & apply](https://aigradjobs.com/jobs/scoutmotors-intern-quality-5287129007/) |
+| Scoutmotors | 🆕 Intern, Administration - Business Transformation | Charlotte, NC | $20 per hour | [View & apply](https://aigradjobs.com/jobs/scoutmotors-intern-administration-business-transformation-5287128007/) |
+| Scoutmotors | 🆕 Intern, IT | Charlotte, North Carolina, United States | $25 per hour | [View & apply](https://aigradjobs.com/jobs/scoutmotors-intern-it-5287122007/) |
+| Cermaticom | 🆕 Data Scientist - Risk Analytics &#38; Modelling | Jakarta, Jakarta, Indonesia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cermaticom-data-scientist-risk-analytics-modelling-744000154953/) |
+| Spoton | 🆕 Software Support Expert I &#124; Pod 2&#38;5 | Mexico City, Mexico City, Mexico | $19,800.00 MXN | [View & apply](https://aigradjobs.com/jobs/spoton-software-support-expert-i-pod-2-5-f0be08de-b47/) |
+| Spoton | 🆕 Software Support Expert I &#124; P1 &#38; 4 | Mexico City, Mexico City, Mexico | $19,800.00 MXN | [View & apply](https://aigradjobs.com/jobs/spoton-software-support-expert-i-p1-4-7d80e40c-9b1/) |
+| Max-Accelerate | 🆕 Salesforce AI &#38; Automation Associate | Edinburgh, Scotland, United Kingdom · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/max-accelerate-salesforce-ai-automation-associate-31AC30204C/) |
+| Flexport | 🆕 Software Engineer Ⅰ | Shenzhen, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/flexport-software-engineer-7978696/) |
+| Cloudsek | 🆕 Customer Threat Advisor - Intern (Offensive) | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cloudsek-customer-threat-advisor-intern-offensive-6272366004/) |
+| Cloudsek | 🆕 SDE Intern - Frontend | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cloudsek-sde-intern-frontend-6200261004/) |
+| Llnl | 🆕 Computing Undergraduate Student Intern: DevOps Internship Program - Summer 2027 | Livermore, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/llnl-computing-undergraduate-student-intern-devops-internship-pro-374399001698/) |
+| Abbvie | 🆕 Associate Data Scientist II – Early Discovery Science | North Chicago, IL, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/abbvie-associate-data-scientist-ii-early-discovery-science-374399001706/) |
+| Atwellgroup | 🆕 Civil Engineer - Land Development | Fort Worth, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/atwellgroup-civil-engineer-land-development-5278502007/) |
+| Atwellgroup | 🆕 Civil Engineer - Land Development | Tampa, Florida, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/atwellgroup-civil-engineer-land-development-5264590007/) |
+| Atwellgroup | 🆕 Civil Engineer - Land Development | Lincolnshire, Illinois, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/atwellgroup-civil-engineer-land-development-5261164007/) |
+| Mendix | 🆕 Junior Front-end Developer | Rotterdam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mendix-junior-front-end-developer-f3e656f5-cb4/) |
+| Mendix | 🆕 Enterprise AI Engineer - EMEA - Intelligence Center X | Rotterdam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mendix-enterprise-ai-engineer-emea-intelligence-center-x-3be1cbcf-1ab/) |
+| Miratech1 | 🆕 Copilot AI Trainee | Poznań, , Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/miratech1-copilot-ai-trainee-744000163531/) |
+| Miratech1 | 🆕 Copilot AI Trainee | Wrocław, , Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/miratech1-copilot-ai-trainee-744000163531/) |
+| Miratech1 | 🆕 Copilot AI Trainee | Lodz, , Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/miratech1-copilot-ai-trainee-744000163531/) |
+| Miratech1 | 🆕 Copilot AI Trainee | Warsaw, , Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/miratech1-copilot-ai-trainee-744000163530/) |
+| Miratech1 | 🆕 Copilot AI Trainee | Krakow, , Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/miratech1-copilot-ai-trainee-744000163530/) |
+| Miratech1 | 🆕 MS Copilot AI Trainee | Poland, , Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/miratech1-ms-copilot-ai-trainee-744000163489/) |
+| Wpp | 🆕 Junior Forward Deployed Engineer (Agentic &#38; Eco-System) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wpp-junior-forward-deployed-engineer-agentic-eco-system-8788672002/) |
+| Customssupport | 🆕 Customs AI Integration &#38; Automation Engineer (Spain) | Remote job · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/customssupport-customs-ai-integration-automation-engineer-spain-2716773/) |
+| Customssupport | 🆕 Customs AI Integration &#38; Automation Engineer (Poland) | Remote job · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/customssupport-customs-ai-integration-automation-engineer-poland-2716504/) |
+| Customssupport | 🆕 Customs AI Integration &#38; Automation Engineer (France) | Remote job · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/customssupport-customs-ai-integration-automation-engineer-france-2716487/) |
+| Plus-2 | 🆕 Software Engineer - Data | Santa Clara, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/plus-2-software-engineer-data-083142f4-70e/) |
+| Profound | 🆕 Support Engineer | New York, New York | Not disclosed | [View & apply](https://aigradjobs.com/jobs/profound-support-engineer-66ff240e-313/) |
 | Fiducial | 🆕 Internship - 3D Graphics for Robotics | Delft · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fiducial-internship-3d-graphics-for-robotics-ba8ac2b8-c70/) |
 | Icapitalnetwork | 🆕 SI and Annuities - Summer 2027 Intern | New York, New York, United States | $55.00 per hour + relocation stipend and transportation stipend | [View & apply](https://aigradjobs.com/jobs/icapitalnetwork-si-and-annuities-summer-2027-intern-8958714002/) |
 | Icapitalnetwork | 🆕 Investment Strategy - Summer 2027 Intern | New York, New York, United States | $43.50 per hour + relocation stipend and transportation stipend | [View & apply](https://aigradjobs.com/jobs/icapitalnetwork-investment-strategy-summer-2027-intern-8958529002/) |
 | Icapitalnetwork | 🆕 Investor Relations - Summer 2027 Intern | New York, New York, United States | $43.50 per hour + relocation stipend and transportation stipend | [View & apply](https://aigradjobs.com/jobs/icapitalnetwork-investor-relations-summer-2027-intern-8938467002/) |
 | Icapitalnetwork | 🆕 Risk Services - Summer 2027 Intern | New York, New York, United States | $43.50 per hour + relocation stipend and transportation stipend | [View & apply](https://aigradjobs.com/jobs/icapitalnetwork-risk-services-summer-2027-intern-8938447002/) |
+| Altentechnologyusa | 🆕 Fleet Support Engineer - Thermal Systems | Foster City, CA | $100K - $115K | [View & apply](https://aigradjobs.com/jobs/altentechnologyusa-fleet-support-engineer-thermal-systems-5309885007/) |
+| Altentechnologyusa | 🆕 Embedded Software Engineer | Newark, New Jersey, United States | $105-115k | [View & apply](https://aigradjobs.com/jobs/altentechnologyusa-embedded-software-engineer-5273967007/) |
+| Altentechnologyusa | 🆕 Design &#38; Release Engineer | Auburn Hills, Michigan, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/altentechnologyusa-design-release-engineer-5265095007/) |
 | Laborup | 🆕 Manufacturing Engineer | Vonore, Tennessee, United States | $75,000–$92,000 / yr | [View & apply](https://aigradjobs.com/jobs/laborup-manufacturing-engineer-BFDBA3F912/) |
 | Fanaticscollectibles | 🆕 Summer 2027 Internship - Product Management Intern, Card Tech | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fanaticscollectibles-summer-2027-internship-product-management-intern-card-tech-4519886009/) |
 | Fanaticscollectibles | 🆕 Summer 2027 Intern - User Acquisition Intern - Fanatics Collect | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fanaticscollectibles-summer-2027-intern-user-acquisition-intern-fanatics-collect-4515611009/) |
@@ -54,113 +120,47 @@ Last refreshed: 2026-11-28 16:52 UTC.
 | Clera | 🆕 Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-518d02ee-ee3/) |
 | Clera | 🆕 Founding AI / Backend Engineer | New York · Remote | $180K | [View & apply](https://aigradjobs.com/jobs/clera-founding-ai-backend-engineer-07a04ecf-0fb/) |
 | Parallel | 🆕 Early Career Software Engineer, Developer Experience | San Francisco | $150K – $300K | [View & apply](https://aigradjobs.com/jobs/parallel-early-career-software-engineer-developer-experience-8b4ff118-444/) |
-| K2Spacecorporation | 🆕 Solar Equipment Engineer | Los Angeles, CA | $110,000 - $160,000 | [View & apply](https://aigradjobs.com/jobs/k2spacecorporation-solar-equipment-engineer-5466539008/) |
-| K2Spacecorporation | 🆕 Tooling Engineer | Los Angeles, CA | $90,000 - $140,000 | [View & apply](https://aigradjobs.com/jobs/k2spacecorporation-tooling-engineer-5031528008/) |
-| K2Spacecorporation | 🆕 Satellite Mechanical Engineer | Los Angeles, CA | $90,000 - $140,000 | [View & apply](https://aigradjobs.com/jobs/k2spacecorporation-satellite-mechanical-engineer-5020126008/) |
-| Experian | 🆕 Software Engineering Intern | Cyberjaya, Selangor, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-software-engineering-intern-744000161988/) |
-| Experian | 🆕 Machine Learning Engineer | Sofia, , Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-machine-learning-engineer-744000157039/) |
-| Experian | 🆕 AI Developer Intern | Cyberjaya, Selangor, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-ai-developer-intern-744000156347/) |
-| Experian | 🆕 Junior Software Engineer | Sofia, , Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-junior-software-engineer-744000152622/) |
-| Creativechaos | 🆕 Data Scientist | Pakistan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/creativechaos-data-scientist-83D823412A/) |
-| Everience | 🆕 Junior Application Engineer (m/w/d) | Luxembourg, Luxembourg, Luxembourg | Not disclosed | [View & apply](https://aigradjobs.com/jobs/everience-junior-application-engineer-m-w-d-744000163869/) |
-| Lenskartcareers | 🆕 AI/ML Engineer (DS) | Bengaluru, Karnātaka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lenskartcareers-ai-ml-engineer-ds-2559967/) |
-| Powerdigitalmarketing | 🆕 Analytics Reporting Intern | Remote - Colombia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-analytics-reporting-intern-5306700007/) |
-| Powerdigitalmarketing | 🆕 Creators (UGC) Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-creators-ugc-intern-spring-2027-5096590007/) |
-| Powerdigitalmarketing | 🆕 Social Commerce Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-social-commerce-intern-spring-2027-4694044007/) |
-| Powerdigitalmarketing | 🆕 PPC Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-ppc-intern-spring-2027-4346808007/) |
-| Powerdigitalmarketing | 🆕 Organic Social Media Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-organic-social-media-intern-spring-2027-4346295007/) |
-| Powerdigitalmarketing | 🆕 Paid Social Advertising Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-paid-social-advertising-intern-spring-2027-4346291007/) |
-| Nielseniq | 🆕 Intern - Data Science | Mexico City, CDMX, Mexico | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-intern-data-science-744000163715/) |
-| Nielseniq | 🆕 Associate Data Scientist | Pune, MH, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-associate-data-scientist-744000163147/) |
-| Nielseniq | 🆕 AI &#38; Automation Analyst | Kuala Lumpur Eco City, , Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-ai-automation-analyst-744000161721/) |
-| Nielseniq | 🆕 NIQ Early Career Program: Data and Client Operations Intern (German and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-g-744000161496/) |
-| Nielseniq | 🆕 NIQ Early Career Program: Data and Client Operations Intern (Italian and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-i-744000159096/) |
-| Nielseniq | 🆕 NIQ Early Career Program: Data and Client Operations Intern (French and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-f-744000159096/) |
-| Nielseniq | 🆕 NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-s-744000159095/) |
-| Voodoo | 🆕 Social &#38; Creative Intern - Paper.io 2 | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/voodoo-social-creative-intern-paper-io-2-4ddbc278-894/) |
-| Konecranes | 🆕 Junior Software Engineer | Doncaster, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/konecranes-junior-software-engineer-744000163697/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - Client Software Engineer (Market Data) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-client-software-engineer-market-data-EA926D35D8/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - Mobile Engineer (Market Data) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-mobile-engineer-market-data-D4EAA36B1B/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - SRE Engineer (System Operation and Maintenance Focus) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-sre-engineer-system-operation-and-maint-D0C31BDA5B/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - Backend Engineer (Financial Securities System R&#38;D Focus) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-backend-engineer-financial-securities-s-AFC271F7AE/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - Intelligent R&#38;D and Operations Platform Engineer | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-intelligent-r-d-and-operations-platform-ABE5F33679/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - Algorithm Engineer (Financial Securities Algorithm R&#38;D Fo | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-algorithm-engineer-financial-securities-A947A0EEA6/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - System Testing Engineer (Financial Securities System Test | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-system-testing-engineer-financial-secur-98150338D9/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - Backend Engineer (Market Data) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-backend-engineer-market-data-5840F6A350/) |
-| Moomoo | 🆕 2027 Fresh Grad Hire - AI Algorithm Engineer | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-ai-algorithm-engineer-10A30F877D/) |
-| Baseten | 🆕 Cloud Platform Engineer | San Francisco · Hybrid | $165K – $330K | [View & apply](https://aigradjobs.com/jobs/baseten-cloud-platform-engineer-916e9d62-492/) |
-| Baseten | 🆕 Forward Deployed Engineer | San Francisco · Hybrid | $165K – $330K | [View & apply](https://aigradjobs.com/jobs/baseten-forward-deployed-engineer-84c1801c-1a6/) |
-| Grab | 🆕 Intern, People Scientist (Research) | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-intern-people-scientist-research-744000163809/) |
-| Grab | 🆕 Intern &#91;GIP&#93; - Research &#38; Data Analytics | Jakarta, , Indonesia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-intern-gip-research-data-analytics-744000163097/) |
-| Grab | 🆕 Data Scientist (Analytics), Financial Services - Lending | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-data-scientist-analytics-financial-services-lending-744000162688/) |
-| Grab | 🆕 Data Scientist (Analytics), Financial Services - Payments | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-data-scientist-analytics-financial-services-payments-744000162688/) |
-| Grab | 🆕 Intern, Software Engineer - Backend | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-intern-software-engineer-backend-744000155671/) |
-| Langchain | 🆕 Deployed Engineer (Early Career- SF) | San Francisco, CA | $160K – $185K | [View & apply](https://aigradjobs.com/jobs/langchain-deployed-engineer-early-career-sf-0f35c8e1-931/) |
-| Sezzle | 🆕 Fraud Operations Intern | Türkiye | $800 USD gross monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-8198862003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Practicante de Prevención de Fraude) | Colombia | $2.800.000 COP mensuales | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-practicante-de-prevenci-n-de-fraude-8196559003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Practicante de Prevención de Fraude) | Chile | $800 USD brutos mensuales | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-practicante-de-prevenci-n-de-fraude-8195987003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Estágio em Prevenção a Fraudes) | Brazil | $800 USD gross monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-est-gio-em-preven-o-a-fraudes-8195974003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Practicante de Prevención de Fraude) | Argentina | $800 USD brutos mensuales | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-practicante-de-prevenci-n-de-fraude-8195970003/) |
-| Sezzle | 🆕 Graphic Design Intern | Mexico | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-graphic-design-intern-8195952003/) |
-| Sezzle | 🆕 Graphic Design Intern | Brazil | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-graphic-design-intern-8195951003/) |
-| Sezzle | 🆕 Graphic Design: Video Editing Intern | Peru | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-graphic-design-video-editing-intern-8040761003/) |
-| Sezzle | 🆕 Multi Media Design Intern | Peru | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-multi-media-design-intern-8040759003/) |
-| Sezzle | 🆕 Risk &#38; Disputes Intern | Peru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-risk-disputes-intern-8040748003/) |
-| Sezzle | 🆕 Fraud &#38; Disputes Intern | Peru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-disputes-intern-8040739003/) |
-| Sezzle | 🆕 Chargeback Operations Intern | Peru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-chargeback-operations-intern-8040733003/) |
-| Sezzle | 🆕 Graphic Design Intern | Peru | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-graphic-design-intern-8040652003/) |
-| Sezzle | 🆕 Payroll &#38; Benefits Intern (Practicante de Nómina y Compensación) | Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-payroll-benefits-intern-practicante-de-n-mina-y-compensaci-n-8039614003/) |
-| Sezzle | 🆕 Product Operations Intern, Rewards | Peru | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-operations-intern-rewards-8012085003/) |
-| Sezzle | 🆕 Product Operations Intern, Rewards | Chile, Remote | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-operations-intern-rewards-8012084003/) |
-| Sezzle | 🆕 Product Operations Intern, Rewards | Mexico, Remote | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-operations-intern-rewards-8012083003/) |
-| Sezzle | 🆕 Product Operations Intern, Rewards | Argentina, Remote | $800 USD monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-operations-intern-rewards-8012082003/) |
-| Sezzle | 🆕 Product Operations Intern, Rewards | Brazil, Remote | $800 USD monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-operations-intern-rewards-8012081003/) |
-| Sezzle | 🆕 Fraud &#38; Disputes Intern | Mexico | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-disputes-intern-8012024003/) |
-| Sezzle | 🆕 Risk &#38; Disputes Intern | Mexico | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-risk-disputes-intern-8012023003/) |
-| Sezzle | 🆕 Chargeback Operations Intern | Mexico | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-chargeback-operations-intern-8012021003/) |
-| Sezzle | 🆕 Fraud &#38; Disputes Intern | Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-disputes-intern-8012020003/) |
-| Sezzle | 🆕 Risk &#38; Disputes Intern | Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-risk-disputes-intern-8012019003/) |
-| Sezzle | 🆕 Risk &#38; Disputes Intern | Argentina | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-risk-disputes-intern-8012016003/) |
-| Sezzle | 🆕 Fraud &#38; Disputes Intern | Argentina | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-disputes-intern-8012014003/) |
-| Sezzle | 🆕 Chargeback Operations Intern | Argentina | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-chargeback-operations-intern-8011711003/) |
-| Sezzle | 🆕 Risk &#38; Disputes Intern | Brazil | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-risk-disputes-intern-8011669003/) |
-| Sezzle | 🆕 Fraud &#38; Disputes Intern | Brazil | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-disputes-intern-8011532003/) |
-| Sezzle | 🆕 Chargeback Operations Intern | Brazil | $800 USD monthly as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-chargeback-operations-intern-8011477003/) |
-| Sezzle | 🆕 Product Operations Intern, Rewards | Colombia, Remote | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-operations-intern-rewards-8010514003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Practicante de Prevención de Fraude) | Mexico | $800 USD brutos mensuales | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-practicante-de-prevenci-n-de-fraude-8009621003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Practicante de Prevención de Fraude) | Peru | $800 USD brutos mensuales | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-practicante-de-prevenci-n-de-fraude-8009616003/) |
-| Sezzle | 🆕 Product Management Intern | Argentina, Remote | $800 USD Gross as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-management-intern-8004009003/) |
-| Sezzle | 🆕 Product Management Intern | Mexico, Remote | $800 USD Gross as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-management-intern-8003977003/) |
-| Sezzle | 🆕 Product Management Intern | Brazil, Remote | $800 USD Gross as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-management-intern-8003948003/) |
-| Sezzle | 🆕 Graphic Design Intern | Bogota, Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-graphic-design-intern-8003784003/) |
-| Sezzle | 🆕 Junior Software Engineer with Accounting Experience (Peru) | Peru | $1,500 - $4,000 per month (Gross in USD) | [View & apply](https://aigradjobs.com/jobs/sezzle-junior-software-engineer-with-accounting-experience-peru-8001111003/) |
-| Sezzle | 🆕 Product Data Intern | Peru | $800 USD gross monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-data-intern-8000825003/) |
-| Sezzle | 🆕 Product Management Intern | Peru | $800 USD Gross as an independent contractor | [View & apply](https://aigradjobs.com/jobs/sezzle-product-management-intern-7998740003/) |
-| Sezzle | 🆕 A.I. Engineering Intern | Latin America | $1,000 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-a-i-engineering-intern-7980309003/) |
-| Sezzle | 🆕 A.I. Engineering Intern | Brazil, Remote | $1,000 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-a-i-engineering-intern-7980015003/) |
-| Sezzle | 🆕 A.I. Engineering Intern | Mexico, Remote | $1,000 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-a-i-engineering-intern-7980003003/) |
-| Sezzle | 🆕 A.I. Engineering Intern | Chile, Remote | $1,000 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-a-i-engineering-intern-7979992003/) |
-| Sezzle | 🆕 IT Operations Intern | Peru | $800 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-it-operations-intern-7907182003/) |
-| Sezzle | 🆕 AI Engineering Intern | Peru | $1,000 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-ai-engineering-intern-7906563003/) |
-| Sezzle | 🆕 Software Engineer Intern | Peru | 800 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-software-engineer-intern-7906408003/) |
-| Sezzle | 🆕 A.I. Engineering Intern (Colombia) | Bogota, Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-a-i-engineering-intern-colombia-7750230003/) |
-| Sezzle | 🆕 A.I. Engineering Intern (Remote) | Türkiye, Remote | 1000 USD monthly gross | [View & apply](https://aigradjobs.com/jobs/sezzle-a-i-engineering-intern-remote-7750229003/) |
-| Sezzle | 🆕 Graphic Design - Video Editing Intern | Bogota, Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-graphic-design-video-editing-intern-7739982003/) |
-| Sezzle | 🆕 Product Intern | Bogota, Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-intern-7695762003/) |
-| Sezzle | 🆕 Multi Media Design Intern | Bogota, Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-multi-media-design-intern-7638791003/) |
-| Sezzle | 🆕 Junior Software Engineer with Accounting Experience (Mexico) | Mexico, Remote | $1,500 - $4,000 per month (Gross in USD) | [View & apply](https://aigradjobs.com/jobs/sezzle-junior-software-engineer-with-accounting-experience-mexico-7598107003/) |
-| Sezzle | 🆕 Junior Software Engineer with Accounting Experience (Brazil) | Brazil, Remote | $1,500 - $4,000 per month (Gross in USD) | [View & apply](https://aigradjobs.com/jobs/sezzle-junior-software-engineer-with-accounting-experience-brazil-7541130003/) |
-| Sezzle | 🆕 Product Management Intern | Colombia, Remote | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-management-intern-7537957003/) |
-| Sezzle | 🆕 IT Operations Intern | Bogota, Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-it-operations-intern-7504352003/) |
-| Sezzle | 🆕 Fraud Operations Intern (Practicante de Prevención de Fraude) | Colombia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sezzle-fraud-operations-intern-practicante-de-prevenci-n-de-fraude-7116700003/) |
-| Sezzle | 🆕 Chargeback Operations Intern (Colombia) | Colombia | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-chargeback-operations-intern-colombia-7116327003/) |
-| Sezzle | 🆕 Product Data Intern | Colombia, Remote | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-product-data-intern-6685976003/) |
-| Sezzle | 🆕 Software Engineer Intern | Colombia, Remote | $2.800.000 COP monthly | [View & apply](https://aigradjobs.com/jobs/sezzle-software-engineer-intern-6233081003/) |
-| Rogo | 🆕 Software Engineer: Factory Team | New York City | $200K – $275K | [View & apply](https://aigradjobs.com/jobs/rogo-software-engineer-factory-team-cb7ea008-687/) |
-| Pear-Vc | 🆕 Founding Software Engineer - TruTec | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/pear-vc-founding-software-engineer-trutec-81fc5f20-1fc/) |
-| Tieto2 | 🆕 Junior Software Engineer, C embedded - Tieto Tech Consulting (m/f/d) | Kraków, Lesser Poland Voivodeship, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tieto2-junior-software-engineer-c-embedded-tieto-tech-consulting-m--744000163871/) |
-| Tieto2 | 🆕 Junior Software Developer - Tieto Caretech (m/f/d) | Espoo, , Finland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tieto2-junior-software-developer-tieto-caretech-m-f-d-744000163855/) |
-| M3Usa | 🆕 AI Engineering Intern (Remote) | Fort Washington, PA, United States · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/m3usa-ai-engineering-intern-remote-744000148244/) |
+| K2Spacecorporation | Solar Equipment Engineer | Los Angeles, CA | $110,000 - $160,000 + equity | [View & apply](https://aigradjobs.com/jobs/k2spacecorporation-solar-equipment-engineer-5466539008/) |
+| K2Spacecorporation | Tooling Engineer | Los Angeles, CA | $90,000 - $140,000 + equity | [View & apply](https://aigradjobs.com/jobs/k2spacecorporation-tooling-engineer-5031528008/) |
+| K2Spacecorporation | Satellite Mechanical Engineer | Los Angeles, CA | $90,000 - $140,000 + equity | [View & apply](https://aigradjobs.com/jobs/k2spacecorporation-satellite-mechanical-engineer-5020126008/) |
+| Experian | Software Engineering Intern | Cyberjaya, Selangor, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-software-engineering-intern-744000161988/) |
+| Experian | Machine Learning Engineer | Sofia, , Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-machine-learning-engineer-744000157039/) |
+| Experian | AI Developer Intern | Cyberjaya, Selangor, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-ai-developer-intern-744000156347/) |
+| Experian | Junior Software Engineer | Sofia, , Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/experian-junior-software-engineer-744000152622/) |
+| Creativechaos | Data Scientist | Pakistan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/creativechaos-data-scientist-83D823412A/) |
+| Everience | Junior Application Engineer (m/w/d) | Luxembourg, Luxembourg, Luxembourg | Not disclosed | [View & apply](https://aigradjobs.com/jobs/everience-junior-application-engineer-m-w-d-744000163869/) |
+| Lenskartcareers | AI/ML Engineer (DS) | Bengaluru, Karnātaka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lenskartcareers-ai-ml-engineer-ds-2559967/) |
+| Powerdigitalmarketing | Analytics Reporting Intern | Remote - Colombia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-analytics-reporting-intern-5306700007/) |
+| Powerdigitalmarketing | Creators (UGC) Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-creators-ugc-intern-spring-2027-5096590007/) |
+| Powerdigitalmarketing | Social Commerce Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-social-commerce-intern-spring-2027-4694044007/) |
+| Powerdigitalmarketing | PPC Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-ppc-intern-spring-2027-4346808007/) |
+| Powerdigitalmarketing | Organic Social Media Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-organic-social-media-intern-spring-2027-4346295007/) |
+| Powerdigitalmarketing | Paid Social Advertising Intern, Spring 2027 | Remote - United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/powerdigitalmarketing-paid-social-advertising-intern-spring-2027-4346291007/) |
+| Nielseniq | Intern - Data Science | Mexico City, CDMX, Mexico | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-intern-data-science-744000163715/) |
+| Nielseniq | Associate Data Scientist | Pune, MH, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-associate-data-scientist-744000163147/) |
+| Nielseniq | AI &#38; Automation Analyst | Kuala Lumpur Eco City, , Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-ai-automation-analyst-744000161721/) |
+| Nielseniq | NIQ Early Career Program: Data and Client Operations Intern (German and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-g-744000161496/) |
+| Nielseniq | NIQ Early Career Program: Data and Client Operations Intern (Italian and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-i-744000159096/) |
+| Nielseniq | NIQ Early Career Program: Data and Client Operations Intern (French and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-f-744000159096/) |
+| Nielseniq | NIQ Early Career Program: Data and Client Operations Intern (Spanish and English) | Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Building C and D, 3rd and 4th Floor, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-niq-early-career-program-data-and-client-operations-intern-s-744000159095/) |
+| Voodoo | Social &#38; Creative Intern - Paper.io 2 | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/voodoo-social-creative-intern-paper-io-2-4ddbc278-894/) |
+| Konecranes | Junior Software Engineer | Doncaster, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/konecranes-junior-software-engineer-744000163697/) |
+| Moomoo | 2027 Fresh Grad Hire - Client Software Engineer (Market Data) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-client-software-engineer-market-data-EA926D35D8/) |
+| Moomoo | 2027 Fresh Grad Hire - Mobile Engineer (Market Data) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-mobile-engineer-market-data-D4EAA36B1B/) |
+| Moomoo | 2027 Fresh Grad Hire - SRE Engineer (System Operation and Maintenance Focus) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-sre-engineer-system-operation-and-maint-D0C31BDA5B/) |
+| Moomoo | 2027 Fresh Grad Hire - Backend Engineer (Financial Securities System R&#38;D Focus) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-backend-engineer-financial-securities-s-AFC271F7AE/) |
+| Moomoo | 2027 Fresh Grad Hire - Intelligent R&#38;D and Operations Platform Engineer | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-intelligent-r-d-and-operations-platform-ABE5F33679/) |
+| Moomoo | 2027 Fresh Grad Hire - Algorithm Engineer (Financial Securities Algorithm R&#38;D Fo | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-algorithm-engineer-financial-securities-A947A0EEA6/) |
+| Moomoo | 2027 Fresh Grad Hire - System Testing Engineer (Financial Securities System Test | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-system-testing-engineer-financial-secur-98150338D9/) |
+| Moomoo | 2027 Fresh Grad Hire - Backend Engineer (Market Data) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-backend-engineer-market-data-5840F6A350/) |
+| Moomoo | 2027 Fresh Grad Hire - AI Algorithm Engineer | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moomoo-2027-fresh-grad-hire-ai-algorithm-engineer-10A30F877D/) |
+| Baseten | Cloud Platform Engineer | San Francisco · Hybrid | $165K – $330K | [View & apply](https://aigradjobs.com/jobs/baseten-cloud-platform-engineer-916e9d62-492/) |
+| Baseten | Forward Deployed Engineer | San Francisco · Hybrid | $165K – $330K | [View & apply](https://aigradjobs.com/jobs/baseten-forward-deployed-engineer-84c1801c-1a6/) |
+| Grab | Intern, People Scientist (Research) | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-intern-people-scientist-research-744000163809/) |
+| Grab | Intern &#91;GIP&#93; - Research &#38; Data Analytics | Jakarta, , Indonesia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-intern-gip-research-data-analytics-744000163097/) |
+| Grab | Data Scientist (Analytics), Financial Services - Lending | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-data-scientist-analytics-financial-services-lending-744000162688/) |
+| Grab | Data Scientist (Analytics), Financial Services - Payments | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-data-scientist-analytics-financial-services-payments-744000162688/) |
+| Grab | Intern, Software Engineer - Backend | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grab-intern-software-engineer-backend-744000155671/) |
 
 ## About
 
