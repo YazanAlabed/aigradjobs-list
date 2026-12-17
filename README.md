@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2166 active listings · 67 first seen in the past 24h · 164 remote listings**
-Last refreshed: 2026-12-17 05:36 UTC.
+**2143 active listings · 95 first seen in the past 24h · 161 remote listings**
+Last refreshed: 2026-12-17 15:06 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,21 +11,48 @@ Last refreshed: 2026-12-17 05:36 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Litmus | 🆕 Industrial Engineering Intern - Summer 2027 | Santa Clara, California | $28 per hour | [View & apply](https://aigradjobs.com/jobs/litmus-industrial-engineering-intern-summer-2027-429f682a-10b/) |
+| Handshake | 🆕 Software Engineer Intern | San Francisco, CA | $49 per hour | [View & apply](https://aigradjobs.com/jobs/handshake-software-engineer-intern-6741d7db-47e/) |
+| Etched | 🆕 Datapath Architecture Intern | San Jose | Not disclosed | [View & apply](https://aigradjobs.com/jobs/etched-datapath-architecture-intern-953b6f2c-2c6/) |
+| Cerebras | 🆕 Power Validation Engineer New Grad | Sunnyvale, CA · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cerebras-power-validation-engineer-new-grad-fb789d52-a72/) |
+| Cerebras | 🆕 Electrical Engineer New Grad | Sunnyvale, CA · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cerebras-electrical-engineer-new-grad-1b4ca166-72a/) |
+| Cerebras | 🆕 System Engineer Intern | Sunnyvale, CA · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cerebras-system-engineer-intern-088ea695-e26/) |
+| Atoms | 🆕 Electrical Engineering Intern | San Francisco, CA | $50.00 per hour | [View & apply](https://aigradjobs.com/jobs/atoms-electrical-engineering-intern-8980582002/) |
+| Atoms | 🆕 Manufacturing Intern | San Francisco, CA | $50.00 per hour | [View & apply](https://aigradjobs.com/jobs/atoms-manufacturing-intern-8980570002/) |
+| Atoms | 🆕 AI Researcher - New Grad (BS/MS) | San Francisco, CA | $170,000 per year | [View & apply](https://aigradjobs.com/jobs/atoms-ai-researcher-new-grad-bs-ms-8980548002/) |
+| Atoms | 🆕 AI Research Intern (PhD) | San Francisco, CA | $70/hr per hour | [View & apply](https://aigradjobs.com/jobs/atoms-ai-research-intern-phd-8980507002/) |
+| Atoms | 🆕 AI Researcher - New Grad (PhD) | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/atoms-ai-researcher-new-grad-phd-8980500002/) |
+| Thenewyorktimes | 🆕 Cybersecurity Intern | New York, NY | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thenewyorktimes-cybersecurity-intern-4765079005/) |
+| Rivianvw.Tech | 🆕 Software Integration Engineering Intern (April 2027 - September 2027) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rivianvw-tech-software-integration-engineering-intern-april-2027-september-f77dc3af-ef4/) |
+| Rivianvw.Tech | 🆕 Factory Software Integration Engineering Intern (April - September 2027) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rivianvw-tech-factory-software-integration-engineering-intern-april-septem-d825e285-9a3/) |
+| Rivianvw.Tech | 🆕 DevXP Intern (April - September 2027) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rivianvw-tech-devxp-intern-april-september-2027-d78aaf2a-320/) |
+| Rivianvw.Tech | 🆕 Software Engineering Intern – Build &#38; Developer Infrastructure (April - September 2027) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rivianvw-tech-software-engineering-intern-build-developer-infrastructure-a-c8cc0294-fc1/) |
+| Rivianvw.Tech | 🆕 Software Engineering Intern – Connected Vehicle Platform (April - September 2027) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rivianvw-tech-software-engineering-intern-connected-vehicle-platform-april-83dd563e-2fc/) |
+| Rivianvw.Tech | 🆕 Software Engineering Intern – Infotainment HMI Systems (April - September 2027) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rivianvw-tech-software-engineering-intern-infotainment-hmi-systems-april-s-1f92ceaf-947/) |
+| Celonis | 🆕 Summernaut Program - AI &#38; Management Consulting (Value Engineering) Summer Intern | New York, US, New York | Not disclosed | [View & apply](https://aigradjobs.com/jobs/celonis-summernaut-program-ai-management-consulting-value-engineerin-8225282003/) |
 | Airspace-Intelligence.Com | 🆕 Software Engineer Intern (Summer '27) | Boston, US | Not disclosed | [View & apply](https://aigradjobs.com/jobs/airspace-intelligence-com-software-engineer-intern-summer-27-210a7893-d9e/) |
 | Keepersecurity | 🆕 Communications Intern | Remote, US | Not disclosed | [View & apply](https://aigradjobs.com/jobs/keepersecurity-communications-intern-4360734009/) |
 | Opswat | 🆕 IT Intern | San Francisco, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/opswat-it-intern-4757756005/) |
+| Opswat | 🆕 GTM System Analyst Intern - Enterprise Platform | Ho Chi Minh City, Ho Chi Minh City, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/opswat-gtm-system-analyst-intern-enterprise-platform-4658920005/) |
 | Terrapowerllc | 🆕 AI Developer Intern | Bellevue, WA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/terrapowerllc-ai-developer-intern-4557005009/) |
 | Terrapowerllc | 🆕 Operations Technical Data Intern | Everett, WA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/terrapowerllc-operations-technical-data-intern-4535630009/) |
+| Terrapowerllc | 🆕 Fuel Delivery Support Intern | Bellevue, WA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/terrapowerllc-fuel-delivery-support-intern-4535613009/) |
+| Cssmerge | 🆕 Full Stack Engineer | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-full-stack-engineer-8982048002/) |
 | Cssmerge | 🆕 Product Development Intern - Hardware Documentation | Nova Lima, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-product-development-intern-hardware-documentation-8982043002/) |
 | Cssmerge | 🆕 Robotics &#38; Autonomous Systems Intern - AHS Operations &#38; Diagnostics | Nova Lima, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-robotics-autonomous-systems-intern-ahs-operations-diagnostic-8982040002/) |
 | Cssmerge | 🆕 Industrial Engineering Intern - Operations &#38; Process Excellence | Nova Lima, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-industrial-engineering-intern-operations-process-excellence-8982037002/) |
-| Cssmerge | 🆕 AI Research Intern (PhD) | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-ai-research-intern-phd-8982022002/) |
+| Cssmerge | 🆕 Robotics Application Engineer | San Francisco, CA | $114,000 - $144,000 per year | [View & apply](https://aigradjobs.com/jobs/cssmerge-robotics-application-engineer-8982031002/) |
+| Cssmerge | 🆕 Full Stack Engineer | Belo Horizonte, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-full-stack-engineer-8982027002/) |
+| Cssmerge | 🆕 Operations Intern | San Francisco, CA | $20.00 per hour | [View & apply](https://aigradjobs.com/jobs/cssmerge-operations-intern-8980717002/) |
 | Cssmerge | 🆕 Electrical Engineering Intern | San Francisco, CA | $50.00 per hour | [View & apply](https://aigradjobs.com/jobs/cssmerge-electrical-engineering-intern-8980583002/) |
 | Cssmerge | 🆕 Manufacturing Intern | San Francisco, CA | $50.00 per hour | [View & apply](https://aigradjobs.com/jobs/cssmerge-manufacturing-intern-8980571002/) |
 | Cssmerge | 🆕 AI Researcher - New Grad (BS/MS) | San Francisco, CA | $170,000 per year | [View & apply](https://aigradjobs.com/jobs/cssmerge-ai-researcher-new-grad-bs-ms-8980549002/) |
 | Nbcuniversal3 | 🆕 NBC Sports Bay Area &#38; California - Programming Intern - Summer 2027 | San Francisco, CALIFORNIA, United States | $19.61 per hour | [View & apply](https://aigradjobs.com/jobs/nbcuniversal3-nbc-sports-bay-area-california-programming-intern-summer-202-744000159947/) |
 | Nbcuniversal3 | 🆕 Product Management UX Intern (Hayu) | London, , United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nbcuniversal3-product-management-ux-intern-hayu-744000159681/) |
+| Sia | 🆕 Junior engineer | Amsterdam, NH, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-junior-engineer-744000166922/) |
 | Sia | 🆕 Final year internship - Data Scientist &#38; AI Consultant | Paris, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-final-year-internship-data-scientist-ai-consultant-744000166888/) |
+| Sia | 🆕 Junior Engineer | Brussels, , Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-junior-engineer-744000166676/) |
+| Sia | 🆕 Junior Engineer | Antwerp, , Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-junior-engineer-744000166675/) |
 | Sia | 🆕 Final year internship - Operations Research Consultant | Paris, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-final-year-internship-operations-research-consultant-744000166388/) |
 | Applied | 🆕 Software Engineer – Data Intelligence (Sunnyvale, CA) | Sunnyvale | $152,797 – $195,100 | [View & apply](https://aigradjobs.com/jobs/applied-software-engineer-data-intelligence-sunnyvale-ca-3ae58e77-49f/) |
 | Averydennison | 🆕 Data Analysis Engineer | Bao Ding Shi, He Bei Sheng, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/averydennison-data-analysis-engineer-744000161214/) |
@@ -40,6 +67,7 @@ Last refreshed: 2026-12-17 05:36 UTC.
 | Artefact | 🆕 Junior Applied AI Engineer (m/w/d) | Berlin, Berlin, Germany; Hamburg, Hamburg, Germany; München, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefact-junior-applied-ai-engineer-m-w-d-8988154002/) |
 | Artefact | 🆕 AI Strategies | Avenida das Nações Unidas, 12901,11° andar São Paulo | R$ 7,500 - R$ 11,850 per month | [View & apply](https://aigradjobs.com/jobs/artefact-ai-strategies-8980862002/) |
 | Artefact | 🆕 AI Applied Engineer | Avenida das Nações Unidas, 12901,11° andar São Paulo | R$ 7,500 - R$ 11,850 per month | [View & apply](https://aigradjobs.com/jobs/artefact-ai-applied-engineer-8980858002/) |
+| Rolandberger | 🆕 Consulting Intern (all genders) | Brussels, , Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rolandberger-consulting-intern-all-genders-744000158322/) |
 | Brightmachines | 🆕 Robotics Engineering Intern | Burlingame, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/brightmachines-robotics-engineering-intern-0e8e9262-059/) |
 | Bybit | 🆕 Test Development Engineer Intern - Trading Engine | Hong Kong SAR | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bybit-test-development-engineer-intern-trading-engine-5078871101/) |
 | Adobe | 🆕 2027 University Graduate - Research Scientist/Engineer | Seattle, Washington, US | $128,000 - $238,600 | [View & apply](https://aigradjobs.com/jobs/adobe-2027-university-graduate-research-scientist-engineer-9c6d17d90e4a/) |
@@ -133,34 +161,6 @@ Last refreshed: 2026-12-17 05:36 UTC.
 | Captechconsulting | Data Engineer, CapTech Sports (Fan, Consumer, Brand &#38; Media Data) | Charlotte, NC, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/captechconsulting-data-engineer-captech-sports-fan-consumer-brand-media-data-744000162826/) |
 | Spacexglobal | Supplier Development Engineer (Starlink) | Bangalore, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/spacexglobal-supplier-development-engineer-starlink-8694490002/) |
 | Fortunebrands | Associate Product Development Engineer | Pine Grove, PENNSYLVANIA, United States | $55,000 USD - $88,000 USD | [View & apply](https://aigradjobs.com/jobs/fortunebrands-associate-product-development-engineer-744000160932/) |
-| Asana | Software Engineer Intern | Reykjavík | $725,000 ISK per month | [View & apply](https://aigradjobs.com/jobs/asana-software-engineer-intern-8443434/) |
-| Asana | Software Engineer Intern | Warsaw | $110 PLN per hour | [View & apply](https://aigradjobs.com/jobs/asana-software-engineer-intern-8443383/) |
-| Asana | Software Engineer Intern | Vancouver, BC | CAD $53.00 per hour | [View & apply](https://aigradjobs.com/jobs/asana-software-engineer-intern-8443370/) |
-| Asana | Software Engineer, Development Infrastructure | Reykjavík | Not disclosed | [View & apply](https://aigradjobs.com/jobs/asana-software-engineer-development-infrastructure-8140029/) |
-| Ajaia | Junior AI Engineer | New York, New York, United States · Remote | USD 10,000 per year base salary + Performance Bonus | [View & apply](https://aigradjobs.com/jobs/ajaia-junior-ai-engineer-E67B131489/) |
-| Ajaia | AI Engineer | New York, New York, United States · Remote | USD 12,500 per year base salary + Performance Bonus | [View & apply](https://aigradjobs.com/jobs/ajaia-ai-engineer-056588AA24/) |
-| Cloover | AI Engineering &#38; Automation Intern (On-site) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cloover-ai-engineering-automation-intern-on-site-2674926/) |
-| Pebl | ENGINTS1 - DevSecOps Intern | Palo Alto, CA · Hybrid | $28 – $40 per hour | [View & apply](https://aigradjobs.com/jobs/pebl-engints1-devsecops-intern-10c7b7d7-835/) |
-| Fundingsocieties | People Analytics &#38; Reporting Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fundingsocieties-people-analytics-reporting-intern-E437A5580D/) |
-| Fundingsocieties | People Analytics &#38; Reporting Intern | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fundingsocieties-people-analytics-reporting-intern-D2D5E9B706/) |
-| Fundingsocieties | Data Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fundingsocieties-data-intern-14F1004F9F/) |
-| Fundingsocieties | Credit Intern | Singapore, Central Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fundingsocieties-credit-intern-0A5E7FAC2B/) |
-| Blacksmith | Software Engineering Intern | New York City | $80.00 USD per hour | [View & apply](https://aigradjobs.com/jobs/blacksmith-software-engineering-intern-0536033c-4e6/) |
-| Purestorage | Software Engineer, Hyperscale CI and Testfleet Support | Santa Clara, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/purestorage-software-engineer-hyperscale-ci-and-testfleet-support-8442717/) |
-| Checkout.Com | Engineer I, IT Operations | Tallinn · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/checkout-com-engineer-i-it-operations-f148b36e-0e7/) |
-| Petrobottechnologiespvtltd | Business Development Executive (BDE)- Robotics/ Oil &#38; Gas | Jaipur, RJ, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/petrobottechnologiespvtltd-business-development-executive-bde-robotics-oil-gas-744000165226/) |
-| Lomography | Graphic Design Intern (m/f/x) | Vienna, Wien, Austria | 550 € per month | [View & apply](https://aigradjobs.com/jobs/lomography-graphic-design-intern-m-f-x-2041247/) |
-| Keenfinity | Associate Electrical Engineer | Lancaster, PA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/keenfinity-associate-electrical-engineer-744000166038/) |
-| Keenfinity | Associate Mechanical Engineer | Lancaster, PA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/keenfinity-associate-mechanical-engineer-744000166031/) |
-| Keenfinity | Imaging Software Intern | Eindhoven, NB, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/keenfinity-imaging-software-intern-744000163626/) |
-| Tarte-Inc | Spring 2027 Social Media Intern to Founder &#38; CEO | Miami, Florida, United States | $21/hr | [View & apply](https://aigradjobs.com/jobs/tarte-inc-spring-2027-social-media-intern-to-founder-ceo-804E4DA45A/) |
-| Tarte-Inc | Spring 2027 Social Media Intern to Founder &#38; CEO | New York, New York, United States | $21/hr | [View & apply](https://aigradjobs.com/jobs/tarte-inc-spring-2027-social-media-intern-to-founder-ceo-284784172B/) |
-| Otilumionics | Junior Mechatronics Engineer | Mississauga, ON | Not disclosed | [View & apply](https://aigradjobs.com/jobs/otilumionics-junior-mechatronics-engineer-9b13354b-35d/) |
-| Oneimpression | AI Generalist Intern | Remote · remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/oneimpression-ai-generalist-intern-738a8d2e-a51/) |
-| Oneimpression | Talent Acquisition Intern (Remote) | Remote · remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/oneimpression-talent-acquisition-intern-remote-56e20bfa-c92/) |
-| Gibsondunn | Platform Engineering Specialist - London | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/gibsondunn-platform-engineering-specialist-london-4515696009/) |
-| Gibsondunn | Platform Engineering Specialist | Washington, D.C. | $80,000- $130,000 | [View & apply](https://aigradjobs.com/jobs/gibsondunn-platform-engineering-specialist-4515683009/) |
-| Nerostechnologies | AI-Native Electrical Engineer, PCB Design | Torrance, California, United States | $136,500 – $191,500 USD | [View & apply](https://aigradjobs.com/jobs/nerostechnologies-ai-native-electrical-engineer-pcb-design-5209589007/) |
 
 ## About
 
