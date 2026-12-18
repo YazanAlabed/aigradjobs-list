@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2167 active listings · 48 first seen in the past 24h · 150 remote listings**
-Last refreshed: 2026-12-18 15:05 UTC.
+**2185 active listings · 43 first seen in the past 24h · 151 remote listings**
+Last refreshed: 2026-12-18 20:34 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,20 @@ Last refreshed: 2026-12-18 15:05 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Amazon | 🆕 2027 Applied Scientist internship - Frontier AI &#38; Robotics, Amazon University Talent Acquisition | CH, Zurich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/amazon-2027-applied-scientist-internship-frontier-ai-robotics-amazo-346dd83a607a/) |
+| Aircallioinc | 🆕 GTM Enablement Intern | Paris Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aircallioinc-gtm-enablement-intern-4317470009/) |
+| Deltaelectronics | 🆕 Failure Analysis Engineer Intern | Helmond, NB, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deltaelectronics-failure-analysis-engineer-intern-744000161849/) |
+| Outset | 🆕 Quality Engineer | San Francisco · Hybrid | $125K – $140K | [View & apply](https://aigradjobs.com/jobs/outset-quality-engineer-33e245ec-76d/) |
+| Costello-Medical | 🆕 Statistician Intern | Boston, Massachusetts, United States | $54,000 to $66,000 per year depending on experience | [View & apply](https://aigradjobs.com/jobs/costello-medical-statistician-intern-6B6716FCAB/) |
+| Qadinc | 🆕 Apprentice - Engineer | Mumbai, , India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qadinc-apprentice-engineer-744000161284/) |
+| Uberfreight | 🆕 TM Operations Intern - Summer 2027 | Exton, PA 19341, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uberfreight-tm-operations-intern-summer-2027-5497041008/) |
+| Uberfreight | 🆕 TM Operations Intern - Summer 2027 | Newport, KY 41071, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uberfreight-tm-operations-intern-summer-2027-5443939008/) |
+| Amplitude | 🆕 Software Engineer I, Session Replay - Product Engineering | Vancouver | Not disclosed | [View & apply](https://aigradjobs.com/jobs/amplitude-software-engineer-i-session-replay-product-engineering-7b701a7d-c08/) |
+| Amplitude | 🆕 Software Engineer I, Session Replay - Infrastructure | Vancouver | Not disclosed | [View & apply](https://aigradjobs.com/jobs/amplitude-software-engineer-i-session-replay-infrastructure-6188144e-15c/) |
+| Vessl-Ai | 🆕 AI Infrastructure Business Development (Intern) | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vessl-ai-ai-infrastructure-business-development-intern-da4c88ba-0d3/) |
+| Abbvie | 🆕 2027 Global Patient Safety Advanced Capabilities &#38; AI Acceleration Intern | North Chicago, IL, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/abbvie-2027-global-patient-safety-advanced-capabilities-ai-accelera-374399001746/) |
+| Abbvie | 🆕 2027 Combination Product Development Lab and Verification Intern | North Chicago, IL, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/abbvie-2027-combination-product-development-lab-and-verification-in-374399001746/) |
+| Multiplylabs | 🆕 Software Engineer, Planning | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/multiplylabs-software-engineer-planning-09a94738-a6c/) |
 | Activate-Interactive-Pte-Ltd | 🆕 Junior Data Scientist - AX26008 | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/activate-interactive-pte-ltd-junior-data-scientist-ax26008-BAEC7C0A67/) |
 | Activate-Interactive-Pte-Ltd | 🆕 Software Engineering Intern (Mobile) - IN26009 | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/activate-interactive-pte-ltd-software-engineering-intern-mobile-in26009-82CE121F63/) |
 | Activate-Interactive-Pte-Ltd | 🆕 Data Science Intern - IN26008 | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/activate-interactive-pte-ltd-data-science-intern-in26008-2F769F90A0/) |
@@ -40,25 +54,25 @@ Last refreshed: 2026-12-18 15:05 UTC.
 | Clera | 🆕 AI Engineering Intern | Munich | €20K – €30K | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-8ac1ca93-b14/) |
 | Clera | 🆕 GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-79972d70-a4f/) |
 | Goaly | 🆕 AI Infra Engineer -- Early Career | Palo Alto, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goaly-ai-infra-engineer-early-career-22f06817-02e/) |
-| Vertu-Agent | 🆕 AI Automation Specialist | Nicaragua · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vertu-agent-ai-automation-specialist-FFBE105135/) |
-| Mpsolutions | 🆕 Rust Developer | Veszprém, Veszprém, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mpsolutions-rust-developer-ADDCD2FDE8/) |
-| Trainline | 🆕 Intern Engineer | London · Hybrid | £30K | [View & apply](https://aigradjobs.com/jobs/trainline-intern-engineer-b0174860-8a9/) |
-| We-Are-Social-1 | 🆕 Content Creator Intern (Art + Video) | Singapore, Central Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/we-are-social-1-content-creator-intern-art-video-D33DE47160/) |
-| Carousellgroup | 🆕 People Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-people-intern-744000167623/) |
-| Carousellgroup | 🆕 Engineering Intern (January Intake) | West Jakarta, Jakarta, Indonesia · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-engineering-intern-january-intake-744000165942/) |
-| Carousellgroup | 🆕 Product Design Intern (Design Systems &#38; AI Workflows)&#95;Jan 2027 | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-product-design-intern-design-systems-ai-workflows-jan-2027-744000163422/) |
-| Carousellgroup | 🆕 Fullstack Engineer Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-fullstack-engineer-intern-744000160442/) |
-| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Seattle | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351049/) |
-| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Denver | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351048/) |
-| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Boston | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351047/) |
-| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Austin | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351046/) |
-| Digitalocean98 | 🆕 Associate Cloud Support Engineer | San Francisco | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351045/) |
-| Cobot | 🆕 Mechanical Engineer Intern – Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-mechanical-engineer-intern-rising-freshmen-sophomores-junior-f4dc3335-555/) |
-| Cobot | 🆕 SWE Intern, Platform | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-platform-e51cd317-2fa/) |
-| Cobot | 🆕 SWE Intern, Autonomy - Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-autonomy-rising-freshmen-sophomores-juniors-bd9e3402-4d7/) |
-| Cobot | 🆕 Test Engineering Intern | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-test-engineering-intern-588be72a-87f/) |
-| Cobot | 🆕 AI Research Engineer Intern | Santa Clara | $50-$55/hr | [View & apply](https://aigradjobs.com/jobs/cobot-ai-research-engineer-intern-4ebb8088-8ef/) |
-| Nielseniq | 🆕 Data Scientist | Shanghai, SH, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-data-scientist-744000166879/) |
+| Vertu-Agent | AI Automation Specialist | Nicaragua · Remote | $1,800–$2,500 USD/month | [View & apply](https://aigradjobs.com/jobs/vertu-agent-ai-automation-specialist-FFBE105135/) |
+| Mpsolutions | Rust Developer | Veszprém, Veszprém, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mpsolutions-rust-developer-ADDCD2FDE8/) |
+| Trainline | Intern Engineer | London · Hybrid | £30K | [View & apply](https://aigradjobs.com/jobs/trainline-intern-engineer-b0174860-8a9/) |
+| We-Are-Social-1 | Content Creator Intern (Art + Video) | Singapore, Central Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/we-are-social-1-content-creator-intern-art-video-D33DE47160/) |
+| Carousellgroup | People Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-people-intern-744000167623/) |
+| Carousellgroup | Engineering Intern (January Intake) | West Jakarta, Jakarta, Indonesia · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-engineering-intern-january-intake-744000165942/) |
+| Carousellgroup | Product Design Intern (Design Systems &#38; AI Workflows)&#95;Jan 2027 | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-product-design-intern-design-systems-ai-workflows-jan-2027-744000163422/) |
+| Carousellgroup | Fullstack Engineer Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-fullstack-engineer-intern-744000160442/) |
+| Digitalocean98 | Associate Cloud Support Engineer | Seattle | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351049/) |
+| Digitalocean98 | Associate Cloud Support Engineer | Denver | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351048/) |
+| Digitalocean98 | Associate Cloud Support Engineer | Boston | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351047/) |
+| Digitalocean98 | Associate Cloud Support Engineer | Austin | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351046/) |
+| Digitalocean98 | Associate Cloud Support Engineer | San Francisco | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351045/) |
+| Cobot | Mechanical Engineer Intern – Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-mechanical-engineer-intern-rising-freshmen-sophomores-junior-f4dc3335-555/) |
+| Cobot | SWE Intern, Platform | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-platform-e51cd317-2fa/) |
+| Cobot | SWE Intern, Autonomy - Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-autonomy-rising-freshmen-sophomores-juniors-bd9e3402-4d7/) |
+| Cobot | Test Engineering Intern | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-test-engineering-intern-588be72a-87f/) |
+| Cobot | AI Research Engineer Intern | Santa Clara | $50-$55/hr | [View & apply](https://aigradjobs.com/jobs/cobot-ai-research-engineer-intern-4ebb8088-8ef/) |
+| Nielseniq | Data Scientist | Shanghai, SH, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-data-scientist-744000166879/) |
 | Ellison-Institute-Of-Technology | Junior Low Code Developer | Oxford, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ellison-institute-of-technology-junior-low-code-developer-8BCA0B213F/) |
 | Ellison-Institute-Of-Technology | Automation Scientist | Oxford, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ellison-institute-of-technology-automation-scientist-7CB983363F/) |
 | Litmus | Industrial Engineering Intern - Summer 2027 | Santa Clara, California | $28 per hour | [View & apply](https://aigradjobs.com/jobs/litmus-industrial-engineering-intern-summer-2027-429f682a-10b/) |
@@ -147,20 +161,6 @@ Last refreshed: 2026-12-18 15:05 UTC.
 | Applied | Software Engineer – Data Intelligence (Sunnyvale, CA) | Sunnyvale | $152,797 – $195,100 | [View & apply](https://aigradjobs.com/jobs/applied-software-engineer-data-intelligence-sunnyvale-ca-3ae58e77-49f/) |
 | Averydennison | Data Analysis Engineer | Bao Ding Shi, He Bei Sheng, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/averydennison-data-analysis-engineer-744000161214/) |
 | Averydennison | Graduate Program - Operations / Manufacturing | Turnhout, Vlaanderen, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/averydennison-graduate-program-operations-manufacturing-744000160884/) |
-| Ncs3 | UXUI Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ncs3-uxui-intern-600000000160/) |
-| Nord-Security | Data Scientist &#124; Junior-Mid &#124; Saily | Vilnius · Hybrid | €2.5K – €5.5K per month | [View & apply](https://aigradjobs.com/jobs/nord-security-data-scientist-junior-mid-saily-2eaf30a2-66f/) |
-| Plaud | Applied AI Engineer Intern SG | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/plaud-applied-ai-engineer-intern-sg-1db1a6c8-f71/) |
-| Boxinc | Associate Solutions Engineer | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/boxinc-associate-solutions-engineer-8486389/) |
-| Platacard | Automation Engineer - Junior+ &#91;HR Automation&#93; | Worldwide | Not disclosed | [View & apply](https://aigradjobs.com/jobs/platacard-automation-engineer-junior-hr-automation-5512585008/) |
-| Ebury | Business Developer / FX Sales Associate - Flemish Speaking | Brussels | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-fx-sales-associate-flemish-speaking-5081258101/) |
-| Blp-Digital | Customer Support Engineer | Munich · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/blp-digital-customer-support-engineer-f4fcac83-a3b/) |
-| Artefact | Junior Applied AI Engineer (m/w/d) | Berlin, Berlin, Germany; Hamburg, Hamburg, Germany; München, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefact-junior-applied-ai-engineer-m-w-d-8988154002/) |
-| Artefact | AI Strategies | Avenida das Nações Unidas, 12901,11° andar São Paulo | R$ 7,500 - R$ 11,850 per month | [View & apply](https://aigradjobs.com/jobs/artefact-ai-strategies-8980862002/) |
-| Artefact | AI Applied Engineer | Avenida das Nações Unidas, 12901,11° andar São Paulo | R$ 7,500 - R$ 11,850 per month | [View & apply](https://aigradjobs.com/jobs/artefact-ai-applied-engineer-8980858002/) |
-| Rolandberger | Consulting Intern (all genders) | Brussels, , Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rolandberger-consulting-intern-all-genders-744000158322/) |
-| Brightmachines | Robotics Engineering Intern | Burlingame, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/brightmachines-robotics-engineering-intern-0e8e9262-059/) |
-| Bybit | Test Development Engineer Intern - Trading Engine | Hong Kong SAR | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bybit-test-development-engineer-intern-trading-engine-5078871101/) |
-| Adobe | 2027 University Graduate - Research Scientist/Engineer | Seattle, Washington, US | $128,000 - $238,600 | [View & apply](https://aigradjobs.com/jobs/adobe-2027-university-graduate-research-scientist-engineer-9c6d17d90e4a/) |
 
 ## About
 
