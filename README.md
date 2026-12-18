@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2166 active listings · 110 first seen in the past 24h · 152 remote listings**
-Last refreshed: 2026-12-17 20:33 UTC.
+**2167 active listings · 134 first seen in the past 24h · 151 remote listings**
+Last refreshed: 2026-12-18 05:00 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,22 +11,46 @@ Last refreshed: 2026-12-17 20:33 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
-| Trainline | 🆕 Intern Engineer | London · Hybrid | £30,000 pro-rata + Benefits | [View & apply](https://aigradjobs.com/jobs/trainline-intern-engineer-b0174860-8a9/) |
+| Trusteq-Gmbh | 🆕 AI Engineer Intern (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-ai-engineer-intern-m-w-d-2938589/) |
+| Trusteq-Gmbh | 🆕 Cybersecurity &#38; AI Intern / Working Student (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-cybersecurity-ai-intern-working-student-m-w-d-2922723/) |
+| Roku | 🆕 AI Software Engineer, Early Careers | San Jose, California | $136,800 - $282,700 | [View & apply](https://aigradjobs.com/jobs/roku-ai-software-engineer-early-careers-8475677/) |
+| Roku | 🆕 Software Engineering Internship Program (Summer 2027) | Manchester, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineering-internship-program-summer-2027-8345967/) |
+| Roku | 🆕 Software Engineering Internship Program (Summer 2027) | Cambridge, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineering-internship-program-summer-2027-8345963/) |
+| Roku | 🆕 AI Engineering Internship Program (Summer 2027) | Manchester, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-ai-engineering-internship-program-summer-2027-8345954/) |
+| Roku | 🆕 AI Engineering Internship Program (Summer 2027) | Cambridge, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-ai-engineering-internship-program-summer-2027-8345947/) |
+| Roku | 🆕 Software Engineer, Early Careers AI/UI | San Jose, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineer-early-careers-ai-ui-8188704/) |
+| Eneba | 🆕 Software Engineer (paid internship) | Kaunas | 650–1300 €/month gross | [View & apply](https://aigradjobs.com/jobs/eneba-software-engineer-paid-internship-7165fca1-a4a/) |
+| Endava | 🆕 Software Engineer — Agentic Delivery | London, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/endava-software-engineer-agentic-delivery-744000166651/) |
+| Clera | 🆕 AI Researcher / Engineer | United States | $1M | [View & apply](https://aigradjobs.com/jobs/clera-ai-researcher-engineer-ed478508-c73/) |
+| Clera | 🆕 AI Engineering Intern | Munich | €20,000 to €30,000 annually | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-8ac1ca93-b14/) |
+| Clera | 🆕 GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-79972d70-a4f/) |
+| Goaly | 🆕 AI Infra Engineer -- Early Career | Palo Alto, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goaly-ai-infra-engineer-early-career-22f06817-02e/) |
+| Vertu-Agent | 🆕 AI Automation Specialist | Nicaragua · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vertu-agent-ai-automation-specialist-FFBE105135/) |
+| Mpsolutions | 🆕 Rust Developer | Veszprém, Veszprém, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mpsolutions-rust-developer-ADDCD2FDE8/) |
+| Trainline | 🆕 Intern Engineer | London · Hybrid | £30K | [View & apply](https://aigradjobs.com/jobs/trainline-intern-engineer-b0174860-8a9/) |
 | We-Are-Social-1 | 🆕 Content Creator Intern (Art + Video) | Singapore, Central Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/we-are-social-1-content-creator-intern-art-video-D33DE47160/) |
 | Carousellgroup | 🆕 People Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-people-intern-744000167623/) |
 | Carousellgroup | 🆕 Engineering Intern (January Intake) | West Jakarta, Jakarta, Indonesia · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-engineering-intern-january-intake-744000165942/) |
 | Carousellgroup | 🆕 Product Design Intern (Design Systems &#38; AI Workflows)&#95;Jan 2027 | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-product-design-intern-design-systems-ai-workflows-jan-2027-744000163422/) |
 | Carousellgroup | 🆕 Fullstack Engineer Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-fullstack-engineer-intern-744000160442/) |
+| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Seattle | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351049/) |
+| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Denver | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351048/) |
+| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Boston | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351047/) |
+| Digitalocean98 | 🆕 Associate Cloud Support Engineer | Austin | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351046/) |
+| Digitalocean98 | 🆕 Associate Cloud Support Engineer | San Francisco | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351045/) |
 | Cobot | 🆕 Mechanical Engineer Intern – Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-mechanical-engineer-intern-rising-freshmen-sophomores-junior-f4dc3335-555/) |
 | Cobot | 🆕 SWE Intern, Platform | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-platform-e51cd317-2fa/) |
 | Cobot | 🆕 SWE Intern, Autonomy - Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-autonomy-rising-freshmen-sophomores-juniors-bd9e3402-4d7/) |
 | Cobot | 🆕 Test Engineering Intern | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-test-engineering-intern-588be72a-87f/) |
-| Cobot | 🆕 AI Research Engineer Intern | Santa Clara | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cobot-ai-research-engineer-intern-4ebb8088-8ef/) |
+| Cobot | 🆕 AI Research Engineer Intern | Santa Clara | $50-$55/hr | [View & apply](https://aigradjobs.com/jobs/cobot-ai-research-engineer-intern-4ebb8088-8ef/) |
+| Nielseniq | 🆕 Data Scientist | Shanghai, SH, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-data-scientist-744000166879/) |
+| Ellison-Institute-Of-Technology | 🆕 Junior Low Code Developer | Oxford, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ellison-institute-of-technology-junior-low-code-developer-8BCA0B213F/) |
+| Ellison-Institute-Of-Technology | 🆕 Automation Scientist | Oxford, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ellison-institute-of-technology-automation-scientist-7CB983363F/) |
 | Litmus | 🆕 Industrial Engineering Intern - Summer 2027 | Santa Clara, California | $28 per hour | [View & apply](https://aigradjobs.com/jobs/litmus-industrial-engineering-intern-summer-2027-429f682a-10b/) |
-| Fanduel | 🆕 Canada Research &#38; Insights Co-Op - Winter/Summer 2027 | Toronto Downtown Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fanduel-canada-research-insights-co-op-winter-summer-2027-8496320/) |
+| Fanduel | 🆕 Canada Research &#38; Insights Co-Op - Winter/Summer 2027 | Toronto Downtown Office | $25 - $30 CAD | [View & apply](https://aigradjobs.com/jobs/fanduel-canada-research-insights-co-op-winter-summer-2027-8496320/) |
 | Fanduel | 🆕 Data Scientist (All Levels) | Jersey City, New Jersey, United States | $100,000 - $145,000 USD | [View & apply](https://aigradjobs.com/jobs/fanduel-data-scientist-all-levels-8471896/) |
 | Fanduel | 🆕 Analytics Engineer | New York City | $98,000 - $122,000 USD | [View & apply](https://aigradjobs.com/jobs/fanduel-analytics-engineer-8357302/) |
-| Fanduel | 🆕 Canada Commercial Co-Op - Winter/Summer 2027 | Toronto, Ontario, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fanduel-canada-commercial-co-op-winter-summer-2027-8314961/) |
+| Fanduel | 🆕 Canada Commercial Co-Op - Winter/Summer 2027 | Toronto, Ontario, Canada | $25 - $30 CAD | [View & apply](https://aigradjobs.com/jobs/fanduel-canada-commercial-co-op-winter-summer-2027-8314961/) |
 | Fanduel | 🆕 Data Scientist, Risk | Jersey City, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fanduel-data-scientist-risk-8303304/) |
 | Guidepointsecurity | 🆕 Associate IGA Engineer (Remote in the US) | Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/guidepointsecurity-associate-iga-engineer-remote-in-the-us-6296339004/) |
 | Asm | 🆕 Engineer I, Surface Technology | US &#62; Arizona &#62; Phoenix | Not disclosed | [View & apply](https://aigradjobs.com/jobs/asm-engineer-i-surface-technology-5056583101/) |
@@ -48,10 +72,10 @@ Last refreshed: 2026-12-17 20:33 UTC.
 | Thirdbridge | 🆕 Graduate Associate, Client Services - Swedish Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-swedish-speaker-2027-star-4921766101/) |
 | Thirdbridge | 🆕 Graduate Associate, Client Services - Norwegian Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-norwegian-speaker-2027-st-4921765101/) |
 | Thirdbridge | 🆕 Graduate Associate, Client Services - Nordic Languages Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-nordic-languages-speaker--4921763101/) |
-| Thirdbridge | 🆕 Graduate Associate, Client Services - Danish Speaker (2027 Start) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-danish-speaker-2027-start-4921762101/) |
-| Thirdbridge | 🆕 Graduate Associate, Client Services (2027 Start) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-2027-start-4921757101/) |
-| Thirdbridge | 🆕 Graduate Associate, Client Services - German Speaker (2027 Start) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-german-speaker-2027-start-4921748101/) |
-| Thirdbridge | 🆕 Graduate Associate, Client Services - French Speaker (2027 Start) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-french-speaker-2027-start-4921747101/) |
+| Thirdbridge | 🆕 Graduate Associate, Client Services - Danish Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-danish-speaker-2027-start-4921762101/) |
+| Thirdbridge | 🆕 Graduate Associate, Client Services (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-2027-start-4921757101/) |
+| Thirdbridge | 🆕 Graduate Associate, Client Services - German Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-german-speaker-2027-start-4921748101/) |
+| Thirdbridge | 🆕 Graduate Associate, Client Services - French Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-french-speaker-2027-start-4921747101/) |
 | Theaa1 | 🆕 Graduate Pricing Analyst | Basingstoke, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/theaa1-graduate-pricing-analyst-744000167689/) |
 | Theaa1 | 🆕 Graduate Pricing Analyst | London, , United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/theaa1-graduate-pricing-analyst-744000167689/) |
 | Lexroom | 🆕 Junior Software Engineer | Milan · Hybrid | €30K – €50K | [View & apply](https://aigradjobs.com/jobs/lexroom-junior-software-engineer-7b7a11b0-d86/) |
@@ -137,30 +161,6 @@ Last refreshed: 2026-12-17 20:33 UTC.
 | Psiquantum | Mechanical Design Engineer – Photonic Hardware | Daresbury, England | Not disclosed | [View & apply](https://aigradjobs.com/jobs/psiquantum-mechanical-design-engineer-photonic-hardware-7727655003/) |
 | Infomedics | Junior Software Engineer | Heemstede, Noord-Holland, Nederland | €47,000 to €58,000 gross per year | [View & apply](https://aigradjobs.com/jobs/infomedics-junior-software-engineer-2845936/) |
 | Gdmsi | Junior Electronics Engineer | Hastings, England, United Kingdom | up to £33,000 | [View & apply](https://aigradjobs.com/jobs/gdmsi-junior-electronics-engineer-744000167448/) |
-| New-Flyer | Student Engineering Intern | Winnipeg, Manitoba, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/new-flyer-student-engineering-intern-17723449F7/) |
-| Netic | Forward Deployed Engineer (New Grad) | San Francisco | $145K – $330K | [View & apply](https://aigradjobs.com/jobs/netic-forward-deployed-engineer-new-grad-6cf904cf-685/) |
-| Netic | Software Engineer, Product (New Grad) | San Francisco | $145K – $330K | [View & apply](https://aigradjobs.com/jobs/netic-software-engineer-product-new-grad-6186933a-249/) |
-| Netic | Software Engineer, Intern | San Francisco | $145K – $175K | [View & apply](https://aigradjobs.com/jobs/netic-software-engineer-intern-4fdf0ad2-7cc/) |
-| Netic | Software Engineer, Gap Year | San Francisco | $145K – $330K | [View & apply](https://aigradjobs.com/jobs/netic-software-engineer-gap-year-4d3b7dba-bfc/) |
-| Hasbro | 2027 Summer IT &#38; Software Internships | Renton, Washington, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hasbro-2027-summer-it-software-internships-4439483009/) |
-| Deloittenz | 2027 Graduate &#124; Business Advisory &#124; Wellington | Wellington, Wellington Region, New Zealand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenz-2027-graduate-business-advisory-wellington-600000000164/) |
-| Deloittenz | 2027 Graduate &#124; China Services Group &#124; Auckland | Auckland, Auckland, New Zealand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenz-2027-graduate-china-services-group-auckland-600000000162/) |
-| Deloittenz | 2027 Graduate &#124; Audit &#124; Wellington | Wellington, Wellington Region, New Zealand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenz-2027-graduate-audit-wellington-600000000160/) |
-| Deloittenz | 2027 Graduate &#124; Business Advisory &#124; Dunedin | Dunedin, Otago Region, New Zealand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenz-2027-graduate-business-advisory-dunedin-600000000156/) |
-| Coreweave | Software Engineer, Infrastructure Execute | New York, NY / San Francisco, CA / Bellevue, WA | $120,000 to $160,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-software-engineer-infrastructure-execute-4734118006/) |
-| Coreweave | Software Engineer, Weave - W&#38;B | San Francisco, CA / Bellevue, WA | $120,000 to $160,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-software-engineer-weave-w-b-4718129006/) |
-| Clera | Robot Learning Engineer, Entry-Level | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robot-learning-engineer-entry-level-76152e3f-120/) |
-| Clera | Founding Engineer | San Francisco | $150K – $250K | [View & apply](https://aigradjobs.com/jobs/clera-founding-engineer-654125b1-dd7/) |
-| Clera | Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-50950a8e-f52/) |
-| Clera | Research Engineer, Privacy and Anonymization | San Francisco | $130K – $225K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-privacy-and-anonymization-48aba789-583/) |
-| Clera | Founders Associate Intern | Berlin | €28.8K | [View & apply](https://aigradjobs.com/jobs/clera-founders-associate-intern-29d019b7-7fc/) |
-| Clera | Product Engineer Intern, Mobile | United States | $4,000 to $8,000 per month | [View & apply](https://aigradjobs.com/jobs/clera-product-engineer-intern-mobile-29296ec4-389/) |
-| Clera | Operations Intern | remote | $20 to $25 per hour | [View & apply](https://aigradjobs.com/jobs/clera-operations-intern-027793ae-642/) |
-| Reindeer-Ai | AI Solutions Engineer | Tel Aviv · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/reindeer-ai-ai-solutions-engineer-e521c520-803/) |
-| Adobe | 2027 University Graduate - Machine Learning Engineer | San Jose, California, US | $128,000 - $238,600 annually | [View & apply](https://aigradjobs.com/jobs/adobe-2027-university-graduate-machine-learning-engineer-d6a93ce6e692/) |
-| Adobe | 2027 University Graduate - Research Scientist/Engineer | San Jose, California, US | $128,000 - $238,600 annually | [View & apply](https://aigradjobs.com/jobs/adobe-2027-university-graduate-research-scientist-engineer-ba99c12e6973/) |
-| Adobe | 2027 University Graduate - Research Scientist/Engineer | San Francisco, California, US | $128,000 - $238,600 annually | [View & apply](https://aigradjobs.com/jobs/adobe-2027-university-graduate-research-scientist-engineer-734604766779/) |
-| Smxtech | Junior Data Engineer (5566) | United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smxtech-junior-data-engineer-5566-7982420003/) |
 
 ## About
 
