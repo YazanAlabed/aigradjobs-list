@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2185 active listings · 43 first seen in the past 24h · 151 remote listings**
-Last refreshed: 2026-12-18 20:34 UTC.
+**2211 active listings · 69 first seen in the past 24h · 151 remote listings**
+Last refreshed: 2026-12-19 04:52 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,33 @@ Last refreshed: 2026-12-18 20:34 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Peec | 🆕 Visiting Analytics Engineer | Berlin | €3K per month | [View & apply](https://aigradjobs.com/jobs/peec-visiting-analytics-engineer-69de4fe6-b41/) |
+| Reonic | 🆕 Intern Solutions Engineer - DACH (AI x Greentech) (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/reonic-intern-solutions-engineer-dach-ai-x-greentech-m-f-d-dbd7c323-b41/) |
+| Reonic | 🆕 Go-to-Market AI &#38; Data Intern (AI x Greentech) (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/reonic-go-to-market-ai-data-intern-ai-x-greentech-m-f-d-79d56c30-6b6/) |
+| Reonic | 🆕 Venture Development Intern - New Products (AI x Greentech) (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/reonic-venture-development-intern-new-products-ai-x-greentech-m-f-d-5b1d3176-991/) |
+| Debrauwblackstonewestbroek1 | 🆕 Werkstudent - Data, Privacy &#38; Platform Enforcement | Amsterdam, NH, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/debrauwblackstonewestbroek1-werkstudent-data-privacy-platform-enforcement-744000164819/) |
+| Usconec | 🆕 Quality Assurance Engineer | Hickory, North Carolina, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/usconec-quality-assurance-engineer-4343628009/) |
+| Gigaml | 🆕 Forward Deployed Engineer I/II | San Francisco | $100K – $190K | [View & apply](https://aigradjobs.com/jobs/gigaml-forward-deployed-engineer-i-ii-ea4abfde-77d/) |
+| Gigaml | 🆕 Software Engineer I / II | New York | $160K – $250K | [View & apply](https://aigradjobs.com/jobs/gigaml-software-engineer-i-ii-ba9b543d-e85/) |
+| Gigaml | 🆕 Software Engineer I / II | San Francisco | $160K – $250K | [View & apply](https://aigradjobs.com/jobs/gigaml-software-engineer-i-ii-96f0c2f8-3d9/) |
+| Advansys-Esc-1 | 🆕 Junior NodeJS Developer | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/advansys-esc-1-junior-nodejs-developer-75D6471861/) |
+| Cambridgeconsultantslimited | 🆕 Graduate Technology Strategy Analyst, Physical Sciences / Engineering (2027 start) | United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cambridgeconsultantslimited-graduate-technology-strategy-analyst-physical-sciences-engin-5014008101/) |
+| Cambridgeconsultantslimited | 🆕 AI Engineering Internship (2027 start) | United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cambridgeconsultantslimited-ai-engineering-internship-2027-start-4995820101/) |
+| Cambridgeconsultantslimited | 🆕 Software Engineering Internship (2027 start) | United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cambridgeconsultantslimited-software-engineering-internship-2027-start-4995733101/) |
+| Cambridgeconsultantslimited | 🆕 Graduate Mechanical Engineer - Fluids (2027 start) | United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cambridgeconsultantslimited-graduate-mechanical-engineer-fluids-2027-start-4971999101/) |
+| Cambridgeconsultantslimited | 🆕 Software Engineering Internship - Healthcare (2027 start) | United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cambridgeconsultantslimited-software-engineering-internship-healthcare-2027-start-4971704101/) |
+| Cambridgeconsultantslimited | 🆕 Graduate Technology Strategy Analyst, Telecommunications (2027 start) | United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cambridgeconsultantslimited-graduate-technology-strategy-analyst-telecommunications-2027-4965215101/) |
+| Intersystems | 🆕 Technical Services Co-op | Boston, MA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/intersystems-technical-services-co-op-8200550003/) |
+| Intersystems | 🆕 Technical Graduate | Edinburgh, UK; Windsor, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/intersystems-technical-graduate-7998006003/) |
+| Intersystems | 🆕 Sales Engineer Intern | Santiago | Not disclosed | [View & apply](https://aigradjobs.com/jobs/intersystems-sales-engineer-intern-7813050003/) |
+| Goventi | 🆕 Systems Analyst Intern – Performance Analytics | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goventi-systems-analyst-intern-performance-analytics-d37f0740-7a6/) |
+| Trackman | 🆕 Operational Engineer – Phoenix, Arizona | Phoenix, Arizona, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trackman-operational-engineer-phoenix-arizona-2884423/) |
+| Trackman | 🆕 Manufacturing Engineer | Hørsholm, Sjælland, Denmark | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trackman-manufacturing-engineer-2862220/) |
+| Samsungresearchamericainternship | 🆕 2027 Summer Intern, Speech Research (Voice Isolation) | 665 Clyde Avenue, Mountain View, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungresearchamericainternship-2027-summer-intern-speech-research-voice-isolation-8983715002/) |
+| Samsungresearchamericainternship | 🆕 2027 Summer Intern, Tech Incubation &#38; Acceleration | 665 Clyde Avenue, Mountain View, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungresearchamericainternship-2027-summer-intern-tech-incubation-acceleration-8981580002/) |
+| Samsungresearchamericainternship | 🆕 2027 Summer Intern, Open Innovation, Visual Display Partnerships | 665 Clyde Avenue, Mountain View, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungresearchamericainternship-2027-summer-intern-open-innovation-visual-display-partnershi-8981435002/) |
+| Instalilyai | 🆕 Software Engineer I, General - Toronto | Toronto | $70,000 - $90,000 CAD per year | [View & apply](https://aigradjobs.com/jobs/instalilyai-software-engineer-i-general-toronto-4421635009/) |
+| Persona.Ai | 🆕 Engineer I, Perception | Houston, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/persona-ai-engineer-i-perception-7f823766-f87/) |
 | Amazon | 🆕 2027 Applied Scientist internship - Frontier AI &#38; Robotics, Amazon University Talent Acquisition | CH, Zurich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/amazon-2027-applied-scientist-internship-frontier-ai-robotics-amazo-346dd83a607a/) |
 | Aircallioinc | 🆕 GTM Enablement Intern | Paris Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aircallioinc-gtm-enablement-intern-4317470009/) |
 | Deltaelectronics | 🆕 Failure Analysis Engineer Intern | Helmond, NB, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deltaelectronics-failure-analysis-engineer-intern-744000161849/) |
@@ -50,7 +77,6 @@ Last refreshed: 2026-12-18 20:34 UTC.
 | Roku | 🆕 Software Engineer, Early Careers AI/UI | San Jose, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineer-early-careers-ai-ui-8188704/) |
 | Eneba | 🆕 Software Engineer (paid internship) | Kaunas | 650–1300 €/month | [View & apply](https://aigradjobs.com/jobs/eneba-software-engineer-paid-internship-7165fca1-a4a/) |
 | Endava | 🆕 Software Engineer — Agentic Delivery | London, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/endava-software-engineer-agentic-delivery-744000166651/) |
-| Clera | 🆕 AI Researcher / Engineer | United States | $1M | [View & apply](https://aigradjobs.com/jobs/clera-ai-researcher-engineer-ed478508-c73/) |
 | Clera | 🆕 AI Engineering Intern | Munich | €20K – €30K | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-8ac1ca93-b14/) |
 | Clera | 🆕 GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-79972d70-a4f/) |
 | Goaly | 🆕 AI Infra Engineer -- Early Career | Palo Alto, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goaly-ai-infra-engineer-early-career-22f06817-02e/) |
@@ -135,32 +161,6 @@ Last refreshed: 2026-12-18 20:34 UTC.
 | Celonis | Associate Applied (AI) Value Engineer (France) - Orbit Program | Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/celonis-associate-applied-ai-value-engineer-france-orbit-program-7986212003/) |
 | Westerndigital | Equipment Firmware &#38; Software Engineer (0-2 yrs experience) | Shenzhen, Guangdong Province, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/westerndigital-equipment-firmware-software-engineer-0-2-yrs-experience-744000165665/) |
 | Airspace-Intelligence.Com | Software Engineer Intern (Summer '27) | Boston, US | Not disclosed | [View & apply](https://aigradjobs.com/jobs/airspace-intelligence-com-software-engineer-intern-summer-27-210a7893-d9e/) |
-| Keepersecurity | Communications Intern | Remote, US | Not disclosed | [View & apply](https://aigradjobs.com/jobs/keepersecurity-communications-intern-4360734009/) |
-| Opswat | IT Intern | San Francisco, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/opswat-it-intern-4757756005/) |
-| Opswat | GTM System Analyst Intern - Enterprise Platform | Ho Chi Minh City, Ho Chi Minh City, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/opswat-gtm-system-analyst-intern-enterprise-platform-4658920005/) |
-| Terrapowerllc | AI Developer Intern | Bellevue, WA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/terrapowerllc-ai-developer-intern-4557005009/) |
-| Terrapowerllc | Operations Technical Data Intern | Everett, WA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/terrapowerllc-operations-technical-data-intern-4535630009/) |
-| Terrapowerllc | Fuel Delivery Support Intern | Bellevue, WA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/terrapowerllc-fuel-delivery-support-intern-4535613009/) |
-| Cssmerge | Full Stack Engineer | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-full-stack-engineer-8982048002/) |
-| Cssmerge | Product Development Intern - Hardware Documentation | Nova Lima, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-product-development-intern-hardware-documentation-8982043002/) |
-| Cssmerge | Robotics &#38; Autonomous Systems Intern - AHS Operations &#38; Diagnostics | Nova Lima, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-robotics-autonomous-systems-intern-ahs-operations-diagnostic-8982040002/) |
-| Cssmerge | Industrial Engineering Intern - Operations &#38; Process Excellence | Nova Lima, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-industrial-engineering-intern-operations-process-excellence-8982037002/) |
-| Cssmerge | Robotics Application Engineer | San Francisco, CA | $114,000 - $144,000 per year | [View & apply](https://aigradjobs.com/jobs/cssmerge-robotics-application-engineer-8982031002/) |
-| Cssmerge | Full Stack Engineer | Belo Horizonte, BRA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cssmerge-full-stack-engineer-8982027002/) |
-| Cssmerge | Operations Intern | San Francisco, CA | $20.00 per hour | [View & apply](https://aigradjobs.com/jobs/cssmerge-operations-intern-8980717002/) |
-| Cssmerge | Electrical Engineering Intern | San Francisco, CA | $50.00 per hour | [View & apply](https://aigradjobs.com/jobs/cssmerge-electrical-engineering-intern-8980583002/) |
-| Cssmerge | Manufacturing Intern | San Francisco, CA | $50.00 per hour | [View & apply](https://aigradjobs.com/jobs/cssmerge-manufacturing-intern-8980571002/) |
-| Cssmerge | AI Researcher - New Grad (BS/MS) | San Francisco, CA | $170,000 per year | [View & apply](https://aigradjobs.com/jobs/cssmerge-ai-researcher-new-grad-bs-ms-8980549002/) |
-| Nbcuniversal3 | NBC Sports Bay Area &#38; California - Programming Intern - Summer 2027 | San Francisco, CALIFORNIA, United States | $19.61 per hour | [View & apply](https://aigradjobs.com/jobs/nbcuniversal3-nbc-sports-bay-area-california-programming-intern-summer-202-744000159947/) |
-| Nbcuniversal3 | Product Management UX Intern (Hayu) | London, , United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nbcuniversal3-product-management-ux-intern-hayu-744000159681/) |
-| Sia | Junior engineer | Amsterdam, NH, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-junior-engineer-744000166922/) |
-| Sia | Final year internship - Data Scientist &#38; AI Consultant | Paris, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-final-year-internship-data-scientist-ai-consultant-744000166888/) |
-| Sia | Junior Engineer | Brussels, , Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-junior-engineer-744000166676/) |
-| Sia | Junior Engineer | Antwerp, , Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-junior-engineer-744000166675/) |
-| Sia | Final year internship - Operations Research Consultant | Paris, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sia-final-year-internship-operations-research-consultant-744000166388/) |
-| Applied | Software Engineer – Data Intelligence (Sunnyvale, CA) | Sunnyvale | $152,797 – $195,100 | [View & apply](https://aigradjobs.com/jobs/applied-software-engineer-data-intelligence-sunnyvale-ca-3ae58e77-49f/) |
-| Averydennison | Data Analysis Engineer | Bao Ding Shi, He Bei Sheng, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/averydennison-data-analysis-engineer-744000161214/) |
-| Averydennison | Graduate Program - Operations / Manufacturing | Turnhout, Vlaanderen, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/averydennison-graduate-program-operations-manufacturing-744000160884/) |
 
 ## About
 
