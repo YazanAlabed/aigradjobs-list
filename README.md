@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2225 active listings · 78 first seen in the past 24h · 148 remote listings**
-Last refreshed: 2026-12-19 16:48 UTC.
+**2263 active listings · 135 first seen in the past 24h · 143 remote listings**
+Last refreshed: 2026-12-19 19:46 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,11 +11,68 @@ Last refreshed: 2026-12-19 16:48 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Revel8 | 🆕 Applied AI Intern – Go-to-Market (all genders) | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/revel8-applied-ai-intern-go-to-market-all-genders-2909009/) |
+| Revel8 | 🆕 Applied AI Engineer Intern (all genders) | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/revel8-applied-ai-engineer-intern-all-genders-2463073/) |
+| Freeformfuturecorp | 🆕 FPGA Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | $125,000-$150,000 | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-fpga-engineer-new-grad-summer-2027-8016243003/) |
+| Freeformfuturecorp | 🆕 Process Engineering Intern (Spring 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-process-engineering-intern-spring-2027-8013424003/) |
+| Freeformfuturecorp | 🆕 Additive Engineering Intern (Spring 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-additive-engineering-intern-spring-2027-8013423003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineering Intern (Spring 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineering-intern-spring-2027-8013422003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineering Intern, CNC Machining (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineering-intern-cnc-machining-summer-2027-8004101003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineer, CNC Machining (New Grad Summer 2027) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineer-cnc-machining-new-grad-summer-2027-8004100003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineer, CNC Machining (New Grad December 2026) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineer-cnc-machining-new-grad-december-2026-8004026003/) |
+| Freeformfuturecorp | 🆕 Electrical Engineering Intern (Spring 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $32/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-electrical-engineering-intern-spring-2027-7982398003/) |
+| Freeformfuturecorp | 🆕 Additive Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-additive-engineering-intern-summer-2027-7963719003/) |
+| Freeformfuturecorp | 🆕 Mechanical Engineering Intern (Spring 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-mechanical-engineering-intern-spring-2027-7921114003/) |
+| Freeformfuturecorp | 🆕 Materials Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-materials-engineering-intern-summer-2027-7907965003/) |
+| Freeformfuturecorp | 🆕 Software Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | $125,000-$150,000 | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-software-engineer-new-grad-summer-2027-7895902003/) |
+| Freeformfuturecorp | 🆕 Process Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-process-engineer-new-grad-summer-2027-7895822003/) |
+| Freeformfuturecorp | 🆕 Process Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-process-engineering-intern-summer-2027-7895787003/) |
+| Freeformfuturecorp | 🆕 Materials Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-materials-engineer-new-grad-summer-2027-7895783003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineer-new-grad-summer-2027-7895758003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineering-intern-summer-2027-7895700003/) |
+| Freeformfuturecorp | 🆕 Electrical Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | $105,000-$120,000 | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-electrical-engineer-new-grad-summer-2027-7895658003/) |
+| Freeformfuturecorp | 🆕 Electrical Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $32/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-electrical-engineering-intern-summer-2027-7895657003/) |
+| Freeformfuturecorp | 🆕 Mechanical Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $30/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-mechanical-engineering-intern-summer-2027-7894117003/) |
+| Freeformfuturecorp | 🆕 Additive Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-additive-engineer-new-grad-summer-2027-7894104003/) |
+| Freeformfuturecorp | 🆕 Mechanical Engineer (New Grad Summer 2027) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-mechanical-engineer-new-grad-summer-2027-7894094003/) |
+| Freeformfuturecorp | 🆕 Software Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Engineering Intern/Undergraduate: $34/hour | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-software-engineering-intern-summer-2027-7872198003/) |
+| Freeformfuturecorp | 🆕 Materials Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-materials-engineer-new-grad-december-2026-7827091003/) |
+| Freeformfuturecorp | 🆕 Process Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-process-engineer-new-grad-december-2026-7827086003/) |
+| Freeformfuturecorp | 🆕 Manufacturing Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-manufacturing-engineer-new-grad-december-2026-7826918003/) |
+| Freeformfuturecorp | 🆕 Additive Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-additive-engineer-new-grad-december-2026-7826912003/) |
+| Freeformfuturecorp | 🆕 Electrical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | $110,000-$125,000 | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-electrical-engineer-new-grad-december-2026-7826644003/) |
+| Freeformfuturecorp | 🆕 Software Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | $125,000-$150,000 | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-software-engineer-new-grad-december-2026-7826634003/) |
+| Freeformfuturecorp | 🆕 Mechanical Engineer (New Grad December 2026) | Los Angeles, CA (On-site) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/freeformfuturecorp-mechanical-engineer-new-grad-december-2026-7826615003/) |
+| Agentio | 🆕 Creator Partnerships Intern | New York, NY | $20 per hour | [View & apply](https://aigradjobs.com/jobs/agentio-creator-partnerships-intern-1ae32fca-410/) |
+| Worldquant | 🆕 Data Science Intern | Beijing OR Shanghai | Not disclosed | [View & apply](https://aigradjobs.com/jobs/worldquant-data-science-intern-4069460006/) |
+| Wavestone1 | 🆕 Stage de fin d'études - Consultant·e AI et Data Platform (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-consultant-e-ai-et-data-platform-h-f-744000164355/) |
+| Cowboyspace | 🆕 Tooling Design Engineer (Early Career I) | Kent, Washington | $116,000 - 148,500 annually | [View & apply](https://aigradjobs.com/jobs/cowboyspace-tooling-design-engineer-early-career-i-ecdf1819-cb0/) |
+| Cowboyspace | 🆕 Intern, Launch &#38; Satellite 2027 | Kent, Washington | Paid $1,800 weekly | [View & apply](https://aigradjobs.com/jobs/cowboyspace-intern-launch-satellite-2027-a2d4e530-785/) |
+| Illumio | 🆕 Corporate Communications Intern | Sunnyvale, California - HQ | $30 per hour | [View & apply](https://aigradjobs.com/jobs/illumio-corporate-communications-intern-50758019-0ad/) |
+| Delinea | 🆕 Technical Support Engineer II | Home Office (Belfast) · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/delinea-technical-support-engineer-ii-f62e9a53-323/) |
+| Figureai | 🆕 Middleware Intern &#91;Summer 2027&#93; | San Jose, CA | $40.00 to $45.00 per hour | [View & apply](https://aigradjobs.com/jobs/figureai-middleware-intern-summer-2027-4736967006/) |
+| Figureai | 🆕 Test Automation Intern &#91;Summer 2027&#93; | San Jose, CA | $40.00 to $45.00 per hour | [View & apply](https://aigradjobs.com/jobs/figureai-test-automation-intern-summer-2027-4736958006/) |
+| Figureai | 🆕 Developer Productivity Intern &#91;Summer 2027&#93; | San Jose, CA | $40.00 to $45.00 per hour | [View & apply](https://aigradjobs.com/jobs/figureai-developer-productivity-intern-summer-2027-4736955006/) |
+| Figureai | 🆕 Systems Integration Engineer Intern &#91;Winter 2027&#93; | San Jose, CA | $40.00 to $45.00 per hour | [View & apply](https://aigradjobs.com/jobs/figureai-systems-integration-engineer-intern-winter-2027-4736285006/) |
+| Palantir | 🆕 Forward Deployed Software Engineer, New Grad - Commercial | Warsaw, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/palantir-forward-deployed-software-engineer-new-grad-commercial-f10a06c2-058/) |
+| Palantir | 🆕 Full Stack Software Engineer - Sovereign AI Platform | London, United Kingdom · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/palantir-full-stack-software-engineer-sovereign-ai-platform-ed33f634-71c/) |
+| Palantir | 🆕 Full Stack Software Engineer - Sovereign AI Platform | New York, NY · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/palantir-full-stack-software-engineer-sovereign-ai-platform-8ed92b23-7e8/) |
+| Blackcanyonconsulting | 🆕 Junior Data Scientist | Bethesda, MD | Not disclosed | [View & apply](https://aigradjobs.com/jobs/blackcanyonconsulting-junior-data-scientist-8012994003/) |
+| Blackcanyonconsulting | 🆕 Junior/Mid Full Stack Software Engineer | NIH-Bethesda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/blackcanyonconsulting-junior-mid-full-stack-software-engineer-7715282003/) |
 | Se3 | 🆕 Design Working Student / Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/se3-design-working-student-intern-ec3cdffe-3f5/) |
+| Apptronik | 🆕 Mechanical Engineer – Structural Simulation &#38; Analysis | Austin, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptronik-mechanical-engineer-structural-simulation-analysis-6267259004/) |
+| Apptronik | 🆕 Mechanical Engineer - Actuation | Austin, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptronik-mechanical-engineer-actuation-6250027004/) |
+| Metgroup | 🆕 Junior Gas &#38; Power Data Engineer | Madrid, MD, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metgroup-junior-gas-power-data-engineer-744000163992/) |
 | Metgroup | 🆕 AI &#38; Automation Intern | Madrid, MD, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/metgroup-ai-automation-intern-744000163424/) |
 | Wehrtyou | 🆕 Data Scientist Intern - 2027 | London, United Kingdom; New York, NY, United States | Weekly base salary of 5,800 USD | [View & apply](https://aigradjobs.com/jobs/wehrtyou-data-scientist-intern-2027-8257369/) |
+| Wehrtyou | 🆕 Junior Electronic Trading Support Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wehrtyou-junior-electronic-trading-support-engineer-8170975/) |
+| Wehrtyou | 🆕 Hardware Design Engineer - 2027 Grads | New York, NY, United States | 300,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-hardware-design-engineer-2027-grads-8167807/) |
+| Wehrtyou | 🆕 Electronic Trading Operations Engineer - 2026/2027 Grads | Dublin, Ireland | 100,000 to 150,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-electronic-trading-operations-engineer-2026-2027-grads-8159996/) |
 | Wehrtyou | 🆕 Software Engineering Internship (C++ or Python) – Summer 2027 | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wehrtyou-software-engineering-internship-c-or-python-summer-2027-8052083/) |
-| Wehrtyou | 🆕 Hardware Engineer Internship - Summer 2027 | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wehrtyou-hardware-engineer-internship-summer-2027-7899574/) |
+| Wehrtyou | 🆕 Junior Trading Systems Engineer | Chicago, Illinois, United States; Dublin, Ireland; London, United Kingdom; New York, NY, United States | 120,000 to 160,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-junior-trading-systems-engineer-8046074/) |
+| Wehrtyou | 🆕 Junior Electronic Trading Support Engineer | Austin, TX, United States; Chicago, Illinois, United States; Dublin, Ireland; London, United Kingdom; New York, NY, United States | 100,000 to 150,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-junior-electronic-trading-support-engineer-7900186/) |
+| Wehrtyou | 🆕 Hardware Engineer Internship - Summer 2027 | New York, NY, United States | Weekly base salary of 5,800 USD | [View & apply](https://aigradjobs.com/jobs/wehrtyou-hardware-engineer-internship-summer-2027-7899574/) |
+| Wehrtyou | 🆕 Software Engineer – C++ | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States | 200,000 to 300,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-software-engineer-c-7392942/) |
 | Periodic-Labs | 🆕 Research Intern, Thin Films | Menlo Park, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/periodic-labs-research-intern-thin-films-2cfb099d-42f/) |
 | Nexthink | 🆕 Software Engineer (Intern) | Madrid, MD, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-software-engineer-intern-744000159632/) |
 | Quandela | 🆕 Community Engagement Intern - Quantum Education (H1/2027) | Massy, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quandela-community-engagement-intern-quantum-education-h1-2027-520B70C388/) |
@@ -104,63 +161,6 @@ Last refreshed: 2026-12-19 16:48 UTC.
 | Wearebeyondsports | 3D Artist Intern | Alkmaar | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wearebeyondsports-3d-artist-intern-8e43f399-ba2/) |
 | Ww | Service Desk Logistics Intern | United States - New York | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ww-service-desk-logistics-intern-5498869008/) |
 | Rebuildmanufacturing | High School Intern – Welding &#38; Fabrication | Rochester, NY | $18.00 per hour | [View & apply](https://aigradjobs.com/jobs/rebuildmanufacturing-high-school-intern-welding-fabrication-4764449005/) |
-| Trusteq-Gmbh | AI Engineer Intern (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-ai-engineer-intern-m-w-d-2938589/) |
-| Trusteq-Gmbh | Cybersecurity &#38; AI Intern / Working Student (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-cybersecurity-ai-intern-working-student-m-w-d-2922723/) |
-| Roku | AI Software Engineer, Early Careers | San Jose, California | $136,800 - $282,700 | [View & apply](https://aigradjobs.com/jobs/roku-ai-software-engineer-early-careers-8475677/) |
-| Roku | Software Engineering Internship Program (Summer 2027) | Manchester, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineering-internship-program-summer-2027-8345967/) |
-| Roku | Software Engineering Internship Program (Summer 2027) | Cambridge, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineering-internship-program-summer-2027-8345963/) |
-| Roku | AI Engineering Internship Program (Summer 2027) | Manchester, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-ai-engineering-internship-program-summer-2027-8345954/) |
-| Roku | AI Engineering Internship Program (Summer 2027) | Cambridge, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-ai-engineering-internship-program-summer-2027-8345947/) |
-| Roku | Software Engineer, Early Careers AI/UI | San Jose, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roku-software-engineer-early-careers-ai-ui-8188704/) |
-| Eneba | Software Engineer (paid internship) | Kaunas | 650–1300 €/month | [View & apply](https://aigradjobs.com/jobs/eneba-software-engineer-paid-internship-7165fca1-a4a/) |
-| Endava | Software Engineer — Agentic Delivery | London, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/endava-software-engineer-agentic-delivery-744000166651/) |
-| Clera | AI Engineering Intern | Munich | €20K – €30K | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-8ac1ca93-b14/) |
-| Clera | GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-79972d70-a4f/) |
-| Goaly | AI Infra Engineer -- Early Career | Palo Alto, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goaly-ai-infra-engineer-early-career-22f06817-02e/) |
-| Vertu-Agent | AI Automation Specialist | Nicaragua · Remote | $1,800–$2,500 USD/month | [View & apply](https://aigradjobs.com/jobs/vertu-agent-ai-automation-specialist-FFBE105135/) |
-| Mpsolutions | Rust Developer | Veszprém, Veszprém, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mpsolutions-rust-developer-ADDCD2FDE8/) |
-| Trainline | Intern Engineer | London · Hybrid | £30K | [View & apply](https://aigradjobs.com/jobs/trainline-intern-engineer-b0174860-8a9/) |
-| We-Are-Social-1 | Content Creator Intern (Art + Video) | Singapore, Central Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/we-are-social-1-content-creator-intern-art-video-D33DE47160/) |
-| Carousellgroup | People Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-people-intern-744000167623/) |
-| Carousellgroup | Engineering Intern (January Intake) | West Jakarta, Jakarta, Indonesia · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-engineering-intern-january-intake-744000165942/) |
-| Carousellgroup | Product Design Intern (Design Systems &#38; AI Workflows)&#95;Jan 2027 | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-product-design-intern-design-systems-ai-workflows-jan-2027-744000163422/) |
-| Carousellgroup | Fullstack Engineer Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-fullstack-engineer-intern-744000160442/) |
-| Digitalocean98 | Associate Cloud Support Engineer | Seattle | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351049/) |
-| Digitalocean98 | Associate Cloud Support Engineer | Denver | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351048/) |
-| Digitalocean98 | Associate Cloud Support Engineer | Boston | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351047/) |
-| Digitalocean98 | Associate Cloud Support Engineer | Austin | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351046/) |
-| Digitalocean98 | Associate Cloud Support Engineer | San Francisco | $29/hr - $37/hr | [View & apply](https://aigradjobs.com/jobs/digitalocean98-associate-cloud-support-engineer-8351045/) |
-| Cobot | Mechanical Engineer Intern – Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-mechanical-engineer-intern-rising-freshmen-sophomores-junior-f4dc3335-555/) |
-| Cobot | SWE Intern, Platform | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-platform-e51cd317-2fa/) |
-| Cobot | SWE Intern, Autonomy - Rising Freshmen, Sophomores &#38; Juniors | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-swe-intern-autonomy-rising-freshmen-sophomores-juniors-bd9e3402-4d7/) |
-| Cobot | Test Engineering Intern | Santa Clara | $20-$25/hr | [View & apply](https://aigradjobs.com/jobs/cobot-test-engineering-intern-588be72a-87f/) |
-| Cobot | AI Research Engineer Intern | Santa Clara | $50-$55/hr | [View & apply](https://aigradjobs.com/jobs/cobot-ai-research-engineer-intern-4ebb8088-8ef/) |
-| Nielseniq | Data Scientist | Shanghai, SH, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nielseniq-data-scientist-744000166879/) |
-| Ellison-Institute-Of-Technology | Junior Low Code Developer | Oxford, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ellison-institute-of-technology-junior-low-code-developer-8BCA0B213F/) |
-| Ellison-Institute-Of-Technology | Automation Scientist | Oxford, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ellison-institute-of-technology-automation-scientist-7CB983363F/) |
-| Litmus | Industrial Engineering Intern - Summer 2027 | Santa Clara, California | $28 per hour | [View & apply](https://aigradjobs.com/jobs/litmus-industrial-engineering-intern-summer-2027-429f682a-10b/) |
-| Fanduel | Canada Research &#38; Insights Co-Op - Winter/Summer 2027 | Toronto Downtown Office | $25 - $30 CAD | [View & apply](https://aigradjobs.com/jobs/fanduel-canada-research-insights-co-op-winter-summer-2027-8496320/) |
-| Fanduel | Data Scientist (All Levels) | Jersey City, New Jersey, United States | $100,000 - $145,000 USD | [View & apply](https://aigradjobs.com/jobs/fanduel-data-scientist-all-levels-8471896/) |
-| Fanduel | Analytics Engineer | New York City | $98,000 - $122,000 USD | [View & apply](https://aigradjobs.com/jobs/fanduel-analytics-engineer-8357302/) |
-| Fanduel | Canada Commercial Co-Op - Winter/Summer 2027 | Toronto, Ontario, Canada | $25 - $30 CAD | [View & apply](https://aigradjobs.com/jobs/fanduel-canada-commercial-co-op-winter-summer-2027-8314961/) |
-| Fanduel | Data Scientist, Risk | Jersey City, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fanduel-data-scientist-risk-8303304/) |
-| Guidepointsecurity | Associate IGA Engineer (Remote in the US) | Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/guidepointsecurity-associate-iga-engineer-remote-in-the-us-6296339004/) |
-| Asm | Engineer I, Surface Technology | US &#62; Arizona &#62; Phoenix | Not disclosed | [View & apply](https://aigradjobs.com/jobs/asm-engineer-i-surface-technology-5056583101/) |
-| Thirdbridge | Graduate Programme - Commercial (UAE National Only) | Dubai | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-programme-commercial-uae-national-only-5073287101/) |
-| Thirdbridge | Graduate Associate, Client Services - Korean Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-korean-speaker-2027-start-5055139101/) |
-| Thirdbridge | Research Associate, Library | New York | $77,000+ | [View & apply](https://aigradjobs.com/jobs/thirdbridge-research-associate-library-5041391101/) |
-| Thirdbridge | Graduate Associate, Client Services (January 2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-january-2027-start-4974650101/) |
-| Thirdbridge | Graduate Associate, Client Services - Italian Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-italian-speaker-2027-star-4974644101/) |
-| Thirdbridge | Graduate Associate, Client Services - French Speaker (January Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-french-speaker-january-st-4974641101/) |
-| Thirdbridge | Graduate Associate, Client Services - Polish Speaker | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-polish-speaker-4971073101/) |
-| Thirdbridge | Graduate Associate, Client Services - Italian Speaker | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-italian-speaker-4971064101/) |
-| Thirdbridge | Graduate Associate, Client Services - Italian Speaker (January 2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-italian-speaker-january-2-4971060101/) |
-| Thirdbridge | Graduate Associate, Client Services - German Speaker | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-german-speaker-4971054101/) |
-| Thirdbridge | Graduate Associate, Client Services - French Speaker | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-french-speaker-4971031101/) |
-| Thirdbridge | Research Associate, Library | Dallas | $66,000+ | [View & apply](https://aigradjobs.com/jobs/thirdbridge-research-associate-library-4950824101/) |
-| Thirdbridge | Graduate Associate, Client Services (m/w/d) - 2027 Startdaten | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-m-w-d-2027-startdaten-4921782101/) |
-| Thirdbridge | Graduate Associate, Client Services (m/f/d) - 2027 Start | Munich | €62,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-m-f-d-2027-start-4921781101/) |
-| Thirdbridge | Graduate Associate, Client Services - Polish Speaker (2027 Start) | London | £51,000–£68,000 | [View & apply](https://aigradjobs.com/jobs/thirdbridge-graduate-associate-client-services-polish-speaker-2027-start-4921767101/) |
 
 ## About
 
