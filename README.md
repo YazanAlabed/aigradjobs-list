@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2341 active listings · 204 first seen in the past 24h · 144 remote listings**
-Last refreshed: 2026-12-20 04:42 UTC.
+**2334 active listings · 185 first seen in the past 24h · 142 remote listings**
+Last refreshed: 2026-12-20 16:27 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,15 @@ Last refreshed: 2026-12-20 04:42 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Lvcollective | 🆕 Video Production Intern Spring 2027 | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lvcollective-video-production-intern-spring-2027-4A6F867C9F/) |
+| Instacart | 🆕 Data Science PhD Intern | United States - Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instacart-data-science-phd-intern-8488275/) |
+| Revolutionmedicines | 🆕 Intern, R&#38;D Information Operations, Research Informatics | Redwood City, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/revolutionmedicines-intern-r-d-information-operations-research-informatics-8238215003/) |
+| Braze | 🆕 Application Security Intern | New York City | $60/hour | [View & apply](https://aigradjobs.com/jobs/braze-application-security-intern-8494675/) |
+| Rubrik | 🆕 Software Engineering Intern, Summer 2027 | Palo Alto, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rubrik-software-engineering-intern-summer-2027-8187334/) |
+| Adaptyv | 🆕 Business Operations (Intern / Working Student) | Lausanne | Not disclosed | [View & apply](https://aigradjobs.com/jobs/adaptyv-business-operations-intern-working-student-b0644880-ba6/) |
+| Roblox | 🆕 &#91;2027&#93; Machine Learning Engineer, Early Career | San Mateo, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roblox-2027-machine-learning-engineer-early-career-8486186/) |
+| Roblox | 🆕 &#91;2027&#93; Analytics Data Product Intern | San Mateo, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/roblox-2027-analytics-data-product-intern-8347779/) |
+| Samsara | 🆕 Software Engineering Internship - London | London - UK2 | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsara-software-engineering-internship-london-8082093/) |
 | Faradayfuture | 🆕 SDK Platform Engineer | El Segundo, California, United States | $80,000 - $120,000 | [View & apply](https://aigradjobs.com/jobs/faradayfuture-sdk-platform-engineer-8036218003/) |
 | Faradayfuture | 🆕 Robotics Data Operator Intern | El Segundo, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faradayfuture-robotics-data-operator-intern-7828531003/) |
 | Faradayfuture | 🆕 Robotics Data Operator | El Segundo, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faradayfuture-robotics-data-operator-7828491003/) |
@@ -152,15 +161,6 @@ Last refreshed: 2026-12-20 04:42 UTC.
 | Wehrtyou | 🆕 Hardware Design Engineer - 2027 Grads | New York, NY, United States | 300,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-hardware-design-engineer-2027-grads-8167807/) |
 | Wehrtyou | 🆕 Electronic Trading Operations Engineer - 2026/2027 Grads | Dublin, Ireland | 100,000 to 150,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-electronic-trading-operations-engineer-2026-2027-grads-8159996/) |
 | Wehrtyou | 🆕 Software Engineering Internship (C++ or Python) – Summer 2027 | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States; Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wehrtyou-software-engineering-internship-c-or-python-summer-2027-8052083/) |
-| Wehrtyou | 🆕 Junior Trading Systems Engineer | Chicago, Illinois, United States; Dublin, Ireland; London, United Kingdom; New York, NY, United States | 120,000 to 160,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-junior-trading-systems-engineer-8046074/) |
-| Wehrtyou | 🆕 Junior Electronic Trading Support Engineer | Austin, TX, United States; Chicago, Illinois, United States; Dublin, Ireland; London, United Kingdom; New York, NY, United States | 100,000 to 150,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-junior-electronic-trading-support-engineer-7900186/) |
-| Wehrtyou | 🆕 Hardware Engineer Internship - Summer 2027 | New York, NY, United States | Weekly base salary of 5,800 USD | [View & apply](https://aigradjobs.com/jobs/wehrtyou-hardware-engineer-internship-summer-2027-7899574/) |
-| Wehrtyou | 🆕 Software Engineer – C++ | Austin, TX, United States; Chicago, Illinois, United States; London, United Kingdom; New York, NY, United States | 200,000 to 300,000 USD per year | [View & apply](https://aigradjobs.com/jobs/wehrtyou-software-engineer-c-7392942/) |
-| Periodic-Labs | 🆕 Research Intern, Thin Films | Menlo Park, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/periodic-labs-research-intern-thin-films-2cfb099d-42f/) |
-| Nexthink | 🆕 Software Engineer (Intern) | Madrid, MD, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-software-engineer-intern-744000159632/) |
-| Quandela | 🆕 Community Engagement Intern - Quantum Education (H1/2027) | Massy, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quandela-community-engagement-intern-quantum-education-h1-2027-520B70C388/) |
-| Pilmicofoodscorporation | 🆕 Software Engineer Intern | Makati, Metro Manila, Philippines | Not disclosed | [View & apply](https://aigradjobs.com/jobs/pilmicofoodscorporation-software-engineer-intern-744000167538/) |
-| Deloittenordic | 🆕 Software Developer - Analyst | København, , Denmark | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenordic-software-developer-analyst-744000166600/) |
 
 ## About
 
