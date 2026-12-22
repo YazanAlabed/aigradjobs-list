@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2402 active listings · 104 first seen in the past 24h · 142 remote listings**
-Last refreshed: 2026-12-21 17:53 UTC.
+**2422 active listings · 67 first seen in the past 24h · 139 remote listings**
+Last refreshed: 2026-12-22 02:09 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,13 +11,37 @@ Last refreshed: 2026-12-21 17:53 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Hoyoverse | 🆕 Test Development Engineer - Entry Level | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hoyoverse-test-development-engineer-entry-level-68d044cb-57b/) |
+| Amax-1 | 🆕 Junior System Engineer | Fremont, California, United States | $80,000 and $95,000 | [View & apply](https://aigradjobs.com/jobs/amax-1-junior-system-engineer-C8FD3B365F/) |
+| Tulip | 🆕 Ecosystem Engineer Intern | Budapest, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-intern-7763805003/) |
+| Tulip | 🆕 Ecosystem Engineer Co-op | Somerville, MA | $25 - 27 per hour | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-co-op-7763800003/) |
+| Peripass | 🆕 Data Science Intern | Gent, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/peripass-data-science-intern-2395491/) |
+| Appier | 🆕 Software Engineer Intern, Ads Live Testing | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-software-engineer-intern-ads-live-testing-8382372/) |
+| Appier | 🆕 Technical Solution Engineer Intern (Ad cloud) | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-technical-solution-engineer-intern-ad-cloud-5001910/) |
+| Appier | 🆕 Technical Support/Solution Engineer - Enterprise Solutions (TW or JP or KR) | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-technical-support-solution-engineer-enterprise-solutions-tw--3267291/) |
+| Watney | 🆕 Software Engineer | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-software-engineer-df868f89-e15/) |
+| Watney | 🆕 Robotics Technician | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-robotics-technician-149fb389-48a/) |
+| Centerfield | 🆕 Software Engineer Intern (6-Month) | Los Angeles, California · Hybrid | $30 per hour | [View & apply](https://aigradjobs.com/jobs/centerfield-software-engineer-intern-6-month-05e6e18c-e4d/) |
+| Sap | 🆕 Junior Machine Learning Engineer – Enterprise Performance Management | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-junior-machine-learning-engineer-enterprise-performance-mana-7ef23fd232af/) |
 | Vendelux | 🆕 Data Intern | New York, NY · Hybrid | $18 – $20 per hour | [View & apply](https://aigradjobs.com/jobs/vendelux-data-intern-ec44a794-962/) |
 | Swissquote | 🆕 Digital Designer Intern | Gland, VD, Switzerland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/swissquote-digital-designer-intern-744000161750/) |
+| Quistor | 🆕 DACH Thesis: Using AI (LLM) in Process Modeling | Ettlingen, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quistor-dach-thesis-using-ai-llm-in-process-modeling-A3AD64C34A/) |
+| Opendatajobs | 🆕 Associate DevSecOps Engineer (Python, CI/CD) | Washington, District of Columbia, United States | $80,000 to $95,000 per year | [View & apply](https://aigradjobs.com/jobs/opendatajobs-associate-devsecops-engineer-python-ci-cd-8D66E46940/) |
+| Krafton | 🆕 2027 KRAFTON AI FELLOWSHIP PROGRAM | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/krafton-2027-krafton-ai-fellowship-program-8934574002/) |
+| Krafton | 🆕 2027 크래프톤 AI FELLOWSHIP PROGRAM 모집 | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/krafton-2027-ai-fellowship-program-8934573002/) |
+| Aevexaerospace | 🆕 Mechanical Engineer I | Baltimore, Maryland, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aevexaerospace-mechanical-engineer-i-5477740008/) |
 | Tanium | 🆕 Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tanium-software-engineering-intern-summer-2027-8181017/) |
 | Tanium | 🆕 Security Engineering Intern | Durham, NC (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tanium-security-engineering-intern-8176398/) |
+| First-Circle | 🆕 Junior Engineer | Manila, Metro Manila, Philippines | Not disclosed | [View & apply](https://aigradjobs.com/jobs/first-circle-junior-engineer-2E170E09D7/) |
+| First-Circle | 🆕 Junior Engineer (SEA) | Jakarta, Jakarta, Indonesia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/first-circle-junior-engineer-sea-158253A876/) |
+| Eqltech | 🆕 Infrastructure Engineer | Phoenix, Arizona, United States | $125,000 to $200,000+, depending on experience | [View & apply](https://aigradjobs.com/jobs/eqltech-infrastructure-engineer-A7180F0623/) |
 | Rilla | 🆕 Generalist Intern, 2027 | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-generalist-intern-2027-450c6d61-15d/) |
 | Rilla | 🆕 Software Engineer, New Grads | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-software-engineer-new-grads-123a6a38-c7f/) |
 | Rilla | 🆕 Software Engineering Intern, 2028 Grads | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-software-engineering-intern-2028-grads-0e111ca4-383/) |
+| Poseidonaero | 🆕 Mechanical Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-mechanical-engineer-c8197512-bb1/) |
+| Poseidonaero | 🆕 GNC Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-gnc-engineer-55756cf2-e83/) |
+| Poseidonaero | 🆕 Flight Software Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-flight-software-engineer-25344a49-499/) |
+| Mangroup | 🆕 Quantitative Developer - Systematic | China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mangroup-quantitative-developer-systematic-4908078101/) |
 | Aftershoot | 🆕 Product Quality Intern | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-product-quality-intern-2750546/) |
 | Aftershoot | 🆕 Cloud Platform Engineer (SDE 1) | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-cloud-platform-engineer-sde-1-2584087/) |
 | Aftershoot | 🆕 Machine Learning Intern | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-machine-learning-intern-2584084/) |
@@ -27,6 +51,7 @@ Last refreshed: 2026-12-21 17:53 UTC.
 | Etched | 🆕 Accelerator Software Engineer, Diagnostics and Debug | San Jose | Not disclosed | [View & apply](https://aigradjobs.com/jobs/etched-accelerator-software-engineer-diagnostics-and-debug-b03b607d-88e/) |
 | Sharkninjaoperatingllc | 🆕 Spring 2027: Social Content Studio Co-op (January to June) | CA - Irvine | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-spring-2027-social-content-studio-co-op-january-to-june-4733336006/) |
 | Sharkninjaoperatingllc | 🆕 Spring 2027: Social Shark Social Media &#38; Content Co-op, Canada (January to June) | Mississauga, Ontario, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-spring-2027-social-shark-social-media-content-co-op-canada-j-4733331006/) |
+| Sharkninjaoperatingllc | 🆕 Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-summer-2027-product-development-intern-ninja-may-to-august-4731398006/) |
 | Airbound | 🆕 Mechanical Engineer - Internship | Bangalore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/airbound-mechanical-engineer-internship-25b390f1-6cf/) |
 | Kairospower | 🆕 Applications Integration Engineer | Oak Ridge, TN | Not disclosed | [View & apply](https://aigradjobs.com/jobs/kairospower-applications-integration-engineer-6206174004/) |
 | Xdof | 🆕 Software Engineer | Jakarta Onsite | Not disclosed | [View & apply](https://aigradjobs.com/jobs/xdof-software-engineer-25db5cd8-097/) |
@@ -53,68 +78,68 @@ Last refreshed: 2026-12-21 17:53 UTC.
 | Rolandberger | 🆕 GenAI Consulting Intern (all genders) | Munich, BY, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rolandberger-genai-consulting-intern-all-genders-744000148171/) |
 | Optiverus | 🆕 Graduate ASIC Physical Design Engineer | Amsterdam, North Holland, Netherlands; London, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/optiverus-graduate-asic-physical-design-engineer-8985364002/) |
 | Optiverus | 🆕 Graduate ASIC Front-End Design Engineer | Amsterdam, North Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/optiverus-graduate-asic-front-end-design-engineer-8972196002/) |
-| Qumulo | 🆕 Software Development Engineer (New Grad / Entry Level) | Seattle (hybrid) | $110,000 - $140,000 annual base salary | [View & apply](https://aigradjobs.com/jobs/qumulo-software-development-engineer-new-grad-entry-level-e1cebc33-3bf/) |
-| Qumulo | 🆕 Software Development Engineer (Seattle) - Internship 2027 | Seattle (hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qumulo-software-development-engineer-seattle-internship-2027-43855947-3a8/) |
-| Samsungsemiconductor | 🆕 Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scranton) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-generative-ai-software-engineer-8227801003/) |
-| Samsungsemiconductor | 🆕 Intern, AI Storage Systems Engineering | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ai-storage-systems-engineering-8221383003/) |
-| Samsungsemiconductor | 🆕 Intern, LLM Inference Acceleration Architecture (MoE &#38; Attention–FFN Disaggregation) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-llm-inference-acceleration-architecture-moe-attention-8216717003/) |
-| Samsungsemiconductor | 🆕 Intern, SSD Firmware Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ssd-firmware-engineer-8208662003/) |
-| Samsungsemiconductor | 🆕 Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-architecture-research-engineer-agentic-ai-workload-ch-8208600003/) |
-| Samsungsemiconductor | 🆕 Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-architecture-research-engineer-moe-placement-for-serv-8208494003/) |
-| Samsungsemiconductor | 🆕 Intern, HBM Memory Architecture | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-hbm-memory-architecture-8206036003/) |
-| Samsungsemiconductor | 🆕 Intern, SSD Firmware Development | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ssd-firmware-development-8203058003/) |
-| Samsungsemiconductor | 🆕 Intern, ML Compiler (Kernel Auto-Tuning) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ml-compiler-kernel-auto-tuning-8203052003/) |
-| Samsungsemiconductor | 🆕 Intern, Compiler Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-compiler-engineer-8202902003/) |
-| Samsungsemiconductor | 🆕 Firmware Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-firmware-engineer-8202819003/) |
-| Samsungsemiconductor | 🆕 Intern, Serdes Analog Design Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-serdes-analog-design-engineer-8197312003/) |
-| Samsungsemiconductor | 🆕 Intern, AI System Architecture Research Scientist | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ai-system-architecture-research-scientist-8197305003/) |
-| Unit44 | 🆕 Innovation Intern | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit44-innovation-intern-744000167387/) |
-| Lucidya | 🆕 Entry-Level Software Engineer (Internship, Fresh Graduate) | Jeddah, Makkah Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lucidya-entry-level-software-engineer-internship-fresh-graduate-972E263571/) |
-| Lucidya | 🆕 Frontend Software Engineer - Saudi Only | Al Khobar, Eastern Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lucidya-frontend-software-engineer-saudi-only-8120FF802B/) |
-| Legendcareers | 🆕 Corporate IT Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-corporate-it-intern-4762629005/) |
-| Legendcareers | 🆕 Master Data Management &#38; Governance Intern | Raritan, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-master-data-management-governance-intern-4762592005/) |
-| Legendcareers | 🆕 Translational Data Science Intern | Somerset, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-translational-data-science-intern-4762580005/) |
-| Legendcareers | 🆕 Data Science, Omics Intern | Somerset, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-data-science-omics-intern-4762567005/) |
-| Legendcareers | 🆕 Commercial Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-commercial-intern-4762544005/) |
-| Legendcareers | 🆕 Data Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-data-intern-4745118005/) |
-| Ukatomicenergyauthority | 🆕 Year in Industry Student - Mechanical Engineer (IED) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-student-mechanical-engineer-ied-744000165697/) |
-| Ukatomicenergyauthority | 🆕 Year in Industry - R&#38;D Engineer | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-r-d-engineer-744000165697/) |
-| Ukatomicenergyauthority | 🆕 Year in Industry - Process Engineer (TFC) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-process-engineer-tfc-744000165696/) |
-| Ukatomicenergyauthority | 🆕 Year in Industry - Mechanical (Robotics) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-mechanical-robotics-744000165695/) |
-| Albert-Bartlett | 🆕 Category Executive (Graduate) | Airdrie, Scotland, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-category-executive-graduate-E5E0F1EEA1/) |
-| Albert-Bartlett | 🆕 Continuous Improvement Graduate | Airdrie, Scotland, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-continuous-improvement-graduate-E5B4A55D46/) |
-| Albert-Bartlett | 🆕 Continuous Improvement Graduate | Boston, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-continuous-improvement-graduate-E3909F4E54/) |
-| Bybit | 🆕 Java Backend Development Intern - Monitoring Platform | Hong Kong SAR; Kuala Lumpur, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bybit-java-backend-development-intern-monitoring-platform-5083488101/) |
-| Ercsystem | 🆕 AI Tools &#38; Automation Engineer (all genders) | eRC-System Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ercsystem-ai-tools-automation-engineer-all-genders-2940312/) |
-| Coreweave | 🆕 Associate AI Operations Engineer | Sunnyvale, CA | $83,000 to $110,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-associate-ai-operations-engineer-4736351006/) |
-| Clera | 🆕 Operations Intern | remote | $20 to $25 per hour | [View & apply](https://aigradjobs.com/jobs/clera-operations-intern-ceaba429-a14/) |
-| Clera | 🆕 Founding Product Engineer | Munich | €120K – €150K | [View & apply](https://aigradjobs.com/jobs/clera-founding-product-engineer-9903f0d3-4a1/) |
-| Clera | 🆕 Research Engineer, Synthetic Data | United States | $100K – $170K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-synthetic-data-927bbf18-fe1/) |
-| Clera | 🆕 Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-7f9a9f82-cd8/) |
-| Clera | 🆕 Product Engineer Intern, Mobile | United States | $4,000 to $8,000 per month | [View & apply](https://aigradjobs.com/jobs/clera-product-engineer-intern-mobile-75aac028-a5c/) |
-| Clera | 🆕 Software Engineer, Video Pipeline | San Francisco | $225K – $330K | [View & apply](https://aigradjobs.com/jobs/clera-software-engineer-video-pipeline-507d65f9-1bd/) |
-| Clera | 🆕 Research Engineer, Privacy and Anonymization | San Francisco | $130,000 to $225,000 annually | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-privacy-and-anonymization-29009c97-96d/) |
-| Gitai | 🆕 Mechanical Engineer | Los Angeles, California, United States | ENG-1: $100,000 – $125,000 per year | [View & apply](https://aigradjobs.com/jobs/gitai-mechanical-engineer-5258639008/) |
-| Abby-Care | 🆕 Applied AI Engineer | San Francisco · Hybrid | $175K – $235K | [View & apply](https://aigradjobs.com/jobs/abby-care-applied-ai-engineer-8b476294-628/) |
-| Crisprecruit | 🆕 Document Management and AI Assistant | Canton, MI | Not disclosed | [View & apply](https://aigradjobs.com/jobs/crisprecruit-document-management-and-ai-assistant-5301689007/) |
-| Workos | 🆕 Sales Development Engineer | San Francisco · Hybrid | $100K – $140K | [View & apply](https://aigradjobs.com/jobs/workos-sales-development-engineer-0b8ebc20-37a/) |
-| Starpath.Space | 🆕 Test Engineer - Space Solar | Carson, CA | $110K – $150K | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-space-solar-f521a141-007/) |
-| Starpath.Space | 🆕 Mechanical Engineer (Rotary Actuators) - Space Solar | Carson, CA | $100K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-rotary-actuators-space-solar-edf5e7fd-c8e/) |
-| Starpath.Space | 🆕 Manufacturing Engineer - Space Solar | Carson, CA | $100K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-manufacturing-engineer-space-solar-d7159e49-683/) |
-| Starpath.Space | 🆕 Intern/Associate Engineer - All Roles | Carson, CA | $70K – $90K | [View & apply](https://aigradjobs.com/jobs/starpath-space-intern-associate-engineer-all-roles-a67d20c0-c33/) |
-| Starpath.Space | 🆕 Mechanical Engineer (Structures) - Space Solar | Carson, CA | $100K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-structures-space-solar-9cd822a5-9d0/) |
-| Starpath.Space | 🆕 Electrical Engineer (Early) | Carson, CA | $115K – $135K | [View & apply](https://aigradjobs.com/jobs/starpath-space-electrical-engineer-early-77264155-64e/) |
-| Starpath.Space | 🆕 Chemical / Materials Engineer – Space Solar | Carson, CA | $125K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-chemical-materials-engineer-space-solar-581637f9-086/) |
-| Starpath.Space | 🆕 Test Engineer (Solar Chemistry) - Space Solar | Carson, CA | $125K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-solar-chemistry-space-solar-14165176-0d9/) |
-| Orchard | 🆕 Embedded Engineer | San Francisco | $150K – $250K | [View & apply](https://aigradjobs.com/jobs/orchard-embedded-engineer-e00077b2-d75/) |
-| Orchard | 🆕 Machine Learning Engineer | San Francisco | $150K – $220K | [View & apply](https://aigradjobs.com/jobs/orchard-machine-learning-engineer-58cc4c3f-3ef/) |
-| Orchard | 🆕 Robotics Software Engineer (Perception &#38; Localization) | San Francisco | $130K – $220K | [View & apply](https://aigradjobs.com/jobs/orchard-robotics-software-engineer-perception-localization-4f81b000-c82/) |
-| Observable-Space | 🆕 Mechanical Engineer - New Graduate 2027 | Los Angeles, CA | $100K – $110K | [View & apply](https://aigradjobs.com/jobs/observable-space-mechanical-engineer-new-graduate-2027-ee4060b8-7ee/) |
-| Trexquant | 🆕 Quantitative Researcher Intern - Summer 2027 (CHINA) | Beijing, Beijing, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trexquant-quantitative-researcher-intern-summer-2027-china-C08D3575FF/) |
-| Trexquant | 🆕 C++ Software Engineer (INDIA) | Gurugram, Haryana, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trexquant-c-software-engineer-india-098ED84D17/) |
-| Qnr-1 | 🆕 Junior Support Engineer - MUC | Garching, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qnr-1-junior-support-engineer-muc-136EFC8AAD/) |
-| Podium81 | 🆕 Software Engineering Intern | Lehi, Utah | Not disclosed | [View & apply](https://aigradjobs.com/jobs/podium81-software-engineering-intern-8396524/) |
-| Podium81 | 🆕 Product Intern | Lehi, Utah | Not disclosed | [View & apply](https://aigradjobs.com/jobs/podium81-product-intern-8395930/) |
+| Qumulo | Software Development Engineer (New Grad / Entry Level) | Seattle (hybrid) | $110,000 - $140,000 annual base salary | [View & apply](https://aigradjobs.com/jobs/qumulo-software-development-engineer-new-grad-entry-level-e1cebc33-3bf/) |
+| Qumulo | Software Development Engineer (Seattle) - Internship 2027 | Seattle (hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qumulo-software-development-engineer-seattle-internship-2027-43855947-3a8/) |
+| Samsungsemiconductor | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scranton) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-generative-ai-software-engineer-8227801003/) |
+| Samsungsemiconductor | Intern, AI Storage Systems Engineering | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ai-storage-systems-engineering-8221383003/) |
+| Samsungsemiconductor | Intern, LLM Inference Acceleration Architecture (MoE &#38; Attention–FFN Disaggregation) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-llm-inference-acceleration-architecture-moe-attention-8216717003/) |
+| Samsungsemiconductor | Intern, SSD Firmware Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ssd-firmware-engineer-8208662003/) |
+| Samsungsemiconductor | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-architecture-research-engineer-agentic-ai-workload-ch-8208600003/) |
+| Samsungsemiconductor | Intern, Architecture Research Engineer (MoE Placement for Serving at Scale) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-architecture-research-engineer-moe-placement-for-serv-8208494003/) |
+| Samsungsemiconductor | Intern, HBM Memory Architecture | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-hbm-memory-architecture-8206036003/) |
+| Samsungsemiconductor | Intern, SSD Firmware Development | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ssd-firmware-development-8203058003/) |
+| Samsungsemiconductor | Intern, ML Compiler (Kernel Auto-Tuning) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ml-compiler-kernel-auto-tuning-8203052003/) |
+| Samsungsemiconductor | Intern, Compiler Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-compiler-engineer-8202902003/) |
+| Samsungsemiconductor | Firmware Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-firmware-engineer-8202819003/) |
+| Samsungsemiconductor | Intern, Serdes Analog Design Engineer | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-serdes-analog-design-engineer-8197312003/) |
+| Samsungsemiconductor | Intern, AI System Architecture Research Scientist | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungsemiconductor-intern-ai-system-architecture-research-scientist-8197305003/) |
+| Unit44 | Innovation Intern | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit44-innovation-intern-744000167387/) |
+| Lucidya | Entry-Level Software Engineer (Internship, Fresh Graduate) | Jeddah, Makkah Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lucidya-entry-level-software-engineer-internship-fresh-graduate-972E263571/) |
+| Lucidya | Frontend Software Engineer - Saudi Only | Al Khobar, Eastern Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lucidya-frontend-software-engineer-saudi-only-8120FF802B/) |
+| Legendcareers | Corporate IT Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-corporate-it-intern-4762629005/) |
+| Legendcareers | Master Data Management &#38; Governance Intern | Raritan, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-master-data-management-governance-intern-4762592005/) |
+| Legendcareers | Translational Data Science Intern | Somerset, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-translational-data-science-intern-4762580005/) |
+| Legendcareers | Data Science, Omics Intern | Somerset, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-data-science-omics-intern-4762567005/) |
+| Legendcareers | Commercial Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-commercial-intern-4762544005/) |
+| Legendcareers | Data Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-data-intern-4745118005/) |
+| Ukatomicenergyauthority | Year in Industry Student - Mechanical Engineer (IED) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-student-mechanical-engineer-ied-744000165697/) |
+| Ukatomicenergyauthority | Year in Industry - R&#38;D Engineer | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-r-d-engineer-744000165697/) |
+| Ukatomicenergyauthority | Year in Industry - Process Engineer (TFC) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-process-engineer-tfc-744000165696/) |
+| Ukatomicenergyauthority | Year in Industry - Mechanical (Robotics) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-mechanical-robotics-744000165695/) |
+| Albert-Bartlett | Category Executive (Graduate) | Airdrie, Scotland, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-category-executive-graduate-E5E0F1EEA1/) |
+| Albert-Bartlett | Continuous Improvement Graduate | Airdrie, Scotland, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-continuous-improvement-graduate-E5B4A55D46/) |
+| Albert-Bartlett | Continuous Improvement Graduate | Boston, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-continuous-improvement-graduate-E3909F4E54/) |
+| Bybit | Java Backend Development Intern - Monitoring Platform | Hong Kong SAR; Kuala Lumpur, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bybit-java-backend-development-intern-monitoring-platform-5083488101/) |
+| Ercsystem | AI Tools &#38; Automation Engineer (all genders) | eRC-System Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ercsystem-ai-tools-automation-engineer-all-genders-2940312/) |
+| Coreweave | Associate AI Operations Engineer | Sunnyvale, CA | $83,000 to $110,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-associate-ai-operations-engineer-4736351006/) |
+| Clera | Operations Intern | remote | $20 to $25 per hour | [View & apply](https://aigradjobs.com/jobs/clera-operations-intern-ceaba429-a14/) |
+| Clera | Founding Product Engineer | Munich | €120K – €150K | [View & apply](https://aigradjobs.com/jobs/clera-founding-product-engineer-9903f0d3-4a1/) |
+| Clera | Research Engineer, Synthetic Data | United States | $100K – $170K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-synthetic-data-927bbf18-fe1/) |
+| Clera | Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-7f9a9f82-cd8/) |
+| Clera | Product Engineer Intern, Mobile | United States | $4,000 to $8,000 per month | [View & apply](https://aigradjobs.com/jobs/clera-product-engineer-intern-mobile-75aac028-a5c/) |
+| Clera | Software Engineer, Video Pipeline | San Francisco | $225K – $330K | [View & apply](https://aigradjobs.com/jobs/clera-software-engineer-video-pipeline-507d65f9-1bd/) |
+| Clera | Research Engineer, Privacy and Anonymization | San Francisco | $130,000 to $225,000 annually | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-privacy-and-anonymization-29009c97-96d/) |
+| Gitai | Mechanical Engineer | Los Angeles, California, United States | ENG-1: $100,000 – $125,000 per year | [View & apply](https://aigradjobs.com/jobs/gitai-mechanical-engineer-5258639008/) |
+| Abby-Care | Applied AI Engineer | San Francisco · Hybrid | $175K – $235K | [View & apply](https://aigradjobs.com/jobs/abby-care-applied-ai-engineer-8b476294-628/) |
+| Crisprecruit | Document Management and AI Assistant | Canton, MI | Not disclosed | [View & apply](https://aigradjobs.com/jobs/crisprecruit-document-management-and-ai-assistant-5301689007/) |
+| Workos | Sales Development Engineer | San Francisco · Hybrid | $100K – $140K | [View & apply](https://aigradjobs.com/jobs/workos-sales-development-engineer-0b8ebc20-37a/) |
+| Starpath.Space | Test Engineer - Space Solar | Carson, CA | $110K – $150K | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-space-solar-f521a141-007/) |
+| Starpath.Space | Mechanical Engineer (Rotary Actuators) - Space Solar | Carson, CA | $100K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-rotary-actuators-space-solar-edf5e7fd-c8e/) |
+| Starpath.Space | Manufacturing Engineer - Space Solar | Carson, CA | $100K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-manufacturing-engineer-space-solar-d7159e49-683/) |
+| Starpath.Space | Intern/Associate Engineer - All Roles | Carson, CA | $70K – $90K | [View & apply](https://aigradjobs.com/jobs/starpath-space-intern-associate-engineer-all-roles-a67d20c0-c33/) |
+| Starpath.Space | Mechanical Engineer (Structures) - Space Solar | Carson, CA | $100K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-structures-space-solar-9cd822a5-9d0/) |
+| Starpath.Space | Electrical Engineer (Early) | Carson, CA | $115K – $135K | [View & apply](https://aigradjobs.com/jobs/starpath-space-electrical-engineer-early-77264155-64e/) |
+| Starpath.Space | Chemical / Materials Engineer – Space Solar | Carson, CA | $125K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-chemical-materials-engineer-space-solar-581637f9-086/) |
+| Starpath.Space | Test Engineer (Solar Chemistry) - Space Solar | Carson, CA | $125K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-solar-chemistry-space-solar-14165176-0d9/) |
+| Orchard | Embedded Engineer | San Francisco | $150K – $250K | [View & apply](https://aigradjobs.com/jobs/orchard-embedded-engineer-e00077b2-d75/) |
+| Orchard | Machine Learning Engineer | San Francisco | $150K – $220K | [View & apply](https://aigradjobs.com/jobs/orchard-machine-learning-engineer-58cc4c3f-3ef/) |
+| Orchard | Robotics Software Engineer (Perception &#38; Localization) | San Francisco | $130K – $220K | [View & apply](https://aigradjobs.com/jobs/orchard-robotics-software-engineer-perception-localization-4f81b000-c82/) |
+| Observable-Space | Mechanical Engineer - New Graduate 2027 | Los Angeles, CA | $100K – $110K | [View & apply](https://aigradjobs.com/jobs/observable-space-mechanical-engineer-new-graduate-2027-ee4060b8-7ee/) |
+| Trexquant | Quantitative Researcher Intern - Summer 2027 (CHINA) | Beijing, Beijing, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trexquant-quantitative-researcher-intern-summer-2027-china-C08D3575FF/) |
+| Trexquant | C++ Software Engineer (INDIA) | Gurugram, Haryana, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trexquant-c-software-engineer-india-098ED84D17/) |
+| Qnr-1 | Junior Support Engineer - MUC | Garching, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qnr-1-junior-support-engineer-muc-136EFC8AAD/) |
+| Podium81 | Software Engineering Intern | Lehi, Utah | Not disclosed | [View & apply](https://aigradjobs.com/jobs/podium81-software-engineering-intern-8396524/) |
+| Podium81 | Product Intern | Lehi, Utah | Not disclosed | [View & apply](https://aigradjobs.com/jobs/podium81-product-intern-8395930/) |
 | Taptapsend | Analytics Engineer | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/taptapsend-analytics-engineer-3ba2471c-1f1/) |
 | Statworx | Trainee Software Engineer (m/w/d) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/statworx-trainee-software-engineer-m-w-d-2624798/) |
 | Statworx | Junior AI Education Consultant (m/f/d) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/statworx-junior-ai-education-consultant-m-f-d-2069893/) |
@@ -136,31 +161,6 @@ Last refreshed: 2026-12-21 17:53 UTC.
 | Mongodb | Software Engineer 2, Atlas Growth Partner Integrations | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mongodb-software-engineer-2-atlas-growth-partner-integrations-8383896/) |
 | Elastic | Backend Software Engineer - Response Ops (Application Experience) | Greece | Not disclosed | [View & apply](https://aigradjobs.com/jobs/elastic-backend-software-engineer-response-ops-application-experienc-8501881/) |
 | Elastic | Backend Software Engineer - Response Ops (Application Experience) | Portugal | Not disclosed | [View & apply](https://aigradjobs.com/jobs/elastic-backend-software-engineer-response-ops-application-experienc-8501880/) |
-| Elastic | Backend Software Engineer - Response Ops (Application Experience) | Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/elastic-backend-software-engineer-response-ops-application-experienc-8493942/) |
-| Kombo | Backend Engineer (Platform) | Berlin Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/kombo-backend-engineer-platform-f70af8c8-049/) |
-| Faradayfuture | SDK Platform Engineer | El Segundo, California, United States | $80,000 - $120,000 | [View & apply](https://aigradjobs.com/jobs/faradayfuture-sdk-platform-engineer-8036218003/) |
-| Faradayfuture | Robotics Data Operator Intern | El Segundo, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faradayfuture-robotics-data-operator-intern-7828531003/) |
-| Faradayfuture | Robotics Data Operator | El Segundo, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faradayfuture-robotics-data-operator-7828491003/) |
-| Anysignal | Associate Embedded Software Engineer | Los Angeles, CA | $110K – $145K | [View & apply](https://aigradjobs.com/jobs/anysignal-associate-embedded-software-engineer-71ef4b1c-be2/) |
-| Sambanovasystems | Machine Learning Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-machine-learning-engineer-intern-6271395004/) |
-| Sambanovasystems | Cloud Platform Engineer Intern (India) | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-cloud-platform-engineer-intern-india-6271382004/) |
-| Sambanovasystems | Cloud Platform Engineer Intern (San Jose) | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-cloud-platform-engineer-intern-san-jose-6271352004/) |
-| Sambanovasystems | DFT Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-dft-engineer-intern-6271345004/) |
-| Sambanovasystems | Physical Design Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-physical-design-engineer-intern-6271338004/) |
-| Sambanovasystems | RTL Design Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-rtl-design-engineer-intern-6271328004/) |
-| Sambanovasystems | Design Verification Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-design-verification-engineer-intern-6271308004/) |
-| Sambanovasystems | ML Infrastructure Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-ml-infrastructure-engineer-intern-6271289004/) |
-| Sambanovasystems | Post-Silicon Validation Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-post-silicon-validation-engineer-intern-6271200004/) |
-| Sambanovasystems | AI Performance Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-ai-performance-engineer-intern-6271183004/) |
-| Sambanovasystems | Compiler Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-compiler-engineer-intern-6270729004/) |
-| Sambanovasystems | Runtime Engineer Intern | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-runtime-engineer-intern-6270727004/) |
-| Sambanovasystems | Machine Learning Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-machine-learning-engineer-new-grad-6240725004/) |
-| Sambanovasystems | Post-Silicon Validation Engineer, New Grad | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-post-silicon-validation-engineer-new-grad-6236619004/) |
-| Sambanovasystems | Physical Design Engineer, New Grad | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-physical-design-engineer-new-grad-6236609004/) |
-| Sambanovasystems | Design Verification Engineer, New Grad | San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-design-verification-engineer-new-grad-6236595004/) |
-| Sambanovasystems | Cloud Platform Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-cloud-platform-engineer-new-grad-6224940004/) |
-| Sambanovasystems | ML Infrastructure Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-ml-infrastructure-engineer-new-grad-6224938004/) |
-| Sambanovasystems | AI Performance Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sambanovasystems-ai-performance-engineer-new-grad-6224936004/) |
 
 ## About
 
