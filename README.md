@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2438 active listings · 63 first seen in the past 24h · 141 remote listings**
-Last refreshed: 2026-12-22 11:23 UTC.
+**2450 active listings · 48 first seen in the past 24h · 145 remote listings**
+Last refreshed: 2026-12-22 19:09 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,21 @@ Last refreshed: 2026-12-22 11:23 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Aspenviewtech | 🆕 Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
+| Uatalents | 🆕 BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
+| Unit8 | 🆕 Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
+| Unit8 | 🆕 Palantir Foundry Engineer (Kraków, Wrocław or Warsaw, Poland) | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-krak-w-wroc-aw-or-warsaw-poland-2B2FB3352E/) |
+| Unit8 | 🆕 Palantir Foundry Engineer (Relocation to Abu Dhabi, UAE) | Lausanne, Vaud, Switzerland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-relocation-to-abu-dhabi-uae-23642A5F51/) |
+| Almetra | 🆕 Robotics Engineering Intern (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/almetra-robotics-engineering-intern-m-f-d-3d357392-b8b/) |
+| Devsinc-17 | 🆕 Software Engineer - AI/ML | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-engineer-ai-ml-ED9AE6B177/) |
+| Devsinc-17 | 🆕 Software AI Engineer | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-ai-engineer-408D0F79CF/) |
+| Aiprise | 🆕 Software Engineer I, Frontend (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-frontend-bangalore-india-4994f7fc-b97/) |
+| Aiprise | 🆕 Software Engineer I (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-bangalore-india-3763c791-a38/) |
+| Globalizationpartners | 🆕 AI Engineer I | Ireland (Remote-First) | EUR €56,000 - €70,000 plus variable compensation | [View & apply](https://aigradjobs.com/jobs/globalizationpartners-ai-engineer-i-8034410003/) |
+| T-Systemsiberia | 🆕 Desarrollador/a MLOps &#38; AgentOps (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-desarrollador-a-mlops-agentops-m-f-d-744000162492/) |
+| T-Systemsiberia | 🆕 AI Engineer (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-ai-engineer-m-f-d-744000161769/) |
+| Socure | 🆕 Data Scientist II, Client Analysis | Hub - New York · Hybrid | $130K – $175K | [View & apply](https://aigradjobs.com/jobs/socure-data-scientist-ii-client-analysis-095be3e2-8fb/) |
+| The-Ai-Lab | 🆕 AI Research Scientist Intern | Newark, DE, US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/the-ai-lab-ai-research-scientist-intern-131be89f6ada/) |
 | Xitaso | 🆕 Internship/ Working student (all genders) - Software Development | Augsburg | €15.50 to €19.50 per hour | [View & apply](https://aigradjobs.com/jobs/xitaso-internship-working-student-all-genders-software-development-1152474/) |
 | Whippy | 🆕 Forward Deployed Engineer – New Graduate | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-new-graduate-978fa940-e3e/) |
 | Whippy | 🆕 Forward Deployed Engineer (Brazil) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-brazil-8013f907-e90/) |
@@ -29,7 +44,7 @@ Last refreshed: 2026-12-22 11:23 UTC.
 | Meshy | 🆕 Applied Researcher Intern | Shanghai · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/meshy-applied-researcher-intern-2f60f46a-b2e/) |
 | Exiger | 🆕 AI Product Builder | McLean, Virginia, United States; Richmond, Virginia, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/exiger-ai-product-builder-6202657004/) |
 | Exiger | 🆕 Associate, Research &#38; Delivery (Portuguese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD annually | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-portuguese-5351344004/) |
-| Exiger | 🆕 Associate, Research &#38; Delivery (Chinese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD annually | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-chinese-5224881004/) |
+| Exiger | 🆕 Associate, Research &#38; Delivery (Chinese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-chinese-5224881004/) |
 | Clera | 🆕 Robot Learning Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robot-learning-engineer-64a913ad-94e/) |
 | Clera | 🆕 GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-58785ae4-8bc/) |
 | Carousellgroup | 🆕 Operations Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-operations-intern-744000147833/) |
@@ -44,36 +59,36 @@ Last refreshed: 2026-12-22 11:23 UTC.
 | Watney | 🆕 Software Engineer | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-software-engineer-df868f89-e15/) |
 | Watney | 🆕 Robotics Technician | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-robotics-technician-149fb389-48a/) |
 | Centerfield | 🆕 Software Engineer Intern (6-Month) | Los Angeles, California · Hybrid | $30 per hour | [View & apply](https://aigradjobs.com/jobs/centerfield-software-engineer-intern-6-month-05e6e18c-e4d/) |
-| Sap | 🆕 Junior Machine Learning Engineer – Enterprise Performance Management | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-junior-machine-learning-engineer-enterprise-performance-mana-7ef23fd232af/) |
-| Vendelux | 🆕 Data Intern | New York, NY · Hybrid | $18 – $20 per hour | [View & apply](https://aigradjobs.com/jobs/vendelux-data-intern-ec44a794-962/) |
-| Swissquote | 🆕 Digital Designer Intern | Gland, VD, Switzerland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/swissquote-digital-designer-intern-744000161750/) |
-| Quistor | 🆕 DACH Thesis: Using AI (LLM) in Process Modeling | Ettlingen, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quistor-dach-thesis-using-ai-llm-in-process-modeling-A3AD64C34A/) |
-| Opendatajobs | 🆕 Associate DevSecOps Engineer (Python, CI/CD) | Washington, District of Columbia, United States | $80,000 to $95,000 per year | [View & apply](https://aigradjobs.com/jobs/opendatajobs-associate-devsecops-engineer-python-ci-cd-8D66E46940/) |
-| Krafton | 🆕 2027 KRAFTON AI FELLOWSHIP PROGRAM | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/krafton-2027-krafton-ai-fellowship-program-8934574002/) |
-| Krafton | 🆕 2027 크래프톤 AI FELLOWSHIP PROGRAM 모집 | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/krafton-2027-ai-fellowship-program-8934573002/) |
-| Aevexaerospace | 🆕 Mechanical Engineer I | Baltimore, Maryland, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aevexaerospace-mechanical-engineer-i-5477740008/) |
-| Tanium | 🆕 Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tanium-software-engineering-intern-summer-2027-8181017/) |
-| Tanium | 🆕 Security Engineering Intern | Durham, NC (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tanium-security-engineering-intern-8176398/) |
-| First-Circle | 🆕 Junior Engineer | Manila, Metro Manila, Philippines | Not disclosed | [View & apply](https://aigradjobs.com/jobs/first-circle-junior-engineer-2E170E09D7/) |
-| First-Circle | 🆕 Junior Engineer (SEA) | Jakarta, Jakarta, Indonesia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/first-circle-junior-engineer-sea-158253A876/) |
-| Eqltech | 🆕 Infrastructure Engineer | Phoenix, Arizona, United States | $125,000 to $200,000+ | [View & apply](https://aigradjobs.com/jobs/eqltech-infrastructure-engineer-A7180F0623/) |
-| Rilla | 🆕 Generalist Intern, 2027 | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-generalist-intern-2027-450c6d61-15d/) |
-| Rilla | 🆕 Software Engineer, New Grads | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-software-engineer-new-grads-123a6a38-c7f/) |
-| Rilla | 🆕 Software Engineering Intern, 2028 Grads | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-software-engineering-intern-2028-grads-0e111ca4-383/) |
-| Poseidonaero | 🆕 Mechanical Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-mechanical-engineer-c8197512-bb1/) |
-| Poseidonaero | 🆕 GNC Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-gnc-engineer-55756cf2-e83/) |
-| Poseidonaero | 🆕 Flight Software Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-flight-software-engineer-25344a49-499/) |
-| Mangroup | 🆕 Quantitative Developer - Systematic | China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mangroup-quantitative-developer-systematic-4908078101/) |
-| Aftershoot | 🆕 Product Quality Intern | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-product-quality-intern-2750546/) |
-| Aftershoot | 🆕 Cloud Platform Engineer (SDE 1) | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-cloud-platform-engineer-sde-1-2584087/) |
-| Aftershoot | 🆕 Machine Learning Intern | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-machine-learning-intern-2584084/) |
-| Applaudostudios | 🆕 Azure DevOps Engineer | São Paulo, SP, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applaudostudios-azure-devops-engineer-744000166286/) |
-| Amperesand | 🆕 Firmware Intern | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/amperesand-firmware-intern-4113043009/) |
-| Embedding-Vc | 🆕 Software Engineer, GTM | San Carlos, CA · Hybrid | $200k-$300k+ total compensation including base salary, bonus, equity | [View & apply](https://aigradjobs.com/jobs/embedding-vc-software-engineer-gtm-868b2cb4-ff6/) |
-| Etched | 🆕 Accelerator Software Engineer, Diagnostics and Debug | San Jose | Not disclosed | [View & apply](https://aigradjobs.com/jobs/etched-accelerator-software-engineer-diagnostics-and-debug-b03b607d-88e/) |
-| Sharkninjaoperatingllc | 🆕 Spring 2027: Social Content Studio Co-op (January to June) | CA - Irvine | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-spring-2027-social-content-studio-co-op-january-to-june-4733336006/) |
-| Sharkninjaoperatingllc | 🆕 Spring 2027: Social Shark Social Media &#38; Content Co-op, Canada (January to June) | Mississauga, Ontario, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-spring-2027-social-shark-social-media-content-co-op-canada-j-4733331006/) |
-| Sharkninjaoperatingllc | 🆕 Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-summer-2027-product-development-intern-ninja-may-to-august-4731398006/) |
+| Sap | Junior Machine Learning Engineer – Enterprise Performance Management | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-junior-machine-learning-engineer-enterprise-performance-mana-7ef23fd232af/) |
+| Vendelux | Data Intern | New York, NY · Hybrid | $18 – $20 per hour | [View & apply](https://aigradjobs.com/jobs/vendelux-data-intern-ec44a794-962/) |
+| Swissquote | Digital Designer Intern | Gland, VD, Switzerland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/swissquote-digital-designer-intern-744000161750/) |
+| Quistor | DACH Thesis: Using AI (LLM) in Process Modeling | Ettlingen, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quistor-dach-thesis-using-ai-llm-in-process-modeling-A3AD64C34A/) |
+| Opendatajobs | Associate DevSecOps Engineer (Python, CI/CD) | Washington, District of Columbia, United States | $80,000 to $95,000 per year | [View & apply](https://aigradjobs.com/jobs/opendatajobs-associate-devsecops-engineer-python-ci-cd-8D66E46940/) |
+| Krafton | 2027 KRAFTON AI FELLOWSHIP PROGRAM | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/krafton-2027-krafton-ai-fellowship-program-8934574002/) |
+| Krafton | 2027 크래프톤 AI FELLOWSHIP PROGRAM 모집 | Seoul | Not disclosed | [View & apply](https://aigradjobs.com/jobs/krafton-2027-ai-fellowship-program-8934573002/) |
+| Aevexaerospace | Mechanical Engineer I | Baltimore, Maryland, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aevexaerospace-mechanical-engineer-i-5477740008/) |
+| Tanium | Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tanium-software-engineering-intern-summer-2027-8181017/) |
+| Tanium | Security Engineering Intern | Durham, NC (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tanium-security-engineering-intern-8176398/) |
+| First-Circle | Junior Engineer | Manila, Metro Manila, Philippines | Not disclosed | [View & apply](https://aigradjobs.com/jobs/first-circle-junior-engineer-2E170E09D7/) |
+| First-Circle | Junior Engineer (SEA) | Jakarta, Jakarta, Indonesia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/first-circle-junior-engineer-sea-158253A876/) |
+| Eqltech | Infrastructure Engineer | Phoenix, Arizona, United States | $125,000 to $200,000+ | [View & apply](https://aigradjobs.com/jobs/eqltech-infrastructure-engineer-A7180F0623/) |
+| Rilla | Generalist Intern, 2027 | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-generalist-intern-2027-450c6d61-15d/) |
+| Rilla | Software Engineer, New Grads | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-software-engineer-new-grads-123a6a38-c7f/) |
+| Rilla | Software Engineering Intern, 2028 Grads | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rilla-software-engineering-intern-2028-grads-0e111ca4-383/) |
+| Poseidonaero | Mechanical Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-mechanical-engineer-c8197512-bb1/) |
+| Poseidonaero | GNC Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-gnc-engineer-55756cf2-e83/) |
+| Poseidonaero | Flight Software Engineer | Alameda | Not disclosed | [View & apply](https://aigradjobs.com/jobs/poseidonaero-flight-software-engineer-25344a49-499/) |
+| Mangroup | Quantitative Developer - Systematic | China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mangroup-quantitative-developer-systematic-4908078101/) |
+| Aftershoot | Product Quality Intern | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-product-quality-intern-2750546/) |
+| Aftershoot | Cloud Platform Engineer (SDE 1) | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-cloud-platform-engineer-sde-1-2584087/) |
+| Aftershoot | Machine Learning Intern | Delhi, Delhi, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aftershoot-machine-learning-intern-2584084/) |
+| Applaudostudios | Azure DevOps Engineer | São Paulo, SP, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applaudostudios-azure-devops-engineer-744000166286/) |
+| Amperesand | Firmware Intern | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/amperesand-firmware-intern-4113043009/) |
+| Embedding-Vc | Software Engineer, GTM | San Carlos, CA · Hybrid | $200k-$300k+ total compensation including base salary, bonus, equity | [View & apply](https://aigradjobs.com/jobs/embedding-vc-software-engineer-gtm-868b2cb4-ff6/) |
+| Etched | Accelerator Software Engineer, Diagnostics and Debug | San Jose | Not disclosed | [View & apply](https://aigradjobs.com/jobs/etched-accelerator-software-engineer-diagnostics-and-debug-b03b607d-88e/) |
+| Sharkninjaoperatingllc | Spring 2027: Social Content Studio Co-op (January to June) | CA - Irvine | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-spring-2027-social-content-studio-co-op-january-to-june-4733336006/) |
+| Sharkninjaoperatingllc | Spring 2027: Social Shark Social Media &#38; Content Co-op, Canada (January to June) | Mississauga, Ontario, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-spring-2027-social-shark-social-media-content-co-op-canada-j-4733331006/) |
+| Sharkninjaoperatingllc | Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-summer-2027-product-development-intern-ninja-may-to-august-4731398006/) |
 | Airbound | Mechanical Engineer - Internship | Bangalore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/airbound-mechanical-engineer-internship-25b390f1-6cf/) |
 | Kairospower | Applications Integration Engineer | Oak Ridge, TN | Not disclosed | [View & apply](https://aigradjobs.com/jobs/kairospower-applications-integration-engineer-6206174004/) |
 | Xdof | Software Engineer | Jakarta Onsite | Not disclosed | [View & apply](https://aigradjobs.com/jobs/xdof-software-engineer-25db5cd8-097/) |
@@ -146,21 +161,6 @@ Last refreshed: 2026-12-22 11:23 UTC.
 | Workos | Sales Development Engineer | San Francisco · Hybrid | $100K – $140K | [View & apply](https://aigradjobs.com/jobs/workos-sales-development-engineer-0b8ebc20-37a/) |
 | Starpath.Space | Test Engineer - Space Solar | Carson, CA | $110K – $150K • Offers Equity | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-space-solar-f521a141-007/) |
 | Starpath.Space | Mechanical Engineer (Rotary Actuators) - Space Solar | Carson, CA | $100K – $160K • Offers Equity • Multiple Ranges | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-rotary-actuators-space-solar-edf5e7fd-c8e/) |
-| Starpath.Space | Manufacturing Engineer - Space Solar | Carson, CA | $100K – $160K • Offers Equity • Multiple Ranges | [View & apply](https://aigradjobs.com/jobs/starpath-space-manufacturing-engineer-space-solar-d7159e49-683/) |
-| Starpath.Space | Intern/Associate Engineer - All Roles | Carson, CA | $70K – $90K | [View & apply](https://aigradjobs.com/jobs/starpath-space-intern-associate-engineer-all-roles-a67d20c0-c33/) |
-| Starpath.Space | Mechanical Engineer (Structures) - Space Solar | Carson, CA | $100K – $160K • Offers Equity • Multiple Ranges | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-structures-space-solar-9cd822a5-9d0/) |
-| Starpath.Space | Electrical Engineer (Early) | Carson, CA | $115K – $135K | [View & apply](https://aigradjobs.com/jobs/starpath-space-electrical-engineer-early-77264155-64e/) |
-| Starpath.Space | Chemical / Materials Engineer – Space Solar | Carson, CA | $125K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-chemical-materials-engineer-space-solar-581637f9-086/) |
-| Starpath.Space | Test Engineer (Solar Chemistry) - Space Solar | Carson, CA | $125K – $160K | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-solar-chemistry-space-solar-14165176-0d9/) |
-| Orchard | Embedded Engineer | San Francisco | $150K – $250K | [View & apply](https://aigradjobs.com/jobs/orchard-embedded-engineer-e00077b2-d75/) |
-| Orchard | Machine Learning Engineer | San Francisco | $150K – $220K | [View & apply](https://aigradjobs.com/jobs/orchard-machine-learning-engineer-58cc4c3f-3ef/) |
-| Orchard | Robotics Software Engineer (Perception &#38; Localization) | San Francisco | $130K – $220K | [View & apply](https://aigradjobs.com/jobs/orchard-robotics-software-engineer-perception-localization-4f81b000-c82/) |
-| Observable-Space | Mechanical Engineer - New Graduate 2027 | Los Angeles, CA | $100K – $110K | [View & apply](https://aigradjobs.com/jobs/observable-space-mechanical-engineer-new-graduate-2027-ee4060b8-7ee/) |
-| Trexquant | Quantitative Researcher Intern - Summer 2027 (CHINA) | Beijing, Beijing, China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trexquant-quantitative-researcher-intern-summer-2027-china-C08D3575FF/) |
-| Trexquant | C++ Software Engineer (INDIA) | Gurugram, Haryana, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trexquant-c-software-engineer-india-098ED84D17/) |
-| Qnr-1 | Junior Support Engineer - MUC | Garching, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qnr-1-junior-support-engineer-muc-136EFC8AAD/) |
-| Podium81 | Software Engineering Intern | Lehi, Utah | Not disclosed | [View & apply](https://aigradjobs.com/jobs/podium81-software-engineering-intern-8396524/) |
-| Podium81 | Product Intern | Lehi, Utah | Not disclosed | [View & apply](https://aigradjobs.com/jobs/podium81-product-intern-8395930/) |
 
 ## About
 
