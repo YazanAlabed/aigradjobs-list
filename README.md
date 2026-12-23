@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2450 active listings · 48 first seen in the past 24h · 145 remote listings**
-Last refreshed: 2026-12-22 19:09 UTC.
+**2454 active listings · 57 first seen in the past 24h · 145 remote listings**
+Last refreshed: 2026-12-23 00:25 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,15 @@ Last refreshed: 2026-12-22 19:09 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Fervoenergy | 🆕 Field Engineer | Milford, UT | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-field-engineer-4554835009/) |
+| Fervoenergy | 🆕 Facilities Engineer | Houston, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-facilities-engineer-4486132009/) |
+| Similarweb | 🆕 Data Engineer - Big Data | Prague | Not disclosed | [View & apply](https://aigradjobs.com/jobs/similarweb-data-engineer-big-data-8413640/) |
+| Nex | 🆕 QA Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-qa-engineer-5425458008/) |
+| Nex | 🆕 Summer 2027 &#124; Software Engineer Intern (Platform) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-platform-5422027008/) |
+| Nex | 🆕 Summer 2027 &#124; Software Engineer Intern - Game Development (Sports &#38; Multiplayer) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-game-development-sports-5420802008/) |
+| Prior-Labs | 🆕 Research Scientist Intern (PhD) - Cohort '27 | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/prior-labs-research-scientist-intern-phd-cohort-27-4c1e34d6-b5b/) |
+| Tekion | 🆕 Customer Support Engineer 1 | Cincinnati Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tekion-customer-support-engineer-1-8a5694f4-046/) |
+| Alarmcom | 🆕 Device Engineer I | Tysons, Virginia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alarmcom-device-engineer-i-8967389002/) |
 | Aspenviewtech | 🆕 Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
 | Uatalents | 🆕 BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
 | Unit8 | 🆕 Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
@@ -152,15 +161,6 @@ Last refreshed: 2026-12-22 19:09 UTC.
 | Clera | Founding Product Engineer | Munich | €120K – €150K | [View & apply](https://aigradjobs.com/jobs/clera-founding-product-engineer-9903f0d3-4a1/) |
 | Clera | Research Engineer, Synthetic Data | United States | $100K – $170K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-synthetic-data-927bbf18-fe1/) |
 | Clera | Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-7f9a9f82-cd8/) |
-| Clera | Product Engineer Intern, Mobile | United States | $4,000 to $8,000 per month | [View & apply](https://aigradjobs.com/jobs/clera-product-engineer-intern-mobile-75aac028-a5c/) |
-| Clera | Software Engineer, Video Pipeline | San Francisco | $225K – $330K | [View & apply](https://aigradjobs.com/jobs/clera-software-engineer-video-pipeline-507d65f9-1bd/) |
-| Clera | Research Engineer, Privacy and Anonymization | San Francisco | $130K – $225K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-privacy-and-anonymization-29009c97-96d/) |
-| Gitai | Mechanical Engineer | Los Angeles, California, United States | ENG-1: $100,000 – $125,000 per year ENG-2: $125,000 – $155,000 per year | [View & apply](https://aigradjobs.com/jobs/gitai-mechanical-engineer-5258639008/) |
-| Abby-Care | Applied AI Engineer | San Francisco · Hybrid | $175K – $235K | [View & apply](https://aigradjobs.com/jobs/abby-care-applied-ai-engineer-8b476294-628/) |
-| Crisprecruit | Document Management and AI Assistant | Canton, MI | Not disclosed | [View & apply](https://aigradjobs.com/jobs/crisprecruit-document-management-and-ai-assistant-5301689007/) |
-| Workos | Sales Development Engineer | San Francisco · Hybrid | $100K – $140K | [View & apply](https://aigradjobs.com/jobs/workos-sales-development-engineer-0b8ebc20-37a/) |
-| Starpath.Space | Test Engineer - Space Solar | Carson, CA | $110K – $150K • Offers Equity | [View & apply](https://aigradjobs.com/jobs/starpath-space-test-engineer-space-solar-f521a141-007/) |
-| Starpath.Space | Mechanical Engineer (Rotary Actuators) - Space Solar | Carson, CA | $100K – $160K • Offers Equity • Multiple Ranges | [View & apply](https://aigradjobs.com/jobs/starpath-space-mechanical-engineer-rotary-actuators-space-solar-edf5e7fd-c8e/) |
 
 ## About
 
