@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2454 active listings · 57 first seen in the past 24h · 145 remote listings**
-Last refreshed: 2026-12-23 00:25 UTC.
+**2454 active listings · 46 first seen in the past 24h · 145 remote listings**
+Last refreshed: 2026-12-23 03:15 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -57,17 +57,17 @@ Last refreshed: 2026-12-23 00:25 UTC.
 | Clera | 🆕 Robot Learning Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robot-learning-engineer-64a913ad-94e/) |
 | Clera | 🆕 GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-58785ae4-8bc/) |
 | Carousellgroup | 🆕 Operations Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-operations-intern-744000147833/) |
-| Hoyoverse | 🆕 Test Development Engineer - Entry Level | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hoyoverse-test-development-engineer-entry-level-68d044cb-57b/) |
-| Amax-1 | 🆕 Junior System Engineer | Fremont, California, United States | $80,000 and $95,000 | [View & apply](https://aigradjobs.com/jobs/amax-1-junior-system-engineer-C8FD3B365F/) |
-| Tulip | 🆕 Ecosystem Engineer Intern | Budapest, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-intern-7763805003/) |
-| Tulip | 🆕 Ecosystem Engineer Co-op | Somerville, MA | $25 - 27 per hour | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-co-op-7763800003/) |
-| Peripass | 🆕 Data Science Intern | Gent, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/peripass-data-science-intern-2395491/) |
-| Appier | 🆕 Software Engineer Intern, Ads Live Testing | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-software-engineer-intern-ads-live-testing-8382372/) |
-| Appier | 🆕 Technical Solution Engineer Intern (Ad cloud) | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-technical-solution-engineer-intern-ad-cloud-5001910/) |
-| Appier | 🆕 Technical Support/Solution Engineer - Enterprise Solutions (TW or JP or KR) | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-technical-support-solution-engineer-enterprise-solutions-tw--3267291/) |
-| Watney | 🆕 Software Engineer | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-software-engineer-df868f89-e15/) |
-| Watney | 🆕 Robotics Technician | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-robotics-technician-149fb389-48a/) |
-| Centerfield | 🆕 Software Engineer Intern (6-Month) | Los Angeles, California · Hybrid | $30 per hour | [View & apply](https://aigradjobs.com/jobs/centerfield-software-engineer-intern-6-month-05e6e18c-e4d/) |
+| Hoyoverse | Test Development Engineer - Entry Level | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hoyoverse-test-development-engineer-entry-level-68d044cb-57b/) |
+| Amax-1 | Junior System Engineer | Fremont, California, United States | $80,000 and $95,000 | [View & apply](https://aigradjobs.com/jobs/amax-1-junior-system-engineer-C8FD3B365F/) |
+| Tulip | Ecosystem Engineer Intern | Budapest, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-intern-7763805003/) |
+| Tulip | Ecosystem Engineer Co-op | Somerville, MA | $25 - 27 per hour | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-co-op-7763800003/) |
+| Peripass | Data Science Intern | Gent, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/peripass-data-science-intern-2395491/) |
+| Appier | Software Engineer Intern, Ads Live Testing | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-software-engineer-intern-ads-live-testing-8382372/) |
+| Appier | Technical Solution Engineer Intern (Ad cloud) | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-technical-solution-engineer-intern-ad-cloud-5001910/) |
+| Appier | Technical Support/Solution Engineer - Enterprise Solutions (TW or JP or KR) | Taipei, Taiwan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appier-technical-support-solution-engineer-enterprise-solutions-tw--3267291/) |
+| Watney | Software Engineer | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-software-engineer-df868f89-e15/) |
+| Watney | Robotics Technician | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/watney-robotics-technician-149fb389-48a/) |
+| Centerfield | Software Engineer Intern (6-Month) | Los Angeles, California · Hybrid | $30 per hour | [View & apply](https://aigradjobs.com/jobs/centerfield-software-engineer-intern-6-month-05e6e18c-e4d/) |
 | Sap | Junior Machine Learning Engineer – Enterprise Performance Management | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-junior-machine-learning-engineer-enterprise-performance-mana-7ef23fd232af/) |
 | Vendelux | Data Intern | New York, NY · Hybrid | $18 – $20 per hour | [View & apply](https://aigradjobs.com/jobs/vendelux-data-intern-ec44a794-962/) |
 | Swissquote | Digital Designer Intern | Gland, VD, Switzerland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/swissquote-digital-designer-intern-744000161750/) |
