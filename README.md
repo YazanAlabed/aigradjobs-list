@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2454 active listings · 46 first seen in the past 24h · 145 remote listings**
-Last refreshed: 2026-12-23 03:15 UTC.
+**2468 active listings · 38 first seen in the past 24h · 145 remote listings**
+Last refreshed: 2026-12-23 11:27 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,20 @@ Last refreshed: 2026-12-23 03:15 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Lyric | 🆕 OR Scientist | Pune · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyric-or-scientist-f45c8e1e-c6b/) |
+| Krollbondratingagency | 🆕 2027 Summer Intern - Quantitative Modeling (NY) | New York, New York | $37.50/hour | [View & apply](https://aigradjobs.com/jobs/krollbondratingagency-2027-summer-intern-quantitative-modeling-ny-8974231002/) |
+| Hark | 🆕 Embedded AI Engineer | San Jose | $200,000 - $450,000 | [View & apply](https://aigradjobs.com/jobs/hark-embedded-ai-engineer-4392090009/) |
+| Vulcanelements | 🆕 Materials Analysis Engineering Intern | Research Triangle Park, NC | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vulcanelements-materials-analysis-engineering-intern-5510782008/) |
+| Vulcanelements | 🆕 SCADA/HMI Engineering Intern | Benson, NC | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vulcanelements-scada-hmi-engineering-intern-5507034008/) |
+| Vulcanelements | 🆕 Controls Engineering Intern | Benson, North Carolina | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vulcanelements-controls-engineering-intern-5503766008/) |
+| Cantina | 🆕 Research Intern | Singapore · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cantina-research-intern-4af0a727-71d/) |
+| Garnerhealth | 🆕 Associate Software Engineer | New York City, New York | $165,000 | [View & apply](https://aigradjobs.com/jobs/garnerhealth-associate-software-engineer-6174210004/) |
+| Galaxydigitalservices | 🆕 2027 Environmental Health &#38; Safety Engineer Intern-Afton Texas | Afton, Texas | Not disclosed | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-environmental-health-safety-engineer-intern-afton-texas-6262681004/) |
+| Galaxydigitalservices | 🆕 2027 Risk Intern - NYC | New York | $55/hr | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-risk-intern-nyc-6250062004/) |
+| Galaxydigitalservices | 🆕 2027 Research Intern - NYC | New York | $55/hr | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-research-intern-nyc-6250004004/) |
+| Galaxydigitalservices | 🆕 2027 Digital Infrastructure Intern - NYC | New York | $55/hr | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-digital-infrastructure-intern-nyc-6250002004/) |
+| Deltaelectronics | 🆕 Field Application Engineer Intern | Helmond, NB, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deltaelectronics-field-application-engineer-intern-744000159561/) |
+| Qadinc | 🆕 Software Engineer, Full Stack (Python &#38; Golang backend + Frontend) - PUNE | Pune, MH, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qadinc-software-engineer-full-stack-python-golang-backend-frontend--744000148551/) |
 | Fervoenergy | 🆕 Field Engineer | Milford, UT | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-field-engineer-4554835009/) |
 | Fervoenergy | 🆕 Facilities Engineer | Houston, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-facilities-engineer-4486132009/) |
 | Similarweb | 🆕 Data Engineer - Big Data | Prague | Not disclosed | [View & apply](https://aigradjobs.com/jobs/similarweb-data-engineer-big-data-8413640/) |
@@ -35,28 +49,28 @@ Last refreshed: 2026-12-23 03:15 UTC.
 | T-Systemsiberia | 🆕 AI Engineer (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-ai-engineer-m-f-d-744000161769/) |
 | Socure | 🆕 Data Scientist II, Client Analysis | Hub - New York · Hybrid | $130K – $175K | [View & apply](https://aigradjobs.com/jobs/socure-data-scientist-ii-client-analysis-095be3e2-8fb/) |
 | The-Ai-Lab | 🆕 AI Research Scientist Intern | Newark, DE, US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/the-ai-lab-ai-research-scientist-intern-131be89f6ada/) |
-| Xitaso | 🆕 Internship/ Working student (all genders) - Software Development | Augsburg | €15.50 to €19.50 per hour | [View & apply](https://aigradjobs.com/jobs/xitaso-internship-working-student-all-genders-software-development-1152474/) |
-| Whippy | 🆕 Forward Deployed Engineer – New Graduate | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-new-graduate-978fa940-e3e/) |
-| Whippy | 🆕 Forward Deployed Engineer (Brazil) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-brazil-8013f907-e90/) |
-| Whippy | 🆕 Forward Deployed Engineer – Intern | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-intern-58ae891a-e3d/) |
-| Whippy | 🆕 Associate Solutions Engineer, Post-Sale (Remote LATAM or US) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-associate-solutions-engineer-post-sale-remote-latam-or-us-45a5f2e9-2b1/) |
-| Workato | 🆕 Intern, Product Management | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-intern-product-management-8952408002/) |
-| Workato | 🆕 Analytics Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-analytics-engineer-8870119002/) |
-| Workato | 🆕 Intern, Data Engineering | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-intern-data-engineering-8731177002/) |
-| Synapticon | 🆕 Application Engineering Intern - Failure Analysis and Customer Support (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-application-engineering-intern-failure-analysis-and-customer-2938783/) |
-| Synapticon | 🆕 AI/ML Engineering Intern – Behavioral Safety (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-ai-ml-engineering-intern-behavioral-safety-m-f-d-2670409/) |
-| Synapticon | 🆕 Computer Vision Intern – Safe Human Detection (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-computer-vision-intern-safe-human-detection-m-f-d-2670396/) |
-| Synapticon | 🆕 Robot Simulation Engineering Intern (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-robot-simulation-engineering-intern-m-f-d-2670393/) |
-| Synapticon | 🆕 Robot Software Integration Intern (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-robot-software-integration-intern-m-f-d-2670369/) |
-| Strategichr | 🆕 Field Service Controls Engineer | Cincinnati, Ohio | Not disclosed | [View & apply](https://aigradjobs.com/jobs/strategichr-field-service-controls-engineer-8227107003/) |
-| Geotab | 🆕 Solutions Engineering Intern - Madrid | Madrid, Spain - Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/geotab-solutions-engineering-intern-madrid-5462482008/) |
-| Meshy | 🆕 Applied Researcher Intern | Shanghai · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/meshy-applied-researcher-intern-2f60f46a-b2e/) |
-| Exiger | 🆕 AI Product Builder | McLean, Virginia, United States; Richmond, Virginia, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/exiger-ai-product-builder-6202657004/) |
-| Exiger | 🆕 Associate, Research &#38; Delivery (Portuguese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD annually | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-portuguese-5351344004/) |
-| Exiger | 🆕 Associate, Research &#38; Delivery (Chinese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-chinese-5224881004/) |
-| Clera | 🆕 Robot Learning Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robot-learning-engineer-64a913ad-94e/) |
-| Clera | 🆕 GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-58785ae4-8bc/) |
-| Carousellgroup | 🆕 Operations Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-operations-intern-744000147833/) |
+| Xitaso | Internship/ Working student (all genders) - Software Development | Augsburg | €15.50 to €19.50 per hour | [View & apply](https://aigradjobs.com/jobs/xitaso-internship-working-student-all-genders-software-development-1152474/) |
+| Whippy | Forward Deployed Engineer – New Graduate | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-new-graduate-978fa940-e3e/) |
+| Whippy | Forward Deployed Engineer (Brazil) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-brazil-8013f907-e90/) |
+| Whippy | Forward Deployed Engineer – Intern | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-intern-58ae891a-e3d/) |
+| Whippy | Associate Solutions Engineer, Post-Sale (Remote LATAM or US) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-associate-solutions-engineer-post-sale-remote-latam-or-us-45a5f2e9-2b1/) |
+| Workato | Intern, Product Management | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-intern-product-management-8952408002/) |
+| Workato | Analytics Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-analytics-engineer-8870119002/) |
+| Workato | Intern, Data Engineering | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-intern-data-engineering-8731177002/) |
+| Synapticon | Application Engineering Intern - Failure Analysis and Customer Support (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-application-engineering-intern-failure-analysis-and-customer-2938783/) |
+| Synapticon | AI/ML Engineering Intern – Behavioral Safety (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-ai-ml-engineering-intern-behavioral-safety-m-f-d-2670409/) |
+| Synapticon | Computer Vision Intern – Safe Human Detection (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-computer-vision-intern-safe-human-detection-m-f-d-2670396/) |
+| Synapticon | Robot Simulation Engineering Intern (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-robot-simulation-engineering-intern-m-f-d-2670393/) |
+| Synapticon | Robot Software Integration Intern (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-robot-software-integration-intern-m-f-d-2670369/) |
+| Strategichr | Field Service Controls Engineer | Cincinnati, Ohio | Not disclosed | [View & apply](https://aigradjobs.com/jobs/strategichr-field-service-controls-engineer-8227107003/) |
+| Geotab | Solutions Engineering Intern - Madrid | Madrid, Spain - Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/geotab-solutions-engineering-intern-madrid-5462482008/) |
+| Meshy | Applied Researcher Intern | Shanghai · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/meshy-applied-researcher-intern-2f60f46a-b2e/) |
+| Exiger | AI Product Builder | McLean, Virginia, United States; Richmond, Virginia, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/exiger-ai-product-builder-6202657004/) |
+| Exiger | Associate, Research &#38; Delivery (Portuguese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD annually | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-portuguese-5351344004/) |
+| Exiger | Associate, Research &#38; Delivery (Chinese) | Toronto, Ontario, Canada; Vancouver, British Columbia, Canada | 50,000 – 60,000 CAD | [View & apply](https://aigradjobs.com/jobs/exiger-associate-research-delivery-chinese-5224881004/) |
+| Clera | Robot Learning Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robot-learning-engineer-64a913ad-94e/) |
+| Clera | GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-58785ae4-8bc/) |
+| Carousellgroup | Operations Intern | Singapore, , Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-operations-intern-744000147833/) |
 | Hoyoverse | Test Development Engineer - Entry Level | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hoyoverse-test-development-engineer-entry-level-68d044cb-57b/) |
 | Amax-1 | Junior System Engineer | Fremont, California, United States | $80,000 and $95,000 | [View & apply](https://aigradjobs.com/jobs/amax-1-junior-system-engineer-C8FD3B365F/) |
 | Tulip | Ecosystem Engineer Intern | Budapest, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tulip-ecosystem-engineer-intern-7763805003/) |
@@ -147,20 +161,6 @@ Last refreshed: 2026-12-23 03:15 UTC.
 | Legendcareers | Data Science, Omics Intern | Somerset, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-data-science-omics-intern-4762567005/) |
 | Legendcareers | Commercial Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-commercial-intern-4762544005/) |
 | Legendcareers | Data Intern | Bridgewater, New Jersey, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/legendcareers-data-intern-4745118005/) |
-| Ukatomicenergyauthority | Year in Industry Student - Mechanical Engineer (IED) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-student-mechanical-engineer-ied-744000165697/) |
-| Ukatomicenergyauthority | Year in Industry - R&#38;D Engineer | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-r-d-engineer-744000165697/) |
-| Ukatomicenergyauthority | Year in Industry - Process Engineer (TFC) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-process-engineer-tfc-744000165696/) |
-| Ukatomicenergyauthority | Year in Industry - Mechanical (Robotics) | Abingdon, Oxfordshire, United Kingdom | £24,786 base salary | [View & apply](https://aigradjobs.com/jobs/ukatomicenergyauthority-year-in-industry-mechanical-robotics-744000165695/) |
-| Albert-Bartlett | Category Executive (Graduate) | Airdrie, Scotland, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-category-executive-graduate-E5E0F1EEA1/) |
-| Albert-Bartlett | Continuous Improvement Graduate | Airdrie, Scotland, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-continuous-improvement-graduate-E5B4A55D46/) |
-| Albert-Bartlett | Continuous Improvement Graduate | Boston, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/albert-bartlett-continuous-improvement-graduate-E3909F4E54/) |
-| Bybit | Java Backend Development Intern - Monitoring Platform | Hong Kong SAR; Kuala Lumpur, Malaysia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bybit-java-backend-development-intern-monitoring-platform-5083488101/) |
-| Ercsystem | AI Tools &#38; Automation Engineer (all genders) | eRC-System Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ercsystem-ai-tools-automation-engineer-all-genders-2940312/) |
-| Coreweave | Associate AI Operations Engineer | Sunnyvale, CA | $83,000 to $110,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-associate-ai-operations-engineer-4736351006/) |
-| Clera | Operations Intern | remote | $20 to $25 per hour | [View & apply](https://aigradjobs.com/jobs/clera-operations-intern-ceaba429-a14/) |
-| Clera | Founding Product Engineer | Munich | €120K – €150K | [View & apply](https://aigradjobs.com/jobs/clera-founding-product-engineer-9903f0d3-4a1/) |
-| Clera | Research Engineer, Synthetic Data | United States | $100K – $170K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-synthetic-data-927bbf18-fe1/) |
-| Clera | Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-7f9a9f82-cd8/) |
 
 ## About
 
