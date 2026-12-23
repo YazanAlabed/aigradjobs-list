@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2497 active listings · 72 first seen in the past 24h · 147 remote listings**
-Last refreshed: 2026-12-23 19:00 UTC.
+**2497 active listings · 57 first seen in the past 24h · 147 remote listings**
+Last refreshed: 2026-12-23 22:54 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -68,21 +68,21 @@ Last refreshed: 2026-12-23 19:00 UTC.
 | Prior-Labs | 🆕 Research Scientist Intern (PhD) - Cohort '27 | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/prior-labs-research-scientist-intern-phd-cohort-27-4c1e34d6-b5b/) |
 | Tekion | 🆕 Customer Support Engineer 1 | Cincinnati Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tekion-customer-support-engineer-1-8a5694f4-046/) |
 | Alarmcom | 🆕 Device Engineer I | Tysons, Virginia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alarmcom-device-engineer-i-8967389002/) |
-| Aspenviewtech | 🆕 Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
-| Uatalents | 🆕 BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
-| Unit8 | 🆕 Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
-| Unit8 | 🆕 Palantir Foundry Engineer (Kraków, Wrocław or Warsaw, Poland) | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-krak-w-wroc-aw-or-warsaw-poland-2B2FB3352E/) |
-| Unit8 | 🆕 Palantir Foundry Engineer (Relocation to Abu Dhabi, UAE) | Lausanne, Vaud, Switzerland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-relocation-to-abu-dhabi-uae-23642A5F51/) |
-| Almetra | 🆕 Robotics Engineering Intern (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/almetra-robotics-engineering-intern-m-f-d-3d357392-b8b/) |
-| Devsinc-17 | 🆕 Software Engineer - AI/ML | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-engineer-ai-ml-ED9AE6B177/) |
-| Devsinc-17 | 🆕 Software AI Engineer | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-ai-engineer-408D0F79CF/) |
-| Aiprise | 🆕 Software Engineer I, Frontend (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-frontend-bangalore-india-4994f7fc-b97/) |
-| Aiprise | 🆕 Software Engineer I (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-bangalore-india-3763c791-a38/) |
-| Globalizationpartners | 🆕 AI Engineer I | Ireland (Remote-First) | EUR €56,000 - €70,000 plus variable compensation | [View & apply](https://aigradjobs.com/jobs/globalizationpartners-ai-engineer-i-8034410003/) |
-| T-Systemsiberia | 🆕 Desarrollador/a MLOps &#38; AgentOps (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-desarrollador-a-mlops-agentops-m-f-d-744000162492/) |
-| T-Systemsiberia | 🆕 AI Engineer (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-ai-engineer-m-f-d-744000161769/) |
-| Socure | 🆕 Data Scientist II, Client Analysis | Hub - New York · Hybrid | $130K – $175K | [View & apply](https://aigradjobs.com/jobs/socure-data-scientist-ii-client-analysis-095be3e2-8fb/) |
-| The-Ai-Lab | 🆕 AI Research Scientist Intern | Newark, DE, US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/the-ai-lab-ai-research-scientist-intern-131be89f6ada/) |
+| Aspenviewtech | Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
+| Uatalents | BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
+| Unit8 | Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
+| Unit8 | Palantir Foundry Engineer (Kraków, Wrocław or Warsaw, Poland) | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-krak-w-wroc-aw-or-warsaw-poland-2B2FB3352E/) |
+| Unit8 | Palantir Foundry Engineer (Relocation to Abu Dhabi, UAE) | Lausanne, Vaud, Switzerland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-relocation-to-abu-dhabi-uae-23642A5F51/) |
+| Almetra | Robotics Engineering Intern (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/almetra-robotics-engineering-intern-m-f-d-3d357392-b8b/) |
+| Devsinc-17 | Software Engineer - AI/ML | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-engineer-ai-ml-ED9AE6B177/) |
+| Devsinc-17 | Software AI Engineer | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-ai-engineer-408D0F79CF/) |
+| Aiprise | Software Engineer I, Frontend (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-frontend-bangalore-india-4994f7fc-b97/) |
+| Aiprise | Software Engineer I (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-bangalore-india-3763c791-a38/) |
+| Globalizationpartners | AI Engineer I | Ireland (Remote-First) | EUR €56,000 - €70,000 plus variable compensation | [View & apply](https://aigradjobs.com/jobs/globalizationpartners-ai-engineer-i-8034410003/) |
+| T-Systemsiberia | Desarrollador/a MLOps &#38; AgentOps (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-desarrollador-a-mlops-agentops-m-f-d-744000162492/) |
+| T-Systemsiberia | AI Engineer (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-ai-engineer-m-f-d-744000161769/) |
+| Socure | Data Scientist II, Client Analysis | Hub - New York · Hybrid | $130K – $175K | [View & apply](https://aigradjobs.com/jobs/socure-data-scientist-ii-client-analysis-095be3e2-8fb/) |
+| The-Ai-Lab | AI Research Scientist Intern | Newark, DE, US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/the-ai-lab-ai-research-scientist-intern-131be89f6ada/) |
 | Xitaso | Internship/ Working student (all genders) - Software Development | Augsburg | €15.50 to €19.50 per hour | [View & apply](https://aigradjobs.com/jobs/xitaso-internship-working-student-all-genders-software-development-1152474/) |
 | Whippy | Forward Deployed Engineer – New Graduate | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-new-graduate-978fa940-e3e/) |
 | Whippy | Forward Deployed Engineer (Brazil) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-brazil-8013f907-e90/) |
