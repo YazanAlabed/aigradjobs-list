@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2557 active listings · 98 first seen in the past 24h · 149 remote listings**
-Last refreshed: 2026-12-24 18:41 UTC.
+**2556 active listings · 65 first seen in the past 24h · 149 remote listings**
+Last refreshed: 2026-12-24 20:47 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -76,39 +76,39 @@ Last refreshed: 2026-12-24 18:41 UTC.
 | Lgenergyaz | 🆕 Engineer I, Smart Factory | Queen Creek, Arizona | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lgenergyaz-engineer-i-smart-factory-5434711008/) |
 | Woven-By-Toyota | 🆕 Software Engineer, Backend &#38; Frontend &#38; Facility (Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-backend-frontend-facility-internship-13635aa3-4b1/) |
 | Woven-By-Toyota | 🆕 Software Engineer, Arene Tooling (FY27 Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-arene-tooling-fy27-internship-0cd59209-bd8/) |
-| Libra-Solutions | 🆕 Software Engineer, AI-Native | Rosemont, Illinois, United States · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/libra-solutions-software-engineer-ai-native-885F8936BD/) |
-| Faktionbv1 | 🆕 Junior AI Engineer | Antwerp, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faktionbv1-junior-ai-engineer-2542752/) |
-| Angi | 🆕 Data Engineering Intern | Remote - United States | $25-$30 per hour | [View & apply](https://aigradjobs.com/jobs/angi-data-engineering-intern-e8e186ed-5d3/) |
-| Interimage | 🆕 Software Engineer | Arlington, Virginia, United States · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/interimage-software-engineer-50AEE969C4/) |
-| Voyant-Photonics | 🆕 Embedded Firmware Engineer, Hardware Bring-up &#38; Controls | New York Office (HQ) | $140K – $170K | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-embedded-firmware-engineer-hardware-bring-up-controls-ceb6f734-a02/) |
-| Voyant-Photonics | 🆕 Electrical Engineer - Analog &#38; Mixed-Signal | New York Office (HQ) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-electrical-engineer-analog-mixed-signal-ae08246e-3f9/) |
-| Voyant-Photonics | 🆕 Photonics Layout Engineer (Onsite/Hybrid) | New York Office (HQ) / Hybrid · Hybrid | $120K – $190K | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-photonics-layout-engineer-onsite-hybrid-7cbdba7a-bd2/) |
-| Voyant-Photonics | 🆕 Systems Software Engineer, Hardware Validation | New York Office (HQ) | $110K – $170K | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-systems-software-engineer-hardware-validation-4a23ee3a-208/) |
-| Homa-Games | 🆕 AI Content Intern | Paris, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/homa-games-ai-content-intern-CFF2AAB9F0/) |
-| Corcepttherapeutics | 🆕 Biometrics Intern | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-biometrics-intern-6292397004/) |
-| Corcepttherapeutics | 🆕 Oncology Data Strategy, Digital &#38; Infrastructure Intern | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-oncology-data-strategy-digital-infrastructure-intern-6290315004/) |
-| Corcepttherapeutics | 🆕 Data Science &#38; Engineering Intern (Market Planning &#38; Operations) | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-data-science-engineering-intern-market-planning-operations-6290310004/) |
-| Corcepttherapeutics | 🆕 Biostatistics Intern | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-biostatistics-intern-6288667004/) |
-| Simular | 🆕 People &#38; Operations Intern | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/simular-people-operations-intern-cfa6bbf8-f9a/) |
-| Simular | 🆕 GTM Intern, Content &#38; Distribution | Palo Alto · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/simular-gtm-intern-content-distribution-b8281155-c4e/) |
-| Simular | 🆕 Software Engineer Intern | Palo Alto | Not disclosed | [View & apply](https://aigradjobs.com/jobs/simular-software-engineer-intern-063f177b-c3f/) |
-| Twitch | 🆕 Software Engineer I, Product Engineering - Discovery &#38; Recommendations | San Francisco, CA | $127,100 &#38;mdash; $185,000 USD | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-product-engineering-discovery-recommenda-8993679002/) |
-| Twitch | 🆕 Software Engineer I, Ads | San Francisco, CA | $127,100 &#38;mdash; $185,000 USD | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-ads-8971865002/) |
-| Twitch | 🆕 Software Engineer I - Community Growth | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-community-growth-8879673002/) |
-| Options-It | 🆕 PHP/SQL Web Developer | Cambridge | Not disclosed | [View & apply](https://aigradjobs.com/jobs/options-it-php-sql-web-developer-cb8e50e4-5ef/) |
-| Options-It | 🆕 Network Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/options-it-network-engineer-5177be56-216/) |
-| Optasia | 🆕 Quality Assurance Engineer, Finergi | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/optasia-quality-assurance-engineer-finergi-2A6E49FC95/) |
-| Open-252 | 🆕 Customer Engineer, New Grad | Jordan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/open-252-customer-engineer-new-grad-028E63D9FB/) |
-| Statkraft1 | 🆕 Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines | Oslo, Oslo County, Norway | Not disclosed | [View & apply](https://aigradjobs.com/jobs/statkraft1-summer-internship-2027-ai-based-fault-detection-in-wind-turb-744000168175/) |
-| Solidigm | 🆕 AI Software Engineer Intern | Longmont, CO, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ai-software-engineer-intern-744000165085/) |
-| Solidigm | 🆕 AI Software Engineer Intern | San Jose, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ai-software-engineer-intern-744000164417/) |
-| Solidigm | 🆕 SSD Software Development Engineer | Shanghai, , China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ssd-software-development-engineer-744000163955/) |
-| Mrbeastyoutube | 🆕 Software Engineer, Data | San Mateo, CA | $118,000 –$148,000 base | [View & apply](https://aigradjobs.com/jobs/mrbeastyoutube-software-engineer-data-6289421004/) |
-| Harvarduniversity | 🆕 Research Assistant, Global Initiative | San Mateo, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/harvarduniversity-research-assistant-global-initiative-374399001701/) |
-| Goventi | 🆕 Autonomous Vehicle Engineer (Mechanical) | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goventi-autonomous-vehicle-engineer-mechanical-96d43f31-445/) |
-| Matx | 🆕 Methodology Engineer (Silicon) | Remote | Early Career - $160,000 - $275,000 + equity | [View & apply](https://aigradjobs.com/jobs/matx-methodology-engineer-silicon-b04424eb-af8/) |
-| Samsungresearchamericainternship | 🆕 2027 Summer Intern, SoC Modeling | 665 Clyde Avenue, Mountain View, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungresearchamericainternship-2027-summer-intern-soc-modeling-8989888002/) |
-| Getvocal-Ai | 🆕 AI Agent Engineer Intern - Portugal (Estágio IEFP) | Lisbon, Lisbon, Portugal | Not disclosed | [View & apply](https://aigradjobs.com/jobs/getvocal-ai-ai-agent-engineer-intern-portugal-est-gio-iefp-42F79B2FE8/) |
+| Libra-Solutions | Software Engineer, AI-Native | Rosemont, Illinois, United States · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/libra-solutions-software-engineer-ai-native-885F8936BD/) |
+| Faktionbv1 | Junior AI Engineer | Antwerp, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faktionbv1-junior-ai-engineer-2542752/) |
+| Angi | Data Engineering Intern | Remote - United States | $25-$30 per hour | [View & apply](https://aigradjobs.com/jobs/angi-data-engineering-intern-e8e186ed-5d3/) |
+| Interimage | Software Engineer | Arlington, Virginia, United States · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/interimage-software-engineer-50AEE969C4/) |
+| Voyant-Photonics | Embedded Firmware Engineer, Hardware Bring-up &#38; Controls | New York Office (HQ) | $140K – $170K | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-embedded-firmware-engineer-hardware-bring-up-controls-ceb6f734-a02/) |
+| Voyant-Photonics | Electrical Engineer - Analog &#38; Mixed-Signal | New York Office (HQ) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-electrical-engineer-analog-mixed-signal-ae08246e-3f9/) |
+| Voyant-Photonics | Photonics Layout Engineer (Onsite/Hybrid) | New York Office (HQ) / Hybrid · Hybrid | $120K – $190K | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-photonics-layout-engineer-onsite-hybrid-7cbdba7a-bd2/) |
+| Voyant-Photonics | Systems Software Engineer, Hardware Validation | New York Office (HQ) | $110K – $170K | [View & apply](https://aigradjobs.com/jobs/voyant-photonics-systems-software-engineer-hardware-validation-4a23ee3a-208/) |
+| Homa-Games | AI Content Intern | Paris, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/homa-games-ai-content-intern-CFF2AAB9F0/) |
+| Corcepttherapeutics | Biometrics Intern | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-biometrics-intern-6292397004/) |
+| Corcepttherapeutics | Oncology Data Strategy, Digital &#38; Infrastructure Intern | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-oncology-data-strategy-digital-infrastructure-intern-6290315004/) |
+| Corcepttherapeutics | Data Science &#38; Engineering Intern (Market Planning &#38; Operations) | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-data-science-engineering-intern-market-planning-operations-6290310004/) |
+| Corcepttherapeutics | Biostatistics Intern | Redwood City, California, United States | $27/hr - $33/hr | [View & apply](https://aigradjobs.com/jobs/corcepttherapeutics-biostatistics-intern-6288667004/) |
+| Simular | People &#38; Operations Intern | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/simular-people-operations-intern-cfa6bbf8-f9a/) |
+| Simular | GTM Intern, Content &#38; Distribution | Palo Alto · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/simular-gtm-intern-content-distribution-b8281155-c4e/) |
+| Simular | Software Engineer Intern | Palo Alto | Not disclosed | [View & apply](https://aigradjobs.com/jobs/simular-software-engineer-intern-063f177b-c3f/) |
+| Twitch | Software Engineer I, Product Engineering - Discovery &#38; Recommendations | San Francisco, CA | $127,100 &#38;mdash; $185,000 USD | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-product-engineering-discovery-recommenda-8993679002/) |
+| Twitch | Software Engineer I, Ads | San Francisco, CA | $127,100 &#38;mdash; $185,000 USD | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-ads-8971865002/) |
+| Twitch | Software Engineer I - Community Growth | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-community-growth-8879673002/) |
+| Options-It | PHP/SQL Web Developer | Cambridge | Not disclosed | [View & apply](https://aigradjobs.com/jobs/options-it-php-sql-web-developer-cb8e50e4-5ef/) |
+| Options-It | Network Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/options-it-network-engineer-5177be56-216/) |
+| Optasia | Quality Assurance Engineer, Finergi | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/optasia-quality-assurance-engineer-finergi-2A6E49FC95/) |
+| Open-252 | Customer Engineer, New Grad | Jordan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/open-252-customer-engineer-new-grad-028E63D9FB/) |
+| Statkraft1 | Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines | Oslo, Oslo County, Norway | Not disclosed | [View & apply](https://aigradjobs.com/jobs/statkraft1-summer-internship-2027-ai-based-fault-detection-in-wind-turb-744000168175/) |
+| Solidigm | AI Software Engineer Intern | Longmont, CO, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ai-software-engineer-intern-744000165085/) |
+| Solidigm | AI Software Engineer Intern | San Jose, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ai-software-engineer-intern-744000164417/) |
+| Solidigm | SSD Software Development Engineer | Shanghai, , China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ssd-software-development-engineer-744000163955/) |
+| Mrbeastyoutube | Software Engineer, Data | San Mateo, CA | $118,000 –$148,000 base | [View & apply](https://aigradjobs.com/jobs/mrbeastyoutube-software-engineer-data-6289421004/) |
+| Harvarduniversity | Research Assistant, Global Initiative | San Mateo, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/harvarduniversity-research-assistant-global-initiative-374399001701/) |
+| Goventi | Autonomous Vehicle Engineer (Mechanical) | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goventi-autonomous-vehicle-engineer-mechanical-96d43f31-445/) |
+| Matx | Methodology Engineer (Silicon) | Remote | Early Career - $160,000 - $275,000 + equity | [View & apply](https://aigradjobs.com/jobs/matx-methodology-engineer-silicon-b04424eb-af8/) |
+| Samsungresearchamericainternship | 2027 Summer Intern, SoC Modeling | 665 Clyde Avenue, Mountain View, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungresearchamericainternship-2027-summer-intern-soc-modeling-8989888002/) |
+| Getvocal-Ai | AI Agent Engineer Intern - Portugal (Estágio IEFP) | Lisbon, Lisbon, Portugal | Not disclosed | [View & apply](https://aigradjobs.com/jobs/getvocal-ai-ai-agent-engineer-intern-portugal-est-gio-iefp-42F79B2FE8/) |
 | Lyric | OR Scientist | Pune · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyric-or-scientist-f45c8e1e-c6b/) |
 | Krollbondratingagency | 2027 Summer Intern - Quantitative Modeling (NY) | New York, New York | $37.50/hour | [View & apply](https://aigradjobs.com/jobs/krollbondratingagency-2027-summer-intern-quantitative-modeling-ny-8974231002/) |
 | Hark | Embedded AI Engineer | San Jose | $200,000 - $450,000 | [View & apply](https://aigradjobs.com/jobs/hark-embedded-ai-engineer-4392090009/) |
