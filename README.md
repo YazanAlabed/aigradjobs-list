@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2514 active listings · 80 first seen in the past 24h · 147 remote listings**
-Last refreshed: 2026-12-24 00:13 UTC.
+**2514 active listings · 71 first seen in the past 24h · 147 remote listings**
+Last refreshed: 2026-12-24 01:12 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -21,7 +21,7 @@ Last refreshed: 2026-12-24 00:13 UTC.
 | Rewire | 🆕 Data Engineer (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-engineer-m-w-d-2650152/) |
 | Rewire | 🆕 Junior Data Engineer | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-engineer-2383895/) |
 | Rewire | 🆕 Data Scientist (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-scientist-m-w-d-1650291/) |
-| Avathon | 🆕 Associate AI Engineer, Physical AI | Pleasanton, California, United States | $110,000 – $130,000 USD | [View & apply](https://aigradjobs.com/jobs/avathon-associate-ai-engineer-physical-ai-4736834005/) |
+| Avathon | 🆕 Associate AI Engineer, Physical AI | Pleasanton, California, United States | California base salary range: $110,000 – $130,000 USD | [View & apply](https://aigradjobs.com/jobs/avathon-associate-ai-engineer-physical-ai-4736834005/) |
 | Tngtech | 🆕 Internship in Robotics and AI (m/f/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-98585/) |
 | Tngtech | 🆕 Internship Software Development and AI (m/f/d) | Remotely based in our European Locations | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-software-development-and-ai-m-f-d-83492/) |
 | Tngtech | 🆕 Software Developer / Consultant (m/f/d) | Wien | minimum annual salary for this position is EUR 55,000 gross for an entry-level position with a Master's degree | [View & apply](https://aigradjobs.com/jobs/tngtech-software-developer-consultant-m-f-d-319089/) |
@@ -82,15 +82,15 @@ Last refreshed: 2026-12-24 00:13 UTC.
 | Deltaelectronics | 🆕 Field Application Engineer Intern | Helmond, NB, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deltaelectronics-field-application-engineer-intern-744000159561/) |
 | Qadinc | 🆕 Software Engineer, Full Stack (Python &#38; Golang backend + Frontend) - PUNE | Pune, MH, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qadinc-software-engineer-full-stack-python-golang-backend-frontend--744000148551/) |
 | Astera | 🆕 Research Intern | Alameda | $75K – $100K | [View & apply](https://aigradjobs.com/jobs/astera-research-intern-c032a5c7-56f/) |
-| Fervoenergy | 🆕 Field Engineer | Milford, UT | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-field-engineer-4554835009/) |
-| Fervoenergy | 🆕 Facilities Engineer | Houston, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-facilities-engineer-4486132009/) |
-| Similarweb | 🆕 Data Engineer - Big Data | Prague | Not disclosed | [View & apply](https://aigradjobs.com/jobs/similarweb-data-engineer-big-data-8413640/) |
-| Nex | 🆕 QA Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-qa-engineer-5425458008/) |
-| Nex | 🆕 Summer 2027 &#124; Software Engineer Intern (Platform) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-platform-5422027008/) |
-| Nex | 🆕 Summer 2027 &#124; Software Engineer Intern - Game Development (Sports &#38; Multiplayer) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-game-development-sports-5420802008/) |
-| Prior-Labs | 🆕 Research Scientist Intern (PhD) - Cohort '27 | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/prior-labs-research-scientist-intern-phd-cohort-27-4c1e34d6-b5b/) |
-| Tekion | 🆕 Customer Support Engineer 1 | Cincinnati Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tekion-customer-support-engineer-1-8a5694f4-046/) |
-| Alarmcom | 🆕 Device Engineer I | Tysons, Virginia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alarmcom-device-engineer-i-8967389002/) |
+| Fervoenergy | Field Engineer | Milford, UT | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-field-engineer-4554835009/) |
+| Fervoenergy | Facilities Engineer | Houston, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-facilities-engineer-4486132009/) |
+| Similarweb | Data Engineer - Big Data | Prague | Not disclosed | [View & apply](https://aigradjobs.com/jobs/similarweb-data-engineer-big-data-8413640/) |
+| Nex | QA Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-qa-engineer-5425458008/) |
+| Nex | Summer 2027 &#124; Software Engineer Intern (Platform) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-platform-5422027008/) |
+| Nex | Summer 2027 &#124; Software Engineer Intern - Game Development (Sports &#38; Multiplayer) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-game-development-sports-5420802008/) |
+| Prior-Labs | Research Scientist Intern (PhD) - Cohort '27 | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/prior-labs-research-scientist-intern-phd-cohort-27-4c1e34d6-b5b/) |
+| Tekion | Customer Support Engineer 1 | Cincinnati Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tekion-customer-support-engineer-1-8a5694f4-046/) |
+| Alarmcom | Device Engineer I | Tysons, Virginia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alarmcom-device-engineer-i-8967389002/) |
 | Aspenviewtech | Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
 | Uatalents | BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
 | Unit8 | Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
