@@ -3,7 +3,7 @@
 **Free, updated regularly from direct company career feeds.**
 
 **2538 active listings · 76 first seen in the past 24h · 149 remote listings**
-Last refreshed: 2026-12-24 11:25 UTC.
+Last refreshed: 2026-12-24 15:45 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -14,7 +14,7 @@ Last refreshed: 2026-12-24 11:25 UTC.
 | Artefactjobs | 🆕 Intern Data Analyst - Paris | 9th arrondissement of Paris, 75009, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefactjobs-intern-data-analyst-paris-8795539002/) |
 | Artefactjobs | 🆕 Data Scientist Intern - Paris | 9th arrondissement of Paris, 75009, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefactjobs-data-scientist-intern-paris-8785637002/) |
 | Talos-Trading | 🆕 Quantitative Analyst Intern | London, NYC | $50 per hour | [View & apply](https://aigradjobs.com/jobs/talos-trading-quantitative-analyst-intern-d6d0c99a-f28/) |
-| Vocca | 🆕 AI Deployment Strategist - End-of-studies internship (€2K/month) | Paris · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vocca-ai-deployment-strategist-end-of-studies-internship-2k-month-4811b26c-a3d/) |
+| Vocca | 🆕 AI Deployment Strategist - End-of-studies internship (€2K/month) | Paris · Hybrid | €1.8K per month | [View & apply](https://aigradjobs.com/jobs/vocca-ai-deployment-strategist-end-of-studies-internship-2k-month-4811b26c-a3d/) |
 | Sunday-Natural | 🆕 (Junior) Research Scientist - food supplements (all genders) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sunday-natural-junior-research-scientist-food-supplements-all-genders-c36e36e4-f19/) |
 | Commvault | 🆕 Software Engineer - Backend | Seoul, South Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/commvault-software-engineer-backend-5349251008/) |
 | Commvault | 🆕 Software Engineer - Automation | Seoul, South Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/commvault-software-engineer-automation-5349236008/) |
