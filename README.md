@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2556 active listings · 65 first seen in the past 24h · 149 remote listings**
-Last refreshed: 2026-12-24 23:02 UTC.
+**2572 active listings · 83 first seen in the past 24h · 152 remote listings**
+Last refreshed: 2026-12-25 00:07 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,24 @@ Last refreshed: 2026-12-24 23:02 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Clarityinnovates | 🆕 VR/RE Engineer Intern | Herndon, VA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-vr-re-engineer-intern-5327575007/) |
+| Clarityinnovates | 🆕 Junior Reverse Engineering/Vulnerability Research Engineer | Columbus, OH | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-junior-reverse-engineering-vulnerability-research-engineer-5280086007/) |
+| Bees | 🆕 Product &#38; Transformation Intern | São Paulo, São Paulo, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bees-product-transformation-intern-8963701002/) |
+| Tacto | 🆕 Videographer &#38; Creative Mind Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-videographer-creative-mind-intern-b2bd2aec-080/) |
+| Tacto | 🆕 Entrepreneur in Residence Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-entrepreneur-in-residence-intern-7768cca7-b2a/) |
+| Tacto | 🆕 Founder's Associate Intern (Growth) | Chicago | $3,000 to $5,000 per month | [View & apply](https://aigradjobs.com/jobs/tacto-founder-s-associate-intern-growth-776490ef-95f/) |
+| Silvaco1 | 🆕 CAD Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-cad-intern-744000137306/) |
+| Silvaco1 | 🆕 Layout Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-layout-intern-744000136764/) |
+| Silvaco1 | 🆕 Digital Verification Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-digital-verification-intern-744000136763/) |
+| Silvaco1 | 🆕 AMS Intern | Cairo, Cairo, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-ams-intern-744000136754/) |
+| Datavisor-Jobs | 🆕 Software Engineer Internship - Winter 2027 | Toronto, Ontario, Canada · Remote | 20-25 CAD per hour | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-software-engineer-internship-winter-2027-2FB6A93BF6/) |
+| Datavisor-Jobs | 🆕 Data Scientist (Entry Level) - LLMs for Fraud Detection | Mountain View, California, United States | $130,000–$180,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-data-scientist-entry-level-llms-for-fraud-detection-26662D53C4/) |
+| Datavisor-Jobs | 🆕 Infrastructure Engineer, Junior / New Grad (Toronto) | Toronto, Ontario, Canada · Remote | CAD $85,000 – $120,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-infrastructure-engineer-junior-new-grad-toronto-14ABD92A86/) |
+| Socotec | 🆕 Monitoring Processing Intern (TTS xử lý dữ liệu quan trắc) | Cầu Giấy, Hà Nội, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/socotec-monitoring-processing-intern-tts-x-l-d-li-u-quan-tr-c-744000149799/) |
+| Beaconai | 🆕 Software Engineer, iOS/Mobile | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-ios-mobile-f9a10b16-8c7/) |
+| Beaconai | 🆕 Software Engineer, Frontend/Web App | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-frontend-web-app-d49c57db-78a/) |
+| Beaconai | 🆕 Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics) | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-advanced-pilot-assistant-software-autonomy-40c75e26-cd8/) |
+| Standardbankgroup | 🆕 Corporate &#38; Investment Banking Intern | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/standardbankgroup-corporate-investment-banking-intern-744000168868/) |
 | Canadianbanknotecompany | 🆕 Frontend Developer | Ottawa, ON, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/canadianbanknotecompany-frontend-developer-744000166297/) |
 | Smarttechsa | 🆕 AI &#38; Data Trainee | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-C9B9BAF652/) |
 | Smarttechsa | 🆕 AI &#38;Data Trainee | Jeddah, Makkah Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-542D8AC0C0/) |
@@ -134,6 +152,7 @@ Last refreshed: 2026-12-24 23:02 UTC.
 | Tekion | Customer Support Engineer 1 | Cincinnati Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tekion-customer-support-engineer-1-8a5694f4-046/) |
 | Alarmcom | Device Engineer I | Tysons, Virginia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alarmcom-device-engineer-i-8967389002/) |
 | Aspenviewtech | Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
+| Alphafmcroles | Data Engineer (Databricks / Snowflake) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alphafmcroles-data-engineer-databricks-snowflake-8626344002/) |
 | Uatalents | BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
 | Unit8 | Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
 | Unit8 | Palantir Foundry Engineer (Kraków, Wrocław or Warsaw, Poland) | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-krak-w-wroc-aw-or-warsaw-poland-2B2FB3352E/) |
@@ -142,25 +161,6 @@ Last refreshed: 2026-12-24 23:02 UTC.
 | Devsinc-17 | Software Engineer - AI/ML | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-engineer-ai-ml-ED9AE6B177/) |
 | Devsinc-17 | Software AI Engineer | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-ai-engineer-408D0F79CF/) |
 | Aiprise | Software Engineer I, Frontend (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-frontend-bangalore-india-4994f7fc-b97/) |
-| Aiprise | Software Engineer I (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-bangalore-india-3763c791-a38/) |
-| Globalizationpartners | AI Engineer I | Ireland (Remote-First) | EUR €56,000 - €70,000 plus variable compensation | [View & apply](https://aigradjobs.com/jobs/globalizationpartners-ai-engineer-i-8034410003/) |
-| T-Systemsiberia | Desarrollador/a MLOps &#38; AgentOps (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-desarrollador-a-mlops-agentops-m-f-d-744000162492/) |
-| T-Systemsiberia | AI Engineer (m/f/d) | Granada, AN, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/t-systemsiberia-ai-engineer-m-f-d-744000161769/) |
-| Socure | Data Scientist II, Client Analysis | Hub - New York · Hybrid | $130K – $175K | [View & apply](https://aigradjobs.com/jobs/socure-data-scientist-ii-client-analysis-095be3e2-8fb/) |
-| The-Ai-Lab | AI Research Scientist Intern | Newark, DE, US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/the-ai-lab-ai-research-scientist-intern-131be89f6ada/) |
-| Xitaso | Internship/ Working student (all genders) - Software Development | Augsburg | €15.50 to €19.50 per hour | [View & apply](https://aigradjobs.com/jobs/xitaso-internship-working-student-all-genders-software-development-1152474/) |
-| Whippy | Forward Deployed Engineer – New Graduate | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-new-graduate-978fa940-e3e/) |
-| Whippy | Forward Deployed Engineer (Brazil) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-brazil-8013f907-e90/) |
-| Whippy | Forward Deployed Engineer – Intern | Dublin, Ireland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-forward-deployed-engineer-intern-58ae891a-e3d/) |
-| Whippy | Associate Solutions Engineer, Post-Sale (Remote LATAM or US) | Remote - Latin America · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/whippy-associate-solutions-engineer-post-sale-remote-latam-or-us-45a5f2e9-2b1/) |
-| Workato | Intern, Product Management | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-intern-product-management-8952408002/) |
-| Workato | Analytics Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-analytics-engineer-8870119002/) |
-| Workato | Intern, Data Engineering | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/workato-intern-data-engineering-8731177002/) |
-| Synapticon | Application Engineering Intern - Failure Analysis and Customer Support (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-application-engineering-intern-failure-analysis-and-customer-2938783/) |
-| Synapticon | AI/ML Engineering Intern – Behavioral Safety (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-ai-ml-engineering-intern-behavioral-safety-m-f-d-2670409/) |
-| Synapticon | Computer Vision Intern – Safe Human Detection (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-computer-vision-intern-safe-human-detection-m-f-d-2670396/) |
-| Synapticon | Robot Simulation Engineering Intern (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-robot-simulation-engineering-intern-m-f-d-2670393/) |
-| Synapticon | Robot Software Integration Intern (m/f/d) | Schönaich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/synapticon-robot-software-integration-intern-m-f-d-2670369/) |
 
 ## About
 
