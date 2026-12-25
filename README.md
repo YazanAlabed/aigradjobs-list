@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2572 active listings · 83 first seen in the past 24h · 152 remote listings**
-Last refreshed: 2026-12-25 00:07 UTC.
+**2572 active listings · 60 first seen in the past 24h · 152 remote listings**
+Last refreshed: 2026-12-25 01:33 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -12,7 +12,7 @@ Last refreshed: 2026-12-25 00:07 UTC.
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
 | Clarityinnovates | 🆕 VR/RE Engineer Intern | Herndon, VA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-vr-re-engineer-intern-5327575007/) |
-| Clarityinnovates | 🆕 Junior Reverse Engineering/Vulnerability Research Engineer | Columbus, OH | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-junior-reverse-engineering-vulnerability-research-engineer-5280086007/) |
+| Clarityinnovates | 🆕 Junior Reverse Engineering/Vulnerability Research Engineer | Columbus, OH | $102,200 &#38;mdash; $173,000 USD | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-junior-reverse-engineering-vulnerability-research-engineer-5280086007/) |
 | Bees | 🆕 Product &#38; Transformation Intern | São Paulo, São Paulo, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bees-product-transformation-intern-8963701002/) |
 | Tacto | 🆕 Videographer &#38; Creative Mind Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-videographer-creative-mind-intern-b2bd2aec-080/) |
 | Tacto | 🆕 Entrepreneur in Residence Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-entrepreneur-in-residence-intern-7768cca7-b2a/) |
@@ -21,9 +21,9 @@ Last refreshed: 2026-12-25 00:07 UTC.
 | Silvaco1 | 🆕 Layout Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-layout-intern-744000136764/) |
 | Silvaco1 | 🆕 Digital Verification Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-digital-verification-intern-744000136763/) |
 | Silvaco1 | 🆕 AMS Intern | Cairo, Cairo, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-ams-intern-744000136754/) |
-| Datavisor-Jobs | 🆕 Software Engineer Internship - Winter 2027 | Toronto, Ontario, Canada · Remote | 20-25 CAD per hour | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-software-engineer-internship-winter-2027-2FB6A93BF6/) |
+| Datavisor-Jobs | 🆕 Software Engineer Internship - Winter 2027 | Toronto, Ontario, Canada · Remote | Competitive hourly rate, range 20-25 CAD per hour | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-software-engineer-internship-winter-2027-2FB6A93BF6/) |
 | Datavisor-Jobs | 🆕 Data Scientist (Entry Level) - LLMs for Fraud Detection | Mountain View, California, United States | $130,000–$180,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-data-scientist-entry-level-llms-for-fraud-detection-26662D53C4/) |
-| Datavisor-Jobs | 🆕 Infrastructure Engineer, Junior / New Grad (Toronto) | Toronto, Ontario, Canada · Remote | CAD $85,000 – $120,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-infrastructure-engineer-junior-new-grad-toronto-14ABD92A86/) |
+| Datavisor-Jobs | 🆕 Infrastructure Engineer, Junior / New Grad (Toronto) | Toronto, Ontario, Canada · Remote | Annual salary range of CAD $85,000 – $120,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-infrastructure-engineer-junior-new-grad-toronto-14ABD92A86/) |
 | Socotec | 🆕 Monitoring Processing Intern (TTS xử lý dữ liệu quan trắc) | Cầu Giấy, Hà Nội, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/socotec-monitoring-processing-intern-tts-x-l-d-li-u-quan-tr-c-744000149799/) |
 | Beaconai | 🆕 Software Engineer, iOS/Mobile | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-ios-mobile-f9a10b16-8c7/) |
 | Beaconai | 🆕 Software Engineer, Frontend/Web App | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-frontend-web-app-d49c57db-78a/) |
@@ -71,29 +71,29 @@ Last refreshed: 2026-12-25 00:07 UTC.
 | Nexthink | 🆕 Customer Success Engineer | Bengaluru, KA, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-customer-success-engineer-744000168485/) |
 | Stowgroup | 🆕 Robotics Commissioning Engineer (Poland) | Katowice, Województwo Śląskie, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-poland-744000163284/) |
 | Stowgroup | 🆕 Robotics Commissioning Engineer | Lokeren, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-744000161789/) |
-| Rapsodo | 🆕 R&#38;D Intern - Validation | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-validation-BEAAAAA96B/) |
-| Rapsodo | 🆕 Research Intern | İzmir, İzmir, Turkey | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-research-intern-A9979DC759/) |
-| Rapsodo | 🆕 Technology and Strategy Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-technology-and-strategy-intern-A7FF207169/) |
-| Rapsodo | 🆕 R&#38;D Intern - Mechatronics | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-mechatronics-9FCEA64742/) |
-| Rapsodo | 🆕 Hardware Engineer (SGEP) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-hardware-engineer-sgep-4367028A33/) |
-| Rapsodo | 🆕 IT Intern (IT Operations &#38; Cybersecurity) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-it-intern-it-operations-cybersecurity-1F24044DC3/) |
-| Rewire | 🆕 Junior Data Scientist | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-scientist-84650/) |
-| Rewire | 🆕 Data Engineer (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-engineer-m-w-d-2650152/) |
-| Rewire | 🆕 Junior Data Engineer | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-engineer-2383895/) |
-| Rewire | 🆕 Data Scientist (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-scientist-m-w-d-1650291/) |
-| Avathon | 🆕 Associate AI Engineer, Physical AI | Pleasanton, California, United States | California base salary range: $110,000 – $130,000 USD | [View & apply](https://aigradjobs.com/jobs/avathon-associate-ai-engineer-physical-ai-4736834005/) |
-| Tngtech | 🆕 Internship in Robotics and AI (m/f/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-98585/) |
-| Tngtech | 🆕 Internship Software Development and AI (m/f/d) | Remotely based in our European Locations | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-software-development-and-ai-m-f-d-83492/) |
-| Tngtech | 🆕 Software Developer / Consultant (m/f/d) | Wien | minimum annual salary for this position is EUR 55,000 gross for an entry-level position with a Master's degree | [View & apply](https://aigradjobs.com/jobs/tngtech-software-developer-consultant-m-f-d-319089/) |
-| Tngtech | 🆕 Internship in Robotics and AI (m/f/d) | Karlsruhe | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-1640429/) |
-| Ziprecruiter | 🆕 Software Engineer - Intern | Santa Monica, CA | $45.00/hr - $50.00/hr | [View & apply](https://aigradjobs.com/jobs/ziprecruiter-software-engineer-intern-8180455/) |
-| Ziprecruiter | 🆕 Software Engineer - New Grad | Santa Monica, CA | $130,000-$150,000 | [View & apply](https://aigradjobs.com/jobs/ziprecruiter-software-engineer-new-grad-8127108/) |
-| Bynder | 🆕 Customer Onboarding Intern | Amsterdam · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bynder-customer-onboarding-intern-09f6b8b2-4e9/) |
-| Bynder | 🆕 Social Media &#38; Employee Advocacy Intern | Amsterdam · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bynder-social-media-employee-advocacy-intern-01e234f3-62f/) |
-| Motor-Coach-Industries | 🆕 Student Engineering Intern | Winnipeg, Manitoba, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motor-coach-industries-student-engineering-intern-BB3749299D/) |
-| Lgenergyaz | 🆕 Engineer I, Smart Factory | Queen Creek, Arizona | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lgenergyaz-engineer-i-smart-factory-5434711008/) |
-| Woven-By-Toyota | 🆕 Software Engineer, Backend &#38; Frontend &#38; Facility (Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-backend-frontend-facility-internship-13635aa3-4b1/) |
-| Woven-By-Toyota | 🆕 Software Engineer, Arene Tooling (FY27 Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-arene-tooling-fy27-internship-0cd59209-bd8/) |
+| Rapsodo | R&#38;D Intern - Validation | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-validation-BEAAAAA96B/) |
+| Rapsodo | Research Intern | İzmir, İzmir, Turkey | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-research-intern-A9979DC759/) |
+| Rapsodo | Technology and Strategy Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-technology-and-strategy-intern-A7FF207169/) |
+| Rapsodo | R&#38;D Intern - Mechatronics | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-mechatronics-9FCEA64742/) |
+| Rapsodo | Hardware Engineer (SGEP) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-hardware-engineer-sgep-4367028A33/) |
+| Rapsodo | IT Intern (IT Operations &#38; Cybersecurity) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-it-intern-it-operations-cybersecurity-1F24044DC3/) |
+| Rewire | Junior Data Scientist | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-scientist-84650/) |
+| Rewire | Data Engineer (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-engineer-m-w-d-2650152/) |
+| Rewire | Junior Data Engineer | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-engineer-2383895/) |
+| Rewire | Data Scientist (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-scientist-m-w-d-1650291/) |
+| Avathon | Associate AI Engineer, Physical AI | Pleasanton, California, United States | California base salary range: $110,000 – $130,000 USD | [View & apply](https://aigradjobs.com/jobs/avathon-associate-ai-engineer-physical-ai-4736834005/) |
+| Tngtech | Internship in Robotics and AI (m/f/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-98585/) |
+| Tngtech | Internship Software Development and AI (m/f/d) | Remotely based in our European Locations | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-software-development-and-ai-m-f-d-83492/) |
+| Tngtech | Software Developer / Consultant (m/f/d) | Wien | minimum annual salary for this position is EUR 55,000 gross for an entry-level position with a Master's degree | [View & apply](https://aigradjobs.com/jobs/tngtech-software-developer-consultant-m-f-d-319089/) |
+| Tngtech | Internship in Robotics and AI (m/f/d) | Karlsruhe | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-1640429/) |
+| Ziprecruiter | Software Engineer - Intern | Santa Monica, CA | $45.00/hr - $50.00/hr | [View & apply](https://aigradjobs.com/jobs/ziprecruiter-software-engineer-intern-8180455/) |
+| Ziprecruiter | Software Engineer - New Grad | Santa Monica, CA | $130,000-$150,000 | [View & apply](https://aigradjobs.com/jobs/ziprecruiter-software-engineer-new-grad-8127108/) |
+| Bynder | Customer Onboarding Intern | Amsterdam · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bynder-customer-onboarding-intern-09f6b8b2-4e9/) |
+| Bynder | Social Media &#38; Employee Advocacy Intern | Amsterdam · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bynder-social-media-employee-advocacy-intern-01e234f3-62f/) |
+| Motor-Coach-Industries | Student Engineering Intern | Winnipeg, Manitoba, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motor-coach-industries-student-engineering-intern-BB3749299D/) |
+| Lgenergyaz | Engineer I, Smart Factory | Queen Creek, Arizona | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lgenergyaz-engineer-i-smart-factory-5434711008/) |
+| Woven-By-Toyota | Software Engineer, Backend &#38; Frontend &#38; Facility (Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-backend-frontend-facility-internship-13635aa3-4b1/) |
+| Woven-By-Toyota | Software Engineer, Arene Tooling (FY27 Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-arene-tooling-fy27-internship-0cd59209-bd8/) |
 | Libra-Solutions | Software Engineer, AI-Native | Rosemont, Illinois, United States · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/libra-solutions-software-engineer-ai-native-885F8936BD/) |
 | Faktionbv1 | Junior AI Engineer | Antwerp, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/faktionbv1-junior-ai-engineer-2542752/) |
 | Angi | Data Engineering Intern | Remote - United States | $25-$30 per hour | [View & apply](https://aigradjobs.com/jobs/angi-data-engineering-intern-e8e186ed-5d3/) |
