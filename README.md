@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2572 active listings · 60 first seen in the past 24h · 152 remote listings**
-Last refreshed: 2026-12-25 04:02 UTC.
+**2588 active listings · 30 first seen in the past 24h · 154 remote listings**
+Last refreshed: 2026-12-25 18:42 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,18 @@ Last refreshed: 2026-12-25 04:02 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-cda87be0-048/) |
+| Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-cb1e91f1-71a/) |
+| Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-ac1a9c83-979/) |
+| Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-77e89f80-381/) |
+| Oxford-Quantum-Circuits-8 | 🆕 IT Support Engineer (12 month FTC) | Reading, England, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/oxford-quantum-circuits-8-it-support-engineer-12-month-ftc-09B56294C6/) |
+| Salmon-Group | 🆕 Data Engineer (Local) | Metro Manila · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/salmon-group-data-engineer-local-55ea6b7f-a17/) |
+| Motional | 🆕 2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-research-engineering-intern-phd-infrastructure-ml-evalu-8241034003/) |
+| Motional | 🆕 2027 Research Engineering Intern – PhD – Infrastructure (Data Mining) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-research-engineering-intern-phd-infrastructure-data-min-8240747003/) |
+| Motional | 🆕 2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-engineering-intern-ms-phd-infrastructure-onboard-operat-8240616003/) |
+| Motional | 🆕 2027 Research Engineering Intern – PhD – Actions (Motion Planning) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-research-engineering-intern-phd-actions-motion-planning-8240164003/) |
+| Motional | 🆕 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-engineering-intern-ms-phd-infrastructure-data-foundry-8238599003/) |
+| Motional | 🆕 2027 Research Engineering Intern – PhD – Behaviors | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-research-engineering-intern-phd-behaviors-8238532003/) |
 | Clarityinnovates | 🆕 VR/RE Engineer Intern | Herndon, VA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-vr-re-engineer-intern-5327575007/) |
 | Clarityinnovates | 🆕 Junior Reverse Engineering/Vulnerability Research Engineer | Columbus, OH | $102,200 &#38;mdash; $173,000 USD | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-junior-reverse-engineering-vulnerability-research-engineer-5280086007/) |
 | Bees | 🆕 Product &#38; Transformation Intern | São Paulo, São Paulo, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bees-product-transformation-intern-8963701002/) |
@@ -29,48 +41,48 @@ Last refreshed: 2026-12-25 04:02 UTC.
 | Beaconai | 🆕 Software Engineer, Frontend/Web App | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-frontend-web-app-d49c57db-78a/) |
 | Beaconai | 🆕 Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics) | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-advanced-pilot-assistant-software-autonomy-40c75e26-cd8/) |
 | Standardbankgroup | 🆕 Corporate &#38; Investment Banking Intern | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/standardbankgroup-corporate-investment-banking-intern-744000168868/) |
-| Canadianbanknotecompany | 🆕 Frontend Developer | Ottawa, ON, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/canadianbanknotecompany-frontend-developer-744000166297/) |
-| Smarttechsa | 🆕 AI &#38; Data Trainee | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-C9B9BAF652/) |
-| Smarttechsa | 🆕 AI &#38;Data Trainee | Jeddah, Makkah Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-542D8AC0C0/) |
-| Instawork | 🆕 Hardware Intern — Robotics &#38; AI | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instawork-hardware-intern-robotics-ai-4706444006/) |
-| Instawork | 🆕 IT Intern – Gadget &#38; Tech Support Operations | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instawork-it-intern-gadget-tech-support-operations-4646670006/) |
-| Instawork | 🆕 QA Interns &#124;&#124; Robotics | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instawork-qa-interns-robotics-4590775006/) |
-| Lyceum | 🆕 Technical Founders Associate (Intern) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyceum-technical-founders-associate-intern-9d72b32c-ff7/) |
-| Lyceum | 🆕 Forward Deployed Engineer (Intern, Q2 2027) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyceum-forward-deployed-engineer-intern-q2-2027-7483d9e7-f14/) |
-| Invensity-Group | 🆕 Embedded Software Consultant (all genders) | Wiesbaden (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/invensity-group-embedded-software-consultant-all-genders-2380041/) |
-| Imagineart | 🆕 Product Intern | Islamabad | Not disclosed | [View & apply](https://aigradjobs.com/jobs/imagineart-product-intern-5f645e27-0aa/) |
-| Imagineart | 🆕 Associate Machine Learning Engineer | Islamabad | Not disclosed | [View & apply](https://aigradjobs.com/jobs/imagineart-associate-machine-learning-engineer-5123d166-c1d/) |
-| Scaleops | 🆕 AI Engineer - US | United States - Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scaleops-ai-engineer-us-4999682101/) |
-| Rocketfactoryaugsburgag | 🆕 Intern (m/f/d) Propulsion Test Data Engineer | Augsburg, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rocketfactoryaugsburgag-intern-m-f-d-propulsion-test-data-engineer-4830984101/) |
-| Rocketfactoryaugsburgag | 🆕 Intern (m/f/d) Software Engineer Mission Analysis | Augsburg, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rocketfactoryaugsburgag-intern-m-f-d-software-engineer-mission-analysis-4828112101/) |
-| Rocketfactoryaugsburgag | 🆕 Intern (f/m/d) Optimization engineer - Mission Analysis | Augsburg, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rocketfactoryaugsburgag-intern-f-m-d-optimization-engineer-mission-analysis-4823963101/) |
-| Scyneadvisory | 🆕 2027 Scyne Graduate Program - Risk, and Programs | Brisbane, Queensland, Australia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scyneadvisory-2027-scyne-graduate-program-risk-and-programs-600000000166/) |
-| Pariveda | 🆕 Software Engineer | Bogota · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/pariveda-software-engineer-e7ab87f7-0be/) |
-| Wavestone1 | 🆕 Stage de fin d'études - Consultant·e Machine Learning &#38; AI Engineer (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-consultant-e-machine-learning-ai-engine-744000164354/) |
-| Wavestone1 | 🆕 Stage de fin d’études — LLM-as-a-Judge : évaluation automatique, fiabilité et qualité des modèles d’IA (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-llm-as-a-judge-valuation-automatique-fi-744000164354/) |
-| Wavestone1 | 🆕 Stage de fin d'études - Consultant·e Agentic &#38; GenAI Engineer (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-consultant-e-agentic-genai-engineer-h-f-744000164354/) |
-| Wavestone1 | 🆕 Stage de fin d’études — MLOps &#38; IA en production : fiabilisation, optimisation et scalabilité des modèles (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-mlops-ia-en-production-fiabilisation-op-744000164354/) |
-| Artefactjobs | 🆕 Intern Data Analyst - Paris | 9th arrondissement of Paris, 75009, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefactjobs-intern-data-analyst-paris-8795539002/) |
-| Artefactjobs | 🆕 Data Scientist Intern - Paris | 9th arrondissement of Paris, 75009, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefactjobs-data-scientist-intern-paris-8785637002/) |
-| Talos-Trading | 🆕 Quantitative Analyst Intern | London, NYC | $50 per hour | [View & apply](https://aigradjobs.com/jobs/talos-trading-quantitative-analyst-intern-d6d0c99a-f28/) |
-| Vocca | 🆕 AI Deployment Strategist - End-of-studies internship (€2K/month) | Paris · Hybrid | €1.8K per month | [View & apply](https://aigradjobs.com/jobs/vocca-ai-deployment-strategist-end-of-studies-internship-2k-month-4811b26c-a3d/) |
-| Sunday-Natural | 🆕 (Junior) Research Scientist - food supplements (all genders) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sunday-natural-junior-research-scientist-food-supplements-all-genders-c36e36e4-f19/) |
-| Commvault | 🆕 Software Engineer - Backend | Seoul, South Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/commvault-software-engineer-backend-5349251008/) |
-| Commvault | 🆕 Software Engineer - Automation | Seoul, South Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/commvault-software-engineer-automation-5349236008/) |
-| Appsflyer | 🆕 Associate Support Engineer | Bangalore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appsflyer-associate-support-engineer-8699042002/) |
-| Quantum | 🆕 Graduate Digital Designer | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quantum-graduate-digital-designer-54da54ab-708/) |
-| Harmattan-Ai | 🆕 Manufacturing Test &#38; Validation Engineer | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/harmattan-ai-manufacturing-test-validation-engineer-6b9d6f61-093/) |
-| Quberesearchandtechnologies | 🆕 2027 - Internship, Quantitative Research | Houston | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quberesearchandtechnologies-2027-internship-quantitative-research-8998828002/) |
-| Mistral.Ai | 🆕 Applied Scientist (Internship), EMEA | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mistral-ai-applied-scientist-internship-emea-c8beaf12-675/) |
-| Neura-Robotics-Gmbh | 🆕 Data Operator Intern (Teleops)(human) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-human-e48ace63-424/) |
-| Neura-Robotics-Gmbh | 🆕 Data Operator Intern (Teleops)(human) | Stuttgart | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-human-40099ba9-601/) |
-| Neura-Robotics-Gmbh | 🆕 Data Operator Intern (Teleops) (Mensch) | Stuttgart | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-mensch-37068261-023/) |
-| Neura-Robotics-Gmbh | 🆕 Data Operator Intern (Teleops) (Mensch) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-mensch-0e364b4c-774/) |
-| Axelspringernewsmedianational | 🆕 Data Scientist (m/w/d) | Berlin, BE, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/axelspringernewsmedianational-data-scientist-m-w-d-744000168252/) |
-| Apptronik | 🆕 Mechanical Engineer - Robot Hand Structures | Austin, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptronik-mechanical-engineer-robot-hand-structures-6303179004/) |
-| Nexthink | 🆕 Customer Success Engineer | Bengaluru, KA, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-customer-success-engineer-744000168485/) |
-| Stowgroup | 🆕 Robotics Commissioning Engineer (Poland) | Katowice, Województwo Śląskie, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-poland-744000163284/) |
-| Stowgroup | 🆕 Robotics Commissioning Engineer | Lokeren, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-744000161789/) |
+| Canadianbanknotecompany | Frontend Developer | Ottawa, ON, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/canadianbanknotecompany-frontend-developer-744000166297/) |
+| Smarttechsa | AI &#38; Data Trainee | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-C9B9BAF652/) |
+| Smarttechsa | AI &#38;Data Trainee | Jeddah, Makkah Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-542D8AC0C0/) |
+| Instawork | Hardware Intern — Robotics &#38; AI | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instawork-hardware-intern-robotics-ai-4706444006/) |
+| Instawork | IT Intern – Gadget &#38; Tech Support Operations | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instawork-it-intern-gadget-tech-support-operations-4646670006/) |
+| Instawork | QA Interns &#124;&#124; Robotics | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/instawork-qa-interns-robotics-4590775006/) |
+| Lyceum | Technical Founders Associate (Intern) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyceum-technical-founders-associate-intern-9d72b32c-ff7/) |
+| Lyceum | Forward Deployed Engineer (Intern, Q2 2027) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyceum-forward-deployed-engineer-intern-q2-2027-7483d9e7-f14/) |
+| Invensity-Group | Embedded Software Consultant (all genders) | Wiesbaden (Hybrid) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/invensity-group-embedded-software-consultant-all-genders-2380041/) |
+| Imagineart | Product Intern | Islamabad | Not disclosed | [View & apply](https://aigradjobs.com/jobs/imagineart-product-intern-5f645e27-0aa/) |
+| Imagineart | Associate Machine Learning Engineer | Islamabad | Not disclosed | [View & apply](https://aigradjobs.com/jobs/imagineart-associate-machine-learning-engineer-5123d166-c1d/) |
+| Scaleops | AI Engineer - US | United States - Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scaleops-ai-engineer-us-4999682101/) |
+| Rocketfactoryaugsburgag | Intern (m/f/d) Propulsion Test Data Engineer | Augsburg, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rocketfactoryaugsburgag-intern-m-f-d-propulsion-test-data-engineer-4830984101/) |
+| Rocketfactoryaugsburgag | Intern (m/f/d) Software Engineer Mission Analysis | Augsburg, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rocketfactoryaugsburgag-intern-m-f-d-software-engineer-mission-analysis-4828112101/) |
+| Rocketfactoryaugsburgag | Intern (f/m/d) Optimization engineer - Mission Analysis | Augsburg, Bavaria, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rocketfactoryaugsburgag-intern-f-m-d-optimization-engineer-mission-analysis-4823963101/) |
+| Scyneadvisory | 2027 Scyne Graduate Program - Risk, and Programs | Brisbane, Queensland, Australia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scyneadvisory-2027-scyne-graduate-program-risk-and-programs-600000000166/) |
+| Pariveda | Software Engineer | Bogota · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/pariveda-software-engineer-e7ab87f7-0be/) |
+| Wavestone1 | Stage de fin d'études - Consultant·e Machine Learning &#38; AI Engineer (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-consultant-e-machine-learning-ai-engine-744000164354/) |
+| Wavestone1 | Stage de fin d’études — LLM-as-a-Judge : évaluation automatique, fiabilité et qualité des modèles d’IA (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-llm-as-a-judge-valuation-automatique-fi-744000164354/) |
+| Wavestone1 | Stage de fin d'études - Consultant·e Agentic &#38; GenAI Engineer (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-consultant-e-agentic-genai-engineer-h-f-744000164354/) |
+| Wavestone1 | Stage de fin d’études — MLOps &#38; IA en production : fiabilisation, optimisation et scalabilité des modèles (H/F) | Puteaux, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wavestone1-stage-de-fin-d-tudes-mlops-ia-en-production-fiabilisation-op-744000164354/) |
+| Artefactjobs | Intern Data Analyst - Paris | 9th arrondissement of Paris, 75009, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefactjobs-intern-data-analyst-paris-8795539002/) |
+| Artefactjobs | Data Scientist Intern - Paris | 9th arrondissement of Paris, 75009, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/artefactjobs-data-scientist-intern-paris-8785637002/) |
+| Talos-Trading | Quantitative Analyst Intern | London, NYC | $50 per hour | [View & apply](https://aigradjobs.com/jobs/talos-trading-quantitative-analyst-intern-d6d0c99a-f28/) |
+| Vocca | AI Deployment Strategist - End-of-studies internship (€2K/month) | Paris · Hybrid | €1.8K per month | [View & apply](https://aigradjobs.com/jobs/vocca-ai-deployment-strategist-end-of-studies-internship-2k-month-4811b26c-a3d/) |
+| Sunday-Natural | (Junior) Research Scientist - food supplements (all genders) | Berlin · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sunday-natural-junior-research-scientist-food-supplements-all-genders-c36e36e4-f19/) |
+| Commvault | Software Engineer - Backend | Seoul, South Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/commvault-software-engineer-backend-5349251008/) |
+| Commvault | Software Engineer - Automation | Seoul, South Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/commvault-software-engineer-automation-5349236008/) |
+| Appsflyer | Associate Support Engineer | Bangalore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appsflyer-associate-support-engineer-8699042002/) |
+| Quantum | Graduate Digital Designer | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quantum-graduate-digital-designer-54da54ab-708/) |
+| Harmattan-Ai | Manufacturing Test &#38; Validation Engineer | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/harmattan-ai-manufacturing-test-validation-engineer-6b9d6f61-093/) |
+| Quberesearchandtechnologies | 2027 - Internship, Quantitative Research | Houston | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quberesearchandtechnologies-2027-internship-quantitative-research-8998828002/) |
+| Mistral.Ai | Applied Scientist (Internship), EMEA | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mistral-ai-applied-scientist-internship-emea-c8beaf12-675/) |
+| Neura-Robotics-Gmbh | Data Operator Intern (Teleops)(human) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-human-e48ace63-424/) |
+| Neura-Robotics-Gmbh | Data Operator Intern (Teleops)(human) | Stuttgart | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-human-40099ba9-601/) |
+| Neura-Robotics-Gmbh | Data Operator Intern (Teleops) (Mensch) | Stuttgart | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-mensch-37068261-023/) |
+| Neura-Robotics-Gmbh | Data Operator Intern (Teleops) (Mensch) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-mensch-0e364b4c-774/) |
+| Axelspringernewsmedianational | Data Scientist (m/w/d) | Berlin, BE, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/axelspringernewsmedianational-data-scientist-m-w-d-744000168252/) |
+| Apptronik | Mechanical Engineer - Robot Hand Structures | Austin, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptronik-mechanical-engineer-robot-hand-structures-6303179004/) |
+| Nexthink | Customer Success Engineer | Bengaluru, KA, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-customer-success-engineer-744000168485/) |
+| Stowgroup | Robotics Commissioning Engineer (Poland) | Katowice, Województwo Śląskie, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-poland-744000163284/) |
+| Stowgroup | Robotics Commissioning Engineer | Lokeren, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-744000161789/) |
 | Rapsodo | R&#38;D Intern - Validation | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-validation-BEAAAAA96B/) |
 | Rapsodo | Research Intern | İzmir, İzmir, Turkey | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-research-intern-A9979DC759/) |
 | Rapsodo | Technology and Strategy Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-technology-and-strategy-intern-A7FF207169/) |
@@ -149,18 +161,6 @@ Last refreshed: 2026-12-25 04:02 UTC.
 | Nex | Summer 2027 &#124; Software Engineer Intern (Platform) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-platform-5422027008/) |
 | Nex | Summer 2027 &#124; Software Engineer Intern - Game Development (Sports &#38; Multiplayer) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-game-development-sports-5420802008/) |
 | Prior-Labs | Research Scientist Intern (PhD) - Cohort '27 | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/prior-labs-research-scientist-intern-phd-cohort-27-4c1e34d6-b5b/) |
-| Tekion | Customer Support Engineer 1 | Cincinnati Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tekion-customer-support-engineer-1-8a5694f4-046/) |
-| Alarmcom | Device Engineer I | Tysons, Virginia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alarmcom-device-engineer-i-8967389002/) |
-| Aspenviewtech | Bilingual AI Software Development Engineer | Coral Springs, Florida | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aspenviewtech-bilingual-ai-software-development-engineer-4461142009/) |
-| Alphafmcroles | Data Engineer (Databricks / Snowflake) | London | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alphafmcroles-data-engineer-databricks-snowflake-8626344002/) |
-| Uatalents | BackEnd Developer to Team Personalization for Blocket | Anywhere, , Sweden | Not disclosed | [View & apply](https://aigradjobs.com/jobs/uatalents-backend-developer-to-team-personalization-for-blocket-743999842420/) |
-| Unit8 | Palantir Foundry Engineer (Madrid, Spain) | Madrid, Community of Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-madrid-spain-A07A5D2344/) |
-| Unit8 | Palantir Foundry Engineer (Kraków, Wrocław or Warsaw, Poland) | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-krak-w-wroc-aw-or-warsaw-poland-2B2FB3352E/) |
-| Unit8 | Palantir Foundry Engineer (Relocation to Abu Dhabi, UAE) | Lausanne, Vaud, Switzerland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/unit8-palantir-foundry-engineer-relocation-to-abu-dhabi-uae-23642A5F51/) |
-| Almetra | Robotics Engineering Intern (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/almetra-robotics-engineering-intern-m-f-d-3d357392-b8b/) |
-| Devsinc-17 | Software Engineer - AI/ML | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-engineer-ai-ml-ED9AE6B177/) |
-| Devsinc-17 | Software AI Engineer | Lahore, Punjab, Pakistan | Not disclosed | [View & apply](https://aigradjobs.com/jobs/devsinc-17-software-ai-engineer-408D0F79CF/) |
-| Aiprise | Software Engineer I, Frontend (Bangalore, India) | Bengaluru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/aiprise-software-engineer-i-frontend-bangalore-india-4994f7fc-b97/) |
 
 ## About
 
