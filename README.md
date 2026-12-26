@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2636 active listings · 56 first seen in the past 24h · 167 remote listings**
-Last refreshed: 2026-12-26 20:03 UTC.
+**2648 active listings · 72 first seen in the past 24h · 171 remote listings**
+Last refreshed: 2026-12-26 23:42 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,22 @@ Last refreshed: 2026-12-26 20:03 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Highlightta | 🆕 Software Engineer | New Zealand · Remote | $55K – $70K | [View & apply](https://aigradjobs.com/jobs/highlightta-software-engineer-6301e3d2-519/) |
+| Highlightta | 🆕 Software Engineer | Brazil · Remote | $55K – $70K | [View & apply](https://aigradjobs.com/jobs/highlightta-software-engineer-2cb44200-03f/) |
+| Temus | 🆕 IT Ops Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/temus-it-ops-engineer-5481185008/) |
+| Evb | 🆕 AI Video Evaluator | Remote, , OTHER · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/evb-ai-video-evaluator-744000166017/) |
+| Redventures | 🆕 2027 Launch Program: Data Science Intern &#124; RVPR | San Juan, PR | Not disclosed | [View & apply](https://aigradjobs.com/jobs/redventures-2027-launch-program-data-science-intern-rvpr-8247217/) |
+| Redventures | 🆕 2027 Launch Program: Data Science Intern | Charlotte, NC | $3,846.00 per bi-weekly pay period | [View & apply](https://aigradjobs.com/jobs/redventures-2027-launch-program-data-science-intern-8233284/) |
+| Chalk | 🆕 Forward Deployed Engineer | NY | $170K – $280K | [View & apply](https://aigradjobs.com/jobs/chalk-forward-deployed-engineer-4daa8b14-53a/) |
+| Apptweak | 🆕 Business Analyst Intern | Brussels, Brussels, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptweak-business-analyst-intern-2873701/) |
+| Bostonengineeringcorporation | 🆕 Software Engineer, Robotics and Full Stack Development | Waltham, MA, United States | $90,000 - $135,000 annually | [View & apply](https://aigradjobs.com/jobs/bostonengineeringcorporation-software-engineer-robotics-and-full-stack-development-744000167957/) |
+| Abacus | 🆕 Engineer, Client Technology Staging | Mooresville, North Carolina, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/abacus-engineer-client-technology-staging-8229956003/) |
+| Coreweave | 🆕 Facilities Command Center Engineer I, Nights | Kenilworth, NJ | $91,000 to $121,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-facilities-command-center-engineer-i-nights-4737322006/) |
+| Clera | 🆕 Data Engineer | remote · Remote | $150K | [View & apply](https://aigradjobs.com/jobs/clera-data-engineer-ef7478e0-78f/) |
+| Clera | 🆕 AI Engineering Intern | Munich | €20,000 to €30,000 annually | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-dffbd50d-bd5/) |
+| Clera | 🆕 Founders Associate Intern | Berlin | €2,400 per month | [View & apply](https://aigradjobs.com/jobs/clera-founders-associate-intern-c8d13f78-c16/) |
+| Clera | 🆕 Platform Engineer (Kubernetes) | San Francisco | $180K – $210K | [View & apply](https://aigradjobs.com/jobs/clera-platform-engineer-kubernetes-938fe799-b37/) |
+| Quantummotion | 🆕 Hardware Test &#38; Integration Engineer | London, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quantummotion-hardware-test-integration-engineer-2946152/) |
 | Universe | 🆕 Junior AI Motion Designer | Remote · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/universe-junior-ai-motion-designer-6af942f8-4ab/) |
 | Ace-It-Careers-1 | 🆕 QA Tester - Manual, Automation &#38; AI-Assisted Testing | Phoenix, Arizona, United States · Remote | $78,000–$90,000 | [View & apply](https://aigradjobs.com/jobs/ace-it-careers-1-qa-tester-manual-automation-ai-assisted-testing-9ECD954974/) |
 | Withings | 🆕 Junior Product Designer - AI &#38; Systems | Issy-les-Moulineaux, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/withings-junior-product-designer-ai-systems-884553573C/) |
@@ -139,28 +155,12 @@ Last refreshed: 2026-12-26 20:03 UTC.
 | Nexthink | Customer Success Engineer | Bengaluru, KA, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-customer-success-engineer-744000168485/) |
 | Stowgroup | Robotics Commissioning Engineer (Poland) | Katowice, Województwo Śląskie, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-poland-744000163284/) |
 | Stowgroup | Robotics Commissioning Engineer | Lokeren, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-744000161789/) |
+| Ionos2 | Junior Java Developer within Customer Processes Development team (hybrid) | Calea Floreasca 246c, 014476 Bucharest | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ionos2-junior-java-developer-within-customer-processes-development--5052682101/) |
 | Rapsodo | R&#38;D Intern - Validation | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-validation-BEAAAAA96B/) |
 | Rapsodo | Research Intern | İzmir, İzmir, Turkey | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-research-intern-A9979DC759/) |
 | Rapsodo | Technology and Strategy Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-technology-and-strategy-intern-A7FF207169/) |
 | Rapsodo | R&#38;D Intern - Mechatronics | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-mechatronics-9FCEA64742/) |
 | Rapsodo | Hardware Engineer (SGEP) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-hardware-engineer-sgep-4367028A33/) |
-| Rapsodo | IT Intern (IT Operations &#38; Cybersecurity) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-it-intern-it-operations-cybersecurity-1F24044DC3/) |
-| Rewire | Junior Data Scientist | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-scientist-84650/) |
-| Rewire | Data Engineer (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-engineer-m-w-d-2650152/) |
-| Rewire | Junior Data Engineer | Amsterdam, Noord-Holland, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-junior-data-engineer-2383895/) |
-| Rewire | Data Scientist (m/w/d) | Heidelberg, Baden-Württemberg, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rewire-data-scientist-m-w-d-1650291/) |
-| Avathon | Associate AI Engineer, Physical AI | Pleasanton, California, United States | California base salary range: $110,000 – $130,000 USD | [View & apply](https://aigradjobs.com/jobs/avathon-associate-ai-engineer-physical-ai-4736834005/) |
-| Tngtech | Internship in Robotics and AI (m/f/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-98585/) |
-| Tngtech | Internship Software Development and AI (m/f/d) | Remotely based in our European Locations | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-software-development-and-ai-m-f-d-83492/) |
-| Tngtech | Software Developer / Consultant (m/f/d) | Wien | minimum annual salary for this position is EUR 55,000 gross for an entry-level position with a Master's degree | [View & apply](https://aigradjobs.com/jobs/tngtech-software-developer-consultant-m-f-d-319089/) |
-| Tngtech | Internship in Robotics and AI (m/f/d) | Karlsruhe | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tngtech-internship-in-robotics-and-ai-m-f-d-1640429/) |
-| Ziprecruiter | Software Engineer - Intern | Santa Monica, CA | $45.00/hr - $50.00/hr | [View & apply](https://aigradjobs.com/jobs/ziprecruiter-software-engineer-intern-8180455/) |
-| Ziprecruiter | Software Engineer - New Grad | Santa Monica, CA | $130,000-$150,000 | [View & apply](https://aigradjobs.com/jobs/ziprecruiter-software-engineer-new-grad-8127108/) |
-| Bynder | Customer Onboarding Intern | Amsterdam · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bynder-customer-onboarding-intern-09f6b8b2-4e9/) |
-| Bynder | Social Media &#38; Employee Advocacy Intern | Amsterdam · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bynder-social-media-employee-advocacy-intern-01e234f3-62f/) |
-| Motor-Coach-Industries | Student Engineering Intern | Winnipeg, Manitoba, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motor-coach-industries-student-engineering-intern-BB3749299D/) |
-| Lgenergyaz | Engineer I, Smart Factory | Queen Creek, Arizona | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lgenergyaz-engineer-i-smart-factory-5434711008/) |
-| Woven-By-Toyota | Software Engineer, Backend &#38; Frontend &#38; Facility (Internship) | Tokyo | Not disclosed | [View & apply](https://aigradjobs.com/jobs/woven-by-toyota-software-engineer-backend-frontend-facility-internship-13635aa3-4b1/) |
 
 ## About
 
