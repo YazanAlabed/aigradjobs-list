@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2588 active listings · 30 first seen in the past 24h · 154 remote listings**
-Last refreshed: 2026-12-25 23:47 UTC.
+**2601 active listings · 31 first seen in the past 24h · 157 remote listings**
+Last refreshed: 2026-12-26 05:35 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,25 @@ Last refreshed: 2026-12-25 23:47 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Curotec | 🆕 Software Engineer - (RPA/Computer Vision) | Remote job · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/curotec-software-engineer-rpa-computer-vision-2801275/) |
+| Panthalassa | 🆕 Computational Engineer | Portland, OR | $95,000 - $135,000 | [View & apply](https://aigradjobs.com/jobs/panthalassa-computational-engineer-6269240004/) |
+| Moloco | 🆕 Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-machine-learning-engineer-intern-2027-summer-u-s-8220103003/) |
+| Moloco | 🆕 Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-software-engineer-intern-2027-summer-u-s-8220100003/) |
+| Moloco | 🆕 Software Engineer Intern (3 months) | Seoul, Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-software-engineer-intern-3-months-8007407003/) |
+| Ambiqmicroinc | 🆕 MCU Software Security Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-mcu-software-security-summer-intern-4469944009/) |
+| Ambiqmicroinc | 🆕 Validation Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-validation-summer-intern-4469618009/) |
+| Ambiqmicroinc | 🆕 Physical Design Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-physical-design-summer-intern-4469598009/) |
+| Ambiqmicroinc | 🆕 Analog Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-analog-summer-intern-4469543009/) |
+| Ambiqmicroinc | 🆕 Digital Verification Engineer | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-digital-verification-engineer-4449037009/) |
+| Formlabs | 🆕 Product Engineer, Early Career (Budapest, HU) | Budapest, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/formlabs-product-engineer-early-career-budapest-hu-8506212/) |
+| Verkada | 🆕 Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/verkada-hardware-engineer-summer-co-op-2027-5331186007/) |
+| Toast | 🆕 Software Engineer II, Backend | Remote - Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/toast-software-engineer-ii-backend-8395672/) |
+| Waymo | 🆕 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/waymo-2027-summer-intern-ms-phd-machine-learning-intern-8508232/) |
+| Waymo | 🆕 2027 Summer Intern, MS/PhD, Software Engineer | San Francisco, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/waymo-2027-summer-intern-ms-phd-software-engineer-8193731/) |
+| Snowflake | 🆕 Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C | Not disclosed | [View & apply](https://aigradjobs.com/jobs/snowflake-software-engineer-intern-warsaw-security-896c7fd4-7eb/) |
+| Xtremax-Pte-Ltd | 🆕 Cloud Engineer | Bangkok, Bangkok, Thailand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/xtremax-pte-ltd-cloud-engineer-C4DD8FA294/) |
+| Cern | 🆕 Short Term Internship 2027 - Data Science, AI &#38; Analytics | Geneva, GE, Switzerland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cern-short-term-internship-2027-data-science-ai-analytics-744000159629/) |
+| Kandou-Ai | 🆕 Firmware Engineer Bare Metal | Taipei City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/kandou-ai-firmware-engineer-bare-metal-2f38d724-d35/) |
 | Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-cda87be0-048/) |
 | Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-cb1e91f1-71a/) |
 | Niantic-Spatial | 🆕 PhD R&#38;D Intern | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/niantic-spatial-phd-r-d-intern-ac1a9c83-979/) |
@@ -23,24 +42,24 @@ Last refreshed: 2026-12-25 23:47 UTC.
 | Motional | 🆕 2027 Research Engineering Intern – PhD – Actions (Motion Planning) | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-research-engineering-intern-phd-actions-motion-planning-8240164003/) |
 | Motional | 🆕 2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry) | Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-engineering-intern-ms-phd-infrastructure-data-foundry-8238599003/) |
 | Motional | 🆕 2027 Research Engineering Intern – PhD – Behaviors | Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/motional-2027-research-engineering-intern-phd-behaviors-8238532003/) |
-| Clarityinnovates | 🆕 VR/RE Engineer Intern | Herndon, VA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-vr-re-engineer-intern-5327575007/) |
-| Clarityinnovates | 🆕 Junior Reverse Engineering/Vulnerability Research Engineer | Columbus, OH | $102,200 &#38;mdash; $173,000 USD | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-junior-reverse-engineering-vulnerability-research-engineer-5280086007/) |
-| Bees | 🆕 Product &#38; Transformation Intern | São Paulo, São Paulo, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bees-product-transformation-intern-8963701002/) |
-| Tacto | 🆕 Videographer &#38; Creative Mind Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-videographer-creative-mind-intern-b2bd2aec-080/) |
-| Tacto | 🆕 Entrepreneur in Residence Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-entrepreneur-in-residence-intern-7768cca7-b2a/) |
-| Tacto | 🆕 Founder's Associate Intern (Growth) | Chicago | $3,000 to $5,000 per month | [View & apply](https://aigradjobs.com/jobs/tacto-founder-s-associate-intern-growth-776490ef-95f/) |
-| Silvaco1 | 🆕 CAD Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-cad-intern-744000137306/) |
-| Silvaco1 | 🆕 Layout Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-layout-intern-744000136764/) |
-| Silvaco1 | 🆕 Digital Verification Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-digital-verification-intern-744000136763/) |
-| Silvaco1 | 🆕 AMS Intern | Cairo, Cairo, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-ams-intern-744000136754/) |
-| Datavisor-Jobs | 🆕 Software Engineer Internship - Winter 2027 | Toronto, Ontario, Canada · Remote | Competitive hourly rate, range 20-25 CAD per hour | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-software-engineer-internship-winter-2027-2FB6A93BF6/) |
-| Datavisor-Jobs | 🆕 Data Scientist (Entry Level) - LLMs for Fraud Detection | Mountain View, California, United States | $130,000–$180,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-data-scientist-entry-level-llms-for-fraud-detection-26662D53C4/) |
-| Datavisor-Jobs | 🆕 Infrastructure Engineer, Junior / New Grad (Toronto) | Toronto, Ontario, Canada · Remote | Annual salary range of CAD $85,000 – $120,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-infrastructure-engineer-junior-new-grad-toronto-14ABD92A86/) |
-| Socotec | 🆕 Monitoring Processing Intern (TTS xử lý dữ liệu quan trắc) | Cầu Giấy, Hà Nội, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/socotec-monitoring-processing-intern-tts-x-l-d-li-u-quan-tr-c-744000149799/) |
-| Beaconai | 🆕 Software Engineer, iOS/Mobile | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-ios-mobile-f9a10b16-8c7/) |
-| Beaconai | 🆕 Software Engineer, Frontend/Web App | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-frontend-web-app-d49c57db-78a/) |
-| Beaconai | 🆕 Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics) | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-advanced-pilot-assistant-software-autonomy-40c75e26-cd8/) |
-| Standardbankgroup | 🆕 Corporate &#38; Investment Banking Intern | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/standardbankgroup-corporate-investment-banking-intern-744000168868/) |
+| Clarityinnovates | VR/RE Engineer Intern | Herndon, VA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-vr-re-engineer-intern-5327575007/) |
+| Clarityinnovates | Junior Reverse Engineering/Vulnerability Research Engineer | Columbus, OH | $102,200 &#38;mdash; $173,000 USD | [View & apply](https://aigradjobs.com/jobs/clarityinnovates-junior-reverse-engineering-vulnerability-research-engineer-5280086007/) |
+| Bees | Product &#38; Transformation Intern | São Paulo, São Paulo, Brazil | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bees-product-transformation-intern-8963701002/) |
+| Tacto | Videographer &#38; Creative Mind Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-videographer-creative-mind-intern-b2bd2aec-080/) |
+| Tacto | Entrepreneur in Residence Intern | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tacto-entrepreneur-in-residence-intern-7768cca7-b2a/) |
+| Tacto | Founder's Associate Intern (Growth) | Chicago | $3,000 to $5,000 per month | [View & apply](https://aigradjobs.com/jobs/tacto-founder-s-associate-intern-growth-776490ef-95f/) |
+| Silvaco1 | CAD Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-cad-intern-744000137306/) |
+| Silvaco1 | Layout Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-layout-intern-744000136764/) |
+| Silvaco1 | Digital Verification Intern | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-digital-verification-intern-744000136763/) |
+| Silvaco1 | AMS Intern | Cairo, Cairo, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/silvaco1-ams-intern-744000136754/) |
+| Datavisor-Jobs | Software Engineer Internship - Winter 2027 | Toronto, Ontario, Canada · Remote | Competitive hourly rate, range 20-25 CAD per hour | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-software-engineer-internship-winter-2027-2FB6A93BF6/) |
+| Datavisor-Jobs | Data Scientist (Entry Level) - LLMs for Fraud Detection | Mountain View, California, United States | $130,000–$180,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-data-scientist-entry-level-llms-for-fraud-detection-26662D53C4/) |
+| Datavisor-Jobs | Infrastructure Engineer, Junior / New Grad (Toronto) | Toronto, Ontario, Canada · Remote | Annual salary range of CAD $85,000 – $120,000 | [View & apply](https://aigradjobs.com/jobs/datavisor-jobs-infrastructure-engineer-junior-new-grad-toronto-14ABD92A86/) |
+| Socotec | Monitoring Processing Intern (TTS xử lý dữ liệu quan trắc) | Cầu Giấy, Hà Nội, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/socotec-monitoring-processing-intern-tts-x-l-d-li-u-quan-tr-c-744000149799/) |
+| Beaconai | Software Engineer, iOS/Mobile | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-ios-mobile-f9a10b16-8c7/) |
+| Beaconai | Software Engineer, Frontend/Web App | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-frontend-web-app-d49c57db-78a/) |
+| Beaconai | Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics) | San Carlos - Hybrid | $135K – $168K | [View & apply](https://aigradjobs.com/jobs/beaconai-software-engineer-advanced-pilot-assistant-software-autonomy-40c75e26-cd8/) |
+| Standardbankgroup | Corporate &#38; Investment Banking Intern | New York, NY, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/standardbankgroup-corporate-investment-banking-intern-744000168868/) |
 | Canadianbanknotecompany | Frontend Developer | Ottawa, ON, Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/canadianbanknotecompany-frontend-developer-744000166297/) |
 | Smarttechsa | AI &#38; Data Trainee | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-C9B9BAF652/) |
 | Smarttechsa | AI &#38;Data Trainee | Jeddah, Makkah Province, Saudi Arabia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/smarttechsa-ai-data-trainee-542D8AC0C0/) |
@@ -141,26 +160,7 @@ Last refreshed: 2026-12-25 23:47 UTC.
 | Getvocal-Ai | AI Agent Engineer Intern - Portugal (Estágio IEFP) | Lisbon, Lisbon, Portugal | Not disclosed | [View & apply](https://aigradjobs.com/jobs/getvocal-ai-ai-agent-engineer-intern-portugal-est-gio-iefp-42F79B2FE8/) |
 | Lyric | OR Scientist | Pune · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyric-or-scientist-f45c8e1e-c6b/) |
 | Krollbondratingagency | 2027 Summer Intern - Quantitative Modeling (NY) | New York, New York | $37.50/hour | [View & apply](https://aigradjobs.com/jobs/krollbondratingagency-2027-summer-intern-quantitative-modeling-ny-8974231002/) |
-| Hark | Embedded AI Engineer | San Jose | $200,000 - $450,000 | [View & apply](https://aigradjobs.com/jobs/hark-embedded-ai-engineer-4392090009/) |
-| Vulcanelements | Materials Analysis Engineering Intern | Research Triangle Park, NC | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vulcanelements-materials-analysis-engineering-intern-5510782008/) |
-| Vulcanelements | SCADA/HMI Engineering Intern | Benson, NC | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vulcanelements-scada-hmi-engineering-intern-5507034008/) |
-| Vulcanelements | Controls Engineering Intern | Benson, North Carolina | Not disclosed | [View & apply](https://aigradjobs.com/jobs/vulcanelements-controls-engineering-intern-5503766008/) |
-| Cantina | Research Intern | Singapore · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cantina-research-intern-4af0a727-71d/) |
-| Garnerhealth | Associate Software Engineer | New York City, New York | $165,000 | [View & apply](https://aigradjobs.com/jobs/garnerhealth-associate-software-engineer-6174210004/) |
-| Galaxydigitalservices | 2027 Environmental Health &#38; Safety Engineer Intern-Afton Texas | Afton, Texas | Not disclosed | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-environmental-health-safety-engineer-intern-afton-texas-6262681004/) |
-| Galaxydigitalservices | 2027 Risk Intern - NYC | New York | $55/hr | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-risk-intern-nyc-6250062004/) |
-| Galaxydigitalservices | 2027 Research Intern - NYC | New York | $55/hr | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-research-intern-nyc-6250004004/) |
-| Galaxydigitalservices | 2027 Digital Infrastructure Intern - NYC | New York | $55/hr | [View & apply](https://aigradjobs.com/jobs/galaxydigitalservices-2027-digital-infrastructure-intern-nyc-6250002004/) |
-| Deltaelectronics | Field Application Engineer Intern | Helmond, NB, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deltaelectronics-field-application-engineer-intern-744000159561/) |
-| Qadinc | Software Engineer, Full Stack (Python &#38; Golang backend + Frontend) - PUNE | Pune, MH, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/qadinc-software-engineer-full-stack-python-golang-backend-frontend--744000148551/) |
-| Astera | Research Intern | Alameda | $75K – $100K | [View & apply](https://aigradjobs.com/jobs/astera-research-intern-c032a5c7-56f/) |
-| Fervoenergy | Field Engineer | Milford, UT | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-field-engineer-4554835009/) |
-| Fervoenergy | Facilities Engineer | Houston, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/fervoenergy-facilities-engineer-4486132009/) |
-| Similarweb | Data Engineer - Big Data | Prague | Not disclosed | [View & apply](https://aigradjobs.com/jobs/similarweb-data-engineer-big-data-8413640/) |
-| Nex | QA Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-qa-engineer-5425458008/) |
-| Nex | Summer 2027 &#124; Software Engineer Intern (Platform) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-platform-5422027008/) |
-| Nex | Summer 2027 &#124; Software Engineer Intern - Game Development (Sports &#38; Multiplayer) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nex-summer-2027-software-engineer-intern-game-development-sports-5420802008/) |
-| Prior-Labs | Research Scientist Intern (PhD) - Cohort '27 | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/prior-labs-research-scientist-intern-phd-cohort-27-4c1e34d6-b5b/) |
+| Kin | Revenue Operations Analyst, AI Agents | Remote | $70K – $80K | [View & apply](https://aigradjobs.com/jobs/kin-revenue-operations-analyst-ai-agents-f3ee1362-49a/) |
 
 ## About
 
