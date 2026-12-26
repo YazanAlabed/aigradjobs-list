@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2601 active listings · 31 first seen in the past 24h · 157 remote listings**
-Last refreshed: 2026-12-26 05:35 UTC.
+**2617 active listings · 48 first seen in the past 24h · 157 remote listings**
+Last refreshed: 2026-12-26 17:33 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,23 @@ Last refreshed: 2026-12-26 05:35 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Flywire1 | 🆕 Software Engineer II, Payments Platform | València, VC, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/flywire1-software-engineer-ii-payments-platform-744000133561/) |
+| Scbitdefendersrl | 🆕 Mobile Application Developer — Partner Apps | Romania | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scbitdefendersrl-mobile-application-developer-partner-apps-5028696101/) |
+| Scbitdefendersrl | 🆕 Business Technical Support Engineer (with German) | Romania | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scbitdefendersrl-business-technical-support-engineer-with-german-5027121101/) |
+| Scbitdefendersrl | 🆕 Software Engineer | Iasi | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scbitdefendersrl-software-engineer-5018806101/) |
+| Saildroneinc | 🆕 Technical Operations Engineer - Middle East | Dubai, United Arab Emirates | Not disclosed | [View & apply](https://aigradjobs.com/jobs/saildroneinc-technical-operations-engineer-middle-east-4466962009/) |
+| Lemlist | 🆕 BDR intern | Paris · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lemlist-bdr-intern-20e017c5-d06/) |
+| Lavendo | 🆕 Forward Deployed Engineer, AI for Chip Design (San Jose, CA, On-site) | San Jose | $180K – $300K | [View & apply](https://aigradjobs.com/jobs/lavendo-forward-deployed-engineer-ai-for-chip-design-san-jose-ca-on--62449f4b-7a6/) |
+| Grayce | 🆕 Graduate Business Consultant | London, England, United Kingdom | £26,300 - £28,900 | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-business-consultant-311B9DA147/) |
+| Grayce | 🆕 Graduate Technology Consultant | Liverpool, England, United Kingdom | £26,300 - £28,900 | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-technology-consultant-2C70CCABD0/) |
+| Grayce | 🆕 Graduate Software Engineer - Bridgend | Bridgend, Wales, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-software-engineer-bridgend-2C18AA5625/) |
+| Grayce | 🆕 Graduate Data Consultant | Sheffield, England, United Kingdom | £26,300 - £28,900 | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-data-consultant-0A70744259/) |
+| Heidihealth.Com.Au | 🆕 Growth Intern (3 months) | Melbourne · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/heidihealth-com-au-growth-intern-3-months-7cb4a529-cf8/) |
+| Cclfg | 🆕 Intern, Investment Data Architecture | Vancouver, British Columbia, Canada | $50,000 - $60,000 CDN | [View & apply](https://aigradjobs.com/jobs/cclfg-intern-investment-data-architecture-4566507009/) |
+| Cclfg | 🆕 Data Engineer, Private Markets | Toronto, Ontario, Canada | $120,000–$140,000 | [View & apply](https://aigradjobs.com/jobs/cclfg-data-engineer-private-markets-4562156009/) |
+| Nuro | 🆕 2027 Summer Intern, MS/PhD, Scenario Reconstruction | Mountain View, California (HQ) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nuro-2027-summer-intern-ms-phd-scenario-reconstruction-8470431/) |
+| Robinhood | 🆕 Security Risk Management Intern (Summer 2027) | Menlo Park, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/robinhood-security-risk-management-intern-summer-2027-8207970/) |
+| Airbnb | 🆕 Data Science Intern, Guest &#38; Host (PhD) | San Francisco, CA | $4500 biweekly | [View & apply](https://aigradjobs.com/jobs/airbnb-data-science-intern-guest-host-phd-8506861/) |
 | Curotec | 🆕 Software Engineer - (RPA/Computer Vision) | Remote job · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/curotec-software-engineer-rpa-computer-vision-2801275/) |
 | Panthalassa | 🆕 Computational Engineer | Portland, OR | $95,000 - $135,000 | [View & apply](https://aigradjobs.com/jobs/panthalassa-computational-engineer-6269240004/) |
 | Moloco | 🆕 Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-machine-learning-engineer-intern-2027-summer-u-s-8220103003/) |
@@ -144,23 +161,6 @@ Last refreshed: 2026-12-26 05:35 UTC.
 | Twitch | Software Engineer I, Product Engineering - Discovery &#38; Recommendations | San Francisco, CA | $127,100 &#38;mdash; $185,000 USD | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-product-engineering-discovery-recommenda-8993679002/) |
 | Twitch | Software Engineer I, Ads | San Francisco, CA | $127,100 &#38;mdash; $185,000 USD | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-ads-8971865002/) |
 | Twitch | Software Engineer I - Community Growth | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/twitch-software-engineer-i-community-growth-8879673002/) |
-| Options-It | PHP/SQL Web Developer | Cambridge | Not disclosed | [View & apply](https://aigradjobs.com/jobs/options-it-php-sql-web-developer-cb8e50e4-5ef/) |
-| Options-It | Network Engineer | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/options-it-network-engineer-5177be56-216/) |
-| Optasia | Quality Assurance Engineer, Finergi | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/optasia-quality-assurance-engineer-finergi-2A6E49FC95/) |
-| Open-252 | Customer Engineer, New Grad | Jordan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/open-252-customer-engineer-new-grad-028E63D9FB/) |
-| Statkraft1 | Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines | Oslo, Oslo County, Norway | Not disclosed | [View & apply](https://aigradjobs.com/jobs/statkraft1-summer-internship-2027-ai-based-fault-detection-in-wind-turb-744000168175/) |
-| Solidigm | AI Software Engineer Intern | Longmont, CO, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ai-software-engineer-intern-744000165085/) |
-| Solidigm | AI Software Engineer Intern | San Jose, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ai-software-engineer-intern-744000164417/) |
-| Solidigm | SSD Software Development Engineer | Shanghai, , China | Not disclosed | [View & apply](https://aigradjobs.com/jobs/solidigm-ssd-software-development-engineer-744000163955/) |
-| Mrbeastyoutube | Software Engineer, Data | San Mateo, CA | $118,000 –$148,000 base | [View & apply](https://aigradjobs.com/jobs/mrbeastyoutube-software-engineer-data-6289421004/) |
-| Harvarduniversity | Research Assistant, Global Initiative | San Mateo, CA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/harvarduniversity-research-assistant-global-initiative-374399001701/) |
-| Goventi | Autonomous Vehicle Engineer (Mechanical) | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/goventi-autonomous-vehicle-engineer-mechanical-96d43f31-445/) |
-| Matx | Methodology Engineer (Silicon) | Remote | Early Career - $160,000 - $275,000 + equity | [View & apply](https://aigradjobs.com/jobs/matx-methodology-engineer-silicon-b04424eb-af8/) |
-| Samsungresearchamericainternship | 2027 Summer Intern, SoC Modeling | 665 Clyde Avenue, Mountain View, CA, USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/samsungresearchamericainternship-2027-summer-intern-soc-modeling-8989888002/) |
-| Getvocal-Ai | AI Agent Engineer Intern - Portugal (Estágio IEFP) | Lisbon, Lisbon, Portugal | Not disclosed | [View & apply](https://aigradjobs.com/jobs/getvocal-ai-ai-agent-engineer-intern-portugal-est-gio-iefp-42F79B2FE8/) |
-| Lyric | OR Scientist | Pune · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lyric-or-scientist-f45c8e1e-c6b/) |
-| Krollbondratingagency | 2027 Summer Intern - Quantitative Modeling (NY) | New York, New York | $37.50/hour | [View & apply](https://aigradjobs.com/jobs/krollbondratingagency-2027-summer-intern-quantitative-modeling-ny-8974231002/) |
-| Kin | Revenue Operations Analyst, AI Agents | Remote | $70K – $80K | [View & apply](https://aigradjobs.com/jobs/kin-revenue-operations-analyst-ai-agents-f3ee1362-49a/) |
 
 ## About
 
