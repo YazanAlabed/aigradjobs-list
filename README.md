@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2648 active listings · 72 first seen in the past 24h · 171 remote listings**
-Last refreshed: 2026-12-26 23:42 UTC.
+**2646 active listings · 88 first seen in the past 24h · 171 remote listings**
+Last refreshed: 2026-12-27 05:24 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,22 @@ Last refreshed: 2026-12-26 23:42 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Appnovation | 🆕 GTM Coordinator Co-op (Jan to Aug) | Vancouver, Toronto | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appnovation-gtm-coordinator-co-op-jan-to-aug-8953551002/) |
+| Teads1 | 🆕 Software Engineer Assistant - Internship | Montpellier | Not disclosed | [View & apply](https://aigradjobs.com/jobs/teads1-software-engineer-assistant-internship-4846998101/) |
+| Mainstream | 🆕 Junior Mainstream Cloud Engineer | Sofia, Sofia, Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mainstream-junior-mainstream-cloud-engineer-2700096/) |
+| Mainstream | 🆕 Junior Cloud Engineer (L1) - Private &#38; Public Cloud Open Talent Pool | Beograd, Beograd, Serbia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mainstream-junior-cloud-engineer-l1-private-public-cloud-open-talent-po-2679329/) |
+| Maxinsights | 🆕 Embodied AI / VLA Research Engineer | Santa Clara | Not disclosed | [View & apply](https://aigradjobs.com/jobs/maxinsights-embodied-ai-vla-research-engineer-79cf8fc0-56f/) |
+| Coveoen | 🆕 Demo Solution Engineer | Montreal (Province of Quebec, Canada) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/coveoen-demo-solution-engineer-8941015002/) |
+| Conga | 🆕 Software Engineer I | Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/conga-software-engineer-i-5318284007/) |
+| Ebury | 🆕 Business Developer - FX Financial Solutions | Vilnius | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-fx-financial-solutions-5088186101/) |
+| Ebury | 🆕 Business Developer - FX Financial Solutions | Katowice | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-fx-financial-solutions-5088183101/) |
+| Ebury | 🆕 Business Developer / Junior FX Sales (m/w/d) | Frankfurt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-junior-fx-sales-m-w-d-5087188101/) |
+| Ebury | 🆕 Business Developer | Madrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-5087150101/) |
+| Ebury | 🆕 Business Developer | Málaga | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-5087115101/) |
+| Ebury | 🆕 Business Developer | Porto | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ebury-business-developer-5079176101/) |
+| Glia | 🆕 Associate Client Engineer | Tallinn | Not disclosed | [View & apply](https://aigradjobs.com/jobs/glia-associate-client-engineer-8b5863eb-079/) |
+| Flagshippioneeringinc | 🆕 Research Associate, Proteomics | Cambridge, MA USA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/flagshippioneeringinc-research-associate-proteomics-8993691002/) |
+| Deloittenz | 🆕 2027 Graduate &#124; Audit &#124; Auckland | Auckland, Auckland, New Zealand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenz-2027-graduate-audit-auckland-600000000166/) |
 | Highlightta | 🆕 Software Engineer | New Zealand · Remote | $55K – $70K | [View & apply](https://aigradjobs.com/jobs/highlightta-software-engineer-6301e3d2-519/) |
 | Highlightta | 🆕 Software Engineer | Brazil · Remote | $55K – $70K | [View & apply](https://aigradjobs.com/jobs/highlightta-software-engineer-2cb44200-03f/) |
 | Temus | 🆕 IT Ops Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/temus-it-ops-engineer-5481185008/) |
@@ -145,22 +161,6 @@ Last refreshed: 2026-12-26 23:42 UTC.
 | Quantum | Graduate Digital Designer | London · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quantum-graduate-digital-designer-54da54ab-708/) |
 | Harmattan-Ai | Manufacturing Test &#38; Validation Engineer | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/harmattan-ai-manufacturing-test-validation-engineer-6b9d6f61-093/) |
 | Quberesearchandtechnologies | 2027 - Internship, Quantitative Research | Houston | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quberesearchandtechnologies-2027-internship-quantitative-research-8998828002/) |
-| Mistral.Ai | Applied Scientist (Internship), EMEA | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mistral-ai-applied-scientist-internship-emea-c8beaf12-675/) |
-| Neura-Robotics-Gmbh | Data Operator Intern (Teleops)(human) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-human-e48ace63-424/) |
-| Neura-Robotics-Gmbh | Data Operator Intern (Teleops)(human) | Stuttgart | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-human-40099ba9-601/) |
-| Neura-Robotics-Gmbh | Data Operator Intern (Teleops) (Mensch) | Stuttgart | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-mensch-37068261-023/) |
-| Neura-Robotics-Gmbh | Data Operator Intern (Teleops) (Mensch) | Frankfurt am Main | Not disclosed | [View & apply](https://aigradjobs.com/jobs/neura-robotics-gmbh-data-operator-intern-teleops-mensch-0e364b4c-774/) |
-| Axelspringernewsmedianational | Data Scientist (m/w/d) | Berlin, BE, Germany | Not disclosed | [View & apply](https://aigradjobs.com/jobs/axelspringernewsmedianational-data-scientist-m-w-d-744000168252/) |
-| Apptronik | Mechanical Engineer - Robot Hand Structures | Austin, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptronik-mechanical-engineer-robot-hand-structures-6303179004/) |
-| Nexthink | Customer Success Engineer | Bengaluru, KA, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nexthink-customer-success-engineer-744000168485/) |
-| Stowgroup | Robotics Commissioning Engineer (Poland) | Katowice, Województwo Śląskie, Poland | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-poland-744000163284/) |
-| Stowgroup | Robotics Commissioning Engineer | Lokeren, Vlaams Gewest, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stowgroup-robotics-commissioning-engineer-744000161789/) |
-| Ionos2 | Junior Java Developer within Customer Processes Development team (hybrid) | Calea Floreasca 246c, 014476 Bucharest | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ionos2-junior-java-developer-within-customer-processes-development--5052682101/) |
-| Rapsodo | R&#38;D Intern - Validation | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-validation-BEAAAAA96B/) |
-| Rapsodo | Research Intern | İzmir, İzmir, Turkey | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-research-intern-A9979DC759/) |
-| Rapsodo | Technology and Strategy Intern | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-technology-and-strategy-intern-A7FF207169/) |
-| Rapsodo | R&#38;D Intern - Mechatronics | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-r-d-intern-mechatronics-9FCEA64742/) |
-| Rapsodo | Hardware Engineer (SGEP) | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/rapsodo-hardware-engineer-sgep-4367028A33/) |
 
 ## About
 
