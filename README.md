@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2695 active listings · 62 first seen in the past 24h · 173 remote listings**
-Last refreshed: 2026-12-28 05:54 UTC.
+**2700 active listings · 43 first seen in the past 24h · 174 remote listings**
+Last refreshed: 2026-12-28 18:57 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,13 @@ Last refreshed: 2026-12-28 05:54 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Expa | 🆕 Research Associate | Remote US | $80,000-$110,000 | [View & apply](https://aigradjobs.com/jobs/expa-research-associate-b9cc31eb-f5d/) |
+| Botsync-1 | 🆕 Robotics Software Engineer - I | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/botsync-1-robotics-software-engineer-i-EB7973F45C/) |
+| Beparallel | 🆕 Software Engineer, AI Systems (early career) | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/beparallel-software-engineer-ai-systems-early-career-87b305a6-42a/) |
+| Arago | 🆕 Software Engineer Intern | Paris Office | Not disclosed | [View & apply](https://aigradjobs.com/jobs/arago-software-engineer-intern-6b00541c-fdf/) |
+| Oteemoinc | 🆕 Associate Support Engineer – AI Platform | Hyderabad, Telangana, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/oteemoinc-associate-support-engineer-ai-platform-744000160568/) |
+| Precisionaq | 🆕 Associate Research Scientist, Real World Evidence | Remote, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/precisionaq-associate-research-scientist-real-world-evidence-6128944004/) |
+| Carousellgroup | 🆕 Product Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | Not disclosed | [View & apply](https://aigradjobs.com/jobs/carousellgroup-product-intern-744000168688/) |
 | St-Labs | 🆕 Forward Deployed Engineer | NYC, NY | $140,000—$200,000 USD | [View & apply](https://aigradjobs.com/jobs/st-labs-forward-deployed-engineer-cdceaacf-c66/) |
 | Sieve | 🆕 Deployment Engineer, Global Ops | San Francisco | $100K – $300K | [View & apply](https://aigradjobs.com/jobs/sieve-deployment-engineer-global-ops-b8a87691-3b2/) |
 | Doordashcanada | 🆕 Software Engineer, Intern (Summer 2027) - TOR | Toronto, ON | Not disclosed | [View & apply](https://aigradjobs.com/jobs/doordashcanada-software-engineer-intern-summer-2027-tor-8170944/) |
@@ -29,8 +36,8 @@ Last refreshed: 2026-12-28 05:54 UTC.
 | Spacekinetic | 🆕 Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire) | El Segundo, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/spacekinetic-summer-2027-software-firmware-engineering-development-progra-5482826008/) |
 | Spacekinetic | 🆕 Systems Engineer | El Segundo, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/spacekinetic-systems-engineer-5479559008/) |
 | Spacekinetic | 🆕 Electrical Design Engineer (Entry Level) | El Segundo, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/spacekinetic-electrical-design-engineer-entry-level-5476158008/) |
-| Mach9 | 🆕 Software Engineer - 3D Graphics | San Francisco | $130K – $180K | [View & apply](https://aigradjobs.com/jobs/mach9-software-engineer-3d-graphics-b5aaabd0-d28/) |
-| Mach9 | 🆕 Perception Engineer | San Francisco | $180K – $300K | [View & apply](https://aigradjobs.com/jobs/mach9-perception-engineer-622a014b-ff7/) |
+| Mach9 | 🆕 Software Engineer - 3D Graphics | San Francisco | $130K – $180K • Offers Equity | [View & apply](https://aigradjobs.com/jobs/mach9-software-engineer-3d-graphics-b5aaabd0-d28/) |
+| Mach9 | 🆕 Perception Engineer | San Francisco | $180K – $300K • Offers Equity | [View & apply](https://aigradjobs.com/jobs/mach9-perception-engineer-622a014b-ff7/) |
 | Mach9 | 🆕 Perception Intern | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mach9-perception-intern-6189f940-38a/) |
 | Litellm | 🆕 ML Engineer | San Francisco | $200K – $250K | [View & apply](https://aigradjobs.com/jobs/litellm-ml-engineer-ee96c797-fb2/) |
 | Litellm | 🆕 AI Engineer | San Francisco | $200K – $250K | [View & apply](https://aigradjobs.com/jobs/litellm-ai-engineer-6e025e39-6f8/) |
@@ -43,36 +50,36 @@ Last refreshed: 2026-12-28 05:54 UTC.
 | Applovin | 🆕 Creator Operations Intern | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applovin-creator-operations-intern-4738367006/) |
 | Applovin | 🆕 Platform Partnerships Intern | Palo Alto, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applovin-platform-partnerships-intern-4730428006/) |
 | Jacobsdouweegberts | 🆕 R&#38;D Learning Experience Design Intern | Utrecht, UT, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/jacobsdouweegberts-r-d-learning-experience-design-intern-744000167842/) |
-| Sigmacomputing | 🆕 GTM Engineer | New York, New York | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8242008003/) |
+| Sigmacomputing | 🆕 GTM Engineer | New York, New York | $100K – $140K annually | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8242008003/) |
 | Sigmacomputing | 🆕 GTM Engineer | San Francisco, CA | $100K – $140K annually | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8241997003/) |
 | Talentpluto | 🆕 Founding Engineer | San Francisco, California, United States | $150K-$250K base | [View & apply](https://aigradjobs.com/jobs/talentpluto-founding-engineer-CF062426B6/) |
 | Ancestry | 🆕 AI Discovery Co-Op - Agentic Personalization | US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ancestry-ai-discovery-co-op-agentic-personalization-23ba15f57109/) |
-| Wam | 🆕 Solterra Agriculture Graduate Program 2027 | Forbes and Mungindi, NSW and QLD, Australia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wam-solterra-agriculture-graduate-program-2027-744000153387/) |
-| Npx | 🆕 Nuclear Digital Consulting Intern (Coming Soon!) | Ontario · Hybrid | $26–31/hour, depending on academic level | [View & apply](https://aigradjobs.com/jobs/npx-nuclear-digital-consulting-intern-coming-soon-c2cd400e-b55/) |
-| Npx | 🆕 Design Engineering Intern (Coming Soon!) | Ontario · Hybrid | CA$26 – CA$31 per hour | [View & apply](https://aigradjobs.com/jobs/npx-design-engineering-intern-coming-soon-4e2f6fd7-26d/) |
-| Npx | 🆕 Software Developer Intern (Coming Soon!) | Ontario · Hybrid | CA$26 – CA$31 per hour | [View & apply](https://aigradjobs.com/jobs/npx-software-developer-intern-coming-soon-048ca8da-bfb/) |
-| Stubhubinc | 🆕 Software Engineer I (New Grad) - Consumer Experience | New York, New York, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stubhubinc-software-engineer-i-new-grad-consumer-experience-5027626101/) |
-| Vital-Lyfe | 🆕 Manufacturing Engineer | Los Angeles - Greater Area | $125K – $145K | [View & apply](https://aigradjobs.com/jobs/vital-lyfe-manufacturing-engineer-3c408be4-883/) |
-| Physicsx | 🆕 Research Scientist - Large Physics Models | London, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/physicsx-research-scientist-large-physics-models-5079748101/) |
-| Physicsx | 🆕 Simulation Engineer (CFD) - Large Physics Models | London, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/physicsx-simulation-engineer-cfd-large-physics-models-5018019101/) |
-| Streemenergy | 🆕 Customer Operations Engineer | Paris, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/streemenergy-customer-operations-engineer-744000168573/) |
-| Bliq | 🆕 Intern – Vehicle Prototyping &#38; Assembly, Driverless Vehicle Engineering (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bliq-intern-vehicle-prototyping-assembly-driverless-vehicle-engin-2599693/) |
-| Bliq | 🆕 Working Student / Intern, GTM Operations (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bliq-working-student-intern-gtm-operations-m-f-d-2572635/) |
-| Hut8 | 🆕 Videographer &#38; Editor, Intern | Miami, FL &#38; Corpus Christi, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-videographer-editor-intern-5505566008/) |
-| Hut8 | 🆕 Preconstruction Intern | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-preconstruction-intern-5492141008/) |
-| Hut8 | 🆕 Civil &#38; Structural Engineering Intern, Data Center Infrastructure | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-civil-structural-engineering-intern-data-center-infrastructu-5467200008/) |
-| Hut8 | 🆕 Electrical Engineering Intern, Data Center Infrastructure | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-electrical-engineering-intern-data-center-infrastructure-5467197008/) |
-| Hut8 | 🆕 Mechanical Engineering Intern, Data Center Infrastructure | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-mechanical-engineering-intern-data-center-infrastructure-5467189008/) |
-| Resultant | 🆕 M&#38;A Consulting Intern - (Hybrid in Chicago) | Chicago, IL, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/resultant-m-a-consulting-intern-hybrid-in-chicago-744000164854/) |
-| Resultant | 🆕 Junior Data Engineer - Databricks | Indianapolis, IN, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/resultant-junior-data-engineer-databricks-744000164646/) |
-| Resultant | 🆕 Data &#38; Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapolis) | Indianapolis, IN, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/resultant-data-analytics-consultant-intern-summer-2027-hybrid-in-india-744000162782/) |
-| Bitpanda | 🆕 Intern, Engineering | Vienna, Vienna, Austria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bitpanda-intern-engineering-5055922101/) |
-| Ikh | 🆕 Computer Vision &#38; AI Engineer | Athens, Attica, Greece | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ikh-computer-vision-ai-engineer-9FA04993B2/) |
-| Avride | 🆕 Data Scientist – AV Metrics &#38; Evaluation Analytics | Austin, Texas | Not disclosed | [View & apply](https://aigradjobs.com/jobs/avride-data-scientist-av-metrics-evaluation-analytics-4012771009/) |
-| Sharkninjaoperatingllc | 🆕 Summer 2027 Electrical Engineering Intern (May to August) | Needham, MA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-summer-2027-electrical-engineering-intern-may-to-august-4723161006/) |
-| Hadrian-Automation | 🆕 Strategy &#38; Operations Intern | Los Angeles, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hadrian-automation-strategy-operations-intern-5925a75f-102/) |
-| Celonis | 🆕 Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/celonis-associate-applied-ai-value-engineer-nordics-orbit-program-7627660003/) |
-| Decathlontechnology | 🆕 Data Scientist - Internship - Downstream Forecast (f/m/d) | Lille, Upline, Nord, France; Paris, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/decathlontechnology-data-scientist-internship-downstream-forecast-f-m-d-5072421101/) |
+| Wam | Solterra Agriculture Graduate Program 2027 | Forbes and Mungindi, NSW and QLD, Australia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wam-solterra-agriculture-graduate-program-2027-744000153387/) |
+| Npx | Nuclear Digital Consulting Intern (Coming Soon!) | Ontario · Hybrid | $26–31/hour, depending on academic level | [View & apply](https://aigradjobs.com/jobs/npx-nuclear-digital-consulting-intern-coming-soon-c2cd400e-b55/) |
+| Npx | Design Engineering Intern (Coming Soon!) | Ontario · Hybrid | CA$26 – CA$31 per hour | [View & apply](https://aigradjobs.com/jobs/npx-design-engineering-intern-coming-soon-4e2f6fd7-26d/) |
+| Npx | Software Developer Intern (Coming Soon!) | Ontario · Hybrid | CA$26 – CA$31 per hour | [View & apply](https://aigradjobs.com/jobs/npx-software-developer-intern-coming-soon-048ca8da-bfb/) |
+| Stubhubinc | Software Engineer I (New Grad) - Consumer Experience | New York, New York, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/stubhubinc-software-engineer-i-new-grad-consumer-experience-5027626101/) |
+| Vital-Lyfe | Manufacturing Engineer | Los Angeles - Greater Area | $125K – $145K | [View & apply](https://aigradjobs.com/jobs/vital-lyfe-manufacturing-engineer-3c408be4-883/) |
+| Physicsx | Research Scientist - Large Physics Models | London, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/physicsx-research-scientist-large-physics-models-5079748101/) |
+| Physicsx | Simulation Engineer (CFD) - Large Physics Models | London, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/physicsx-simulation-engineer-cfd-large-physics-models-5018019101/) |
+| Streemenergy | Customer Operations Engineer | Paris, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/streemenergy-customer-operations-engineer-744000168573/) |
+| Bliq | Intern – Vehicle Prototyping &#38; Assembly, Driverless Vehicle Engineering (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bliq-intern-vehicle-prototyping-assembly-driverless-vehicle-engin-2599693/) |
+| Bliq | Working Student / Intern, GTM Operations (m/f/d) | Berlin | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bliq-working-student-intern-gtm-operations-m-f-d-2572635/) |
+| Hut8 | Videographer &#38; Editor, Intern | Miami, FL &#38; Corpus Christi, TX | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-videographer-editor-intern-5505566008/) |
+| Hut8 | Preconstruction Intern | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-preconstruction-intern-5492141008/) |
+| Hut8 | Civil &#38; Structural Engineering Intern, Data Center Infrastructure | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-civil-structural-engineering-intern-data-center-infrastructu-5467200008/) |
+| Hut8 | Electrical Engineering Intern, Data Center Infrastructure | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-electrical-engineering-intern-data-center-infrastructure-5467197008/) |
+| Hut8 | Mechanical Engineering Intern, Data Center Infrastructure | Miami, FL | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hut8-mechanical-engineering-intern-data-center-infrastructure-5467189008/) |
+| Resultant | M&#38;A Consulting Intern - (Hybrid in Chicago) | Chicago, IL, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/resultant-m-a-consulting-intern-hybrid-in-chicago-744000164854/) |
+| Resultant | Junior Data Engineer - Databricks | Indianapolis, IN, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/resultant-junior-data-engineer-databricks-744000164646/) |
+| Resultant | Data &#38; Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapolis) | Indianapolis, IN, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/resultant-data-analytics-consultant-intern-summer-2027-hybrid-in-india-744000162782/) |
+| Bitpanda | Intern, Engineering | Vienna, Vienna, Austria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/bitpanda-intern-engineering-5055922101/) |
+| Ikh | Computer Vision &#38; AI Engineer | Athens, Attica, Greece | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ikh-computer-vision-ai-engineer-9FA04993B2/) |
+| Avride | Data Scientist – AV Metrics &#38; Evaluation Analytics | Austin, Texas | Not disclosed | [View & apply](https://aigradjobs.com/jobs/avride-data-scientist-av-metrics-evaluation-analytics-4012771009/) |
+| Sharkninjaoperatingllc | Summer 2027 Electrical Engineering Intern (May to August) | Needham, MA, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sharkninjaoperatingllc-summer-2027-electrical-engineering-intern-may-to-august-4723161006/) |
+| Hadrian-Automation | Strategy &#38; Operations Intern | Los Angeles, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hadrian-automation-strategy-operations-intern-5925a75f-102/) |
+| Celonis | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/celonis-associate-applied-ai-value-engineer-nordics-orbit-program-7627660003/) |
+| Decathlontechnology | Data Scientist - Internship - Downstream Forecast (f/m/d) | Lille, Upline, Nord, France; Paris, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/decathlontechnology-data-scientist-internship-downstream-forecast-f-m-d-5072421101/) |
 | Appnovation | GTM Coordinator Co-op (Jan to Aug) | Vancouver, Toronto | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appnovation-gtm-coordinator-co-op-jan-to-aug-8953551002/) |
 | Teads1 | Software Engineer Assistant - Internship | Montpellier | Not disclosed | [View & apply](https://aigradjobs.com/jobs/teads1-software-engineer-assistant-internship-4846998101/) |
 | Mainstream | Junior Mainstream Cloud Engineer | Sofia, Sofia, Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mainstream-junior-mainstream-cloud-engineer-2700096/) |
@@ -105,6 +112,7 @@ Last refreshed: 2026-12-28 05:54 UTC.
 | Clera | Founders Associate Intern | Berlin | €2,400 per month | [View & apply](https://aigradjobs.com/jobs/clera-founders-associate-intern-c8d13f78-c16/) |
 | Clera | Platform Engineer (Kubernetes) | San Francisco | $180K – $210K | [View & apply](https://aigradjobs.com/jobs/clera-platform-engineer-kubernetes-938fe799-b37/) |
 | Quantummotion | Hardware Test &#38; Integration Engineer | London, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quantummotion-hardware-test-integration-engineer-2946152/) |
+| Valeriehealth | AI Operations Specialist | San Francisco, California, United States | $70K – $90K | [View & apply](https://aigradjobs.com/jobs/valeriehealth-ai-operations-specialist-54707996-63b/) |
 | Universe | Junior AI Motion Designer | Remote · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/universe-junior-ai-motion-designer-6af942f8-4ab/) |
 | Ace-It-Careers-1 | QA Tester - Manual, Automation &#38; AI-Assisted Testing | Phoenix, Arizona, United States · Remote | $78,000–$90,000 | [View & apply](https://aigradjobs.com/jobs/ace-it-careers-1-qa-tester-manual-automation-ai-assisted-testing-9ECD954974/) |
 | Withings | Junior Product Designer - AI &#38; Systems | Issy-les-Moulineaux, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/withings-junior-product-designer-ai-systems-884553573C/) |
@@ -153,14 +161,6 @@ Last refreshed: 2026-12-28 05:54 UTC.
 | Ambiqmicroinc | Validation Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-validation-summer-intern-4469618009/) |
 | Ambiqmicroinc | Physical Design Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-physical-design-summer-intern-4469598009/) |
 | Ambiqmicroinc | Analog Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-analog-summer-intern-4469543009/) |
-| Ambiqmicroinc | Digital Verification Engineer | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-digital-verification-engineer-4449037009/) |
-| Formlabs | Product Engineer, Early Career (Budapest, HU) | Budapest, Hungary | Not disclosed | [View & apply](https://aigradjobs.com/jobs/formlabs-product-engineer-early-career-budapest-hu-8506212/) |
-| Verkada | Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/verkada-hardware-engineer-summer-co-op-2027-5331186007/) |
-| Toast | Software Engineer II, Backend | Remote - Canada | Not disclosed | [View & apply](https://aigradjobs.com/jobs/toast-software-engineer-ii-backend-8395672/) |
-| Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/waymo-2027-summer-intern-ms-phd-machine-learning-intern-8508232/) |
-| Waymo | 2027 Summer Intern, MS/PhD, Software Engineer | San Francisco, California | Not disclosed | [View & apply](https://aigradjobs.com/jobs/waymo-2027-summer-intern-ms-phd-software-engineer-8193731/) |
-| Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C | Not disclosed | [View & apply](https://aigradjobs.com/jobs/snowflake-software-engineer-intern-warsaw-security-896c7fd4-7eb/) |
-| Xtremax-Pte-Ltd | Cloud Engineer | Bangkok, Bangkok, Thailand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/xtremax-pte-ltd-cloud-engineer-C4DD8FA294/) |
 
 ## About
 
