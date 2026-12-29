@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2700 active listings · 43 first seen in the past 24h · 174 remote listings**
-Last refreshed: 2026-12-28 18:57 UTC.
+**2714 active listings · 51 first seen in the past 24h · 174 remote listings**
+Last refreshed: 2026-12-29 02:58 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,6 +11,25 @@ Last refreshed: 2026-12-28 18:57 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Vectoratomic | 🆕 Associate Engineer - Electrical | Pleasanton, California, United States | $80,000 to $110,000 | [View & apply](https://aigradjobs.com/jobs/vectoratomic-associate-engineer-electrical-53CDC82E14/) |
+| Queueinc | 🆕 Mechanical Engineer | HQ - Newark, CA · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/queueinc-mechanical-engineer-43357196-2d4/) |
+| Seatgeek | 🆕 Software Engineer - New Grad | New York, New York | $120,000-$150,000 USD | [View & apply](https://aigradjobs.com/jobs/seatgeek-software-engineer-new-grad-8227548/) |
+| Screeningeagle | 🆕 Software Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/screeningeagle-software-engineer-2945002/) |
+| Screeningeagle | 🆕 Software Engineer, Data Science (Intern) | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/screeningeagle-software-engineer-data-science-intern-2609533/) |
+| Ampleinsightinc | 🆕 Front End and Full Stack Developer (Remote - Ontario, Canada ONLY) | Toronto, ON, Canada · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ampleinsightinc-front-end-and-full-stack-developer-remote-ontario-canada-onl-744000108913/) |
+| Dotmatics | 🆕 QA Scientist | Auckland, NZ | Not disclosed | [View & apply](https://aigradjobs.com/jobs/dotmatics-qa-scientist-4753559005/) |
+| Hyphenate | 🆕 Software Engineer, Early Career | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hyphenate-software-engineer-early-career-67d0c7d0-fdd/) |
+| Hyphenate | 🆕 Software Engineering Intern | New York City | Not disclosed | [View & apply](https://aigradjobs.com/jobs/hyphenate-software-engineering-intern-3ff6e57d-543/) |
+| Riskified | 🆕 Data Engineer | Lisbon | €32k- €39k gross annually | [View & apply](https://aigradjobs.com/jobs/riskified-data-engineer-8969220002/) |
+| Relling | 🆕 Robotics Technician, Cell Assembly &#38; Test | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/relling-robotics-technician-cell-assembly-test-f60196bd-3d8/) |
+| Relling | 🆕 Electrical Engineering Intern, Control Panels | San Francisco | Not disclosed | [View & apply](https://aigradjobs.com/jobs/relling-electrical-engineering-intern-control-panels-26fd080c-3b5/) |
+| Clera | 🆕 Research Engineer, Privacy and Anonymization | San Francisco | $130K – $225K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-privacy-and-anonymization-f7b720bb-660/) |
+| Clera | 🆕 Founding Engineer | San Francisco | $150K – $250K | [View & apply](https://aigradjobs.com/jobs/clera-founding-engineer-7ffd0527-7de/) |
+| Clera | 🆕 Research Engineer, Synthetic Data | United States | $100K – $170K | [View & apply](https://aigradjobs.com/jobs/clera-research-engineer-synthetic-data-780a113e-b96/) |
+| Clera | 🆕 Robotics Systems Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robotics-systems-engineer-3c81805d-68a/) |
+| Clera | 🆕 Founding Product Engineer | Munich | €120,000 to €150,000 per year | [View & apply](https://aigradjobs.com/jobs/clera-founding-product-engineer-3371bb69-35b/) |
+| Clera | 🆕 Software Engineer, Video Pipeline | San Francisco | $225,000 to $330,000 base salary, plus stock options | [View & apply](https://aigradjobs.com/jobs/clera-software-engineer-video-pipeline-242842ef-92a/) |
+| Clera | 🆕 Product Engineer Intern, Mobile | United States | $4K – $8K per month | [View & apply](https://aigradjobs.com/jobs/clera-product-engineer-intern-mobile-07b5eb62-a8b/) |
 | Expa | 🆕 Research Associate | Remote US | $80,000-$110,000 | [View & apply](https://aigradjobs.com/jobs/expa-research-associate-b9cc31eb-f5d/) |
 | Botsync-1 | 🆕 Robotics Software Engineer - I | Bengaluru, Karnataka, India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/botsync-1-robotics-software-engineer-i-EB7973F45C/) |
 | Beparallel | 🆕 Software Engineer, AI Systems (early career) | Paris | Not disclosed | [View & apply](https://aigradjobs.com/jobs/beparallel-software-engineer-ai-systems-early-career-87b305a6-42a/) |
@@ -43,17 +62,17 @@ Last refreshed: 2026-12-28 18:57 UTC.
 | Litellm | 🆕 AI Engineer | San Francisco | $200K – $250K | [View & apply](https://aigradjobs.com/jobs/litellm-ai-engineer-6e025e39-6f8/) |
 | Netcompany1 | 🆕 HR Specialist, AI Systems | Copenhagen, , Denmark | Not disclosed | [View & apply](https://aigradjobs.com/jobs/netcompany1-hr-specialist-ai-systems-744000168224/) |
 | Cobot | 🆕 Robotics Integration Engineering Intern | Santa Clara | $35-$40/hr | [View & apply](https://aigradjobs.com/jobs/cobot-robotics-integration-engineering-intern-cf799e53-ad8/) |
-| Hedge | 🆕 Software Engineer, New Grad | San Francisco - In Office | $150K – $180K | [View & apply](https://aigradjobs.com/jobs/hedge-software-engineer-new-grad-de6b724a-38f/) |
-| Seekatechnology | 🆕 Backend AI &#38; Data Pipeline Engineer | Islamabad, Islamabad Capital Territory, Pakistan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/seekatechnology-backend-ai-data-pipeline-engineer-744000125781/) |
-| Compeerfinancial | 🆕 Intern Engineering | WI-Sun Prairie; IL-Bloomington | Not disclosed | [View & apply](https://aigradjobs.com/jobs/compeerfinancial-intern-engineering-5404994008/) |
-| Compeerfinancial | 🆕 Intern Engineering | IL-Bloomington; WI-SunPrairie | Not disclosed | [View & apply](https://aigradjobs.com/jobs/compeerfinancial-intern-engineering-5404850008/) |
-| Applovin | 🆕 Creator Operations Intern | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applovin-creator-operations-intern-4738367006/) |
-| Applovin | 🆕 Platform Partnerships Intern | Palo Alto, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applovin-platform-partnerships-intern-4730428006/) |
-| Jacobsdouweegberts | 🆕 R&#38;D Learning Experience Design Intern | Utrecht, UT, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/jacobsdouweegberts-r-d-learning-experience-design-intern-744000167842/) |
-| Sigmacomputing | 🆕 GTM Engineer | New York, New York | $100K – $140K annually | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8242008003/) |
-| Sigmacomputing | 🆕 GTM Engineer | San Francisco, CA | $100K – $140K annually | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8241997003/) |
-| Talentpluto | 🆕 Founding Engineer | San Francisco, California, United States | $150K-$250K base | [View & apply](https://aigradjobs.com/jobs/talentpluto-founding-engineer-CF062426B6/) |
-| Ancestry | 🆕 AI Discovery Co-Op - Agentic Personalization | US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ancestry-ai-discovery-co-op-agentic-personalization-23ba15f57109/) |
+| Hedge | Software Engineer, New Grad | San Francisco - In Office | $150K – $180K | [View & apply](https://aigradjobs.com/jobs/hedge-software-engineer-new-grad-de6b724a-38f/) |
+| Seekatechnology | Backend AI &#38; Data Pipeline Engineer | Islamabad, Islamabad Capital Territory, Pakistan · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/seekatechnology-backend-ai-data-pipeline-engineer-744000125781/) |
+| Compeerfinancial | Intern Engineering | WI-Sun Prairie; IL-Bloomington | Not disclosed | [View & apply](https://aigradjobs.com/jobs/compeerfinancial-intern-engineering-5404994008/) |
+| Compeerfinancial | Intern Engineering | IL-Bloomington; WI-SunPrairie | Not disclosed | [View & apply](https://aigradjobs.com/jobs/compeerfinancial-intern-engineering-5404850008/) |
+| Applovin | Creator Operations Intern | San Francisco, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applovin-creator-operations-intern-4738367006/) |
+| Applovin | Platform Partnerships Intern | Palo Alto, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/applovin-platform-partnerships-intern-4730428006/) |
+| Jacobsdouweegberts | R&#38;D Learning Experience Design Intern | Utrecht, UT, Netherlands | Not disclosed | [View & apply](https://aigradjobs.com/jobs/jacobsdouweegberts-r-d-learning-experience-design-intern-744000167842/) |
+| Sigmacomputing | GTM Engineer | New York, New York | $100K – $140K annually | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8242008003/) |
+| Sigmacomputing | GTM Engineer | San Francisco, CA | $100K – $140K annually | [View & apply](https://aigradjobs.com/jobs/sigmacomputing-gtm-engineer-8241997003/) |
+| Talentpluto | Founding Engineer | San Francisco, California, United States | $150K-$250K base | [View & apply](https://aigradjobs.com/jobs/talentpluto-founding-engineer-CF062426B6/) |
+| Ancestry | AI Discovery Co-Op - Agentic Personalization | US · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ancestry-ai-discovery-co-op-agentic-personalization-23ba15f57109/) |
 | Wam | Solterra Agriculture Graduate Program 2027 | Forbes and Mungindi, NSW and QLD, Australia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/wam-solterra-agriculture-graduate-program-2027-744000153387/) |
 | Npx | Nuclear Digital Consulting Intern (Coming Soon!) | Ontario · Hybrid | $26–31/hour, depending on academic level | [View & apply](https://aigradjobs.com/jobs/npx-nuclear-digital-consulting-intern-coming-soon-c2cd400e-b55/) |
 | Npx | Design Engineering Intern (Coming Soon!) | Ontario · Hybrid | CA$26 – CA$31 per hour | [View & apply](https://aigradjobs.com/jobs/npx-design-engineering-intern-coming-soon-4e2f6fd7-26d/) |
@@ -81,6 +100,7 @@ Last refreshed: 2026-12-28 18:57 UTC.
 | Celonis | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid, Spain | Not disclosed | [View & apply](https://aigradjobs.com/jobs/celonis-associate-applied-ai-value-engineer-nordics-orbit-program-7627660003/) |
 | Decathlontechnology | Data Scientist - Internship - Downstream Forecast (f/m/d) | Lille, Upline, Nord, France; Paris, Paris, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/decathlontechnology-data-scientist-internship-downstream-forecast-f-m-d-5072421101/) |
 | Appnovation | GTM Coordinator Co-op (Jan to Aug) | Vancouver, Toronto | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appnovation-gtm-coordinator-co-op-jan-to-aug-8953551002/) |
+| Appnovation | Backend Developer (Cantonese Speaking) | Hong Kong | Not disclosed | [View & apply](https://aigradjobs.com/jobs/appnovation-backend-developer-cantonese-speaking-8937268002/) |
 | Teads1 | Software Engineer Assistant - Internship | Montpellier | Not disclosed | [View & apply](https://aigradjobs.com/jobs/teads1-software-engineer-assistant-internship-4846998101/) |
 | Mainstream | Junior Mainstream Cloud Engineer | Sofia, Sofia, Bulgaria | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mainstream-junior-mainstream-cloud-engineer-2700096/) |
 | Mainstream | Junior Cloud Engineer (L1) - Private &#38; Public Cloud Open Talent Pool | Beograd, Beograd, Serbia | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mainstream-junior-cloud-engineer-l1-private-public-cloud-open-talent-po-2679329/) |
@@ -111,6 +131,8 @@ Last refreshed: 2026-12-28 18:57 UTC.
 | Clera | AI Engineering Intern | Munich | €20,000 to €30,000 annually | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-dffbd50d-bd5/) |
 | Clera | Founders Associate Intern | Berlin | €2,400 per month | [View & apply](https://aigradjobs.com/jobs/clera-founders-associate-intern-c8d13f78-c16/) |
 | Clera | Platform Engineer (Kubernetes) | San Francisco | $180K – $210K | [View & apply](https://aigradjobs.com/jobs/clera-platform-engineer-kubernetes-938fe799-b37/) |
+| Clera | Robot Learning Engineer | Munich | Not disclosed | [View & apply](https://aigradjobs.com/jobs/clera-robot-learning-engineer-64a913ad-94e/) |
+| Clera | GTM Engineer | Berlin | €55K – €70K | [View & apply](https://aigradjobs.com/jobs/clera-gtm-engineer-58785ae4-8bc/) |
 | Quantummotion | Hardware Test &#38; Integration Engineer | London, UK | Not disclosed | [View & apply](https://aigradjobs.com/jobs/quantummotion-hardware-test-integration-engineer-2946152/) |
 | Valeriehealth | AI Operations Specialist | San Francisco, California, United States | $70K – $90K | [View & apply](https://aigradjobs.com/jobs/valeriehealth-ai-operations-specialist-54707996-63b/) |
 | Universe | Junior AI Motion Designer | Remote · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/universe-junior-ai-motion-designer-6af942f8-4ab/) |
@@ -139,28 +161,6 @@ Last refreshed: 2026-12-28 18:57 UTC.
 | Scbitdefendersrl | Mobile Application Developer — Partner Apps | Romania | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scbitdefendersrl-mobile-application-developer-partner-apps-5028696101/) |
 | Scbitdefendersrl | Business Technical Support Engineer (with German) | Romania | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scbitdefendersrl-business-technical-support-engineer-with-german-5027121101/) |
 | Scbitdefendersrl | Software Engineer | Iasi | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scbitdefendersrl-software-engineer-5018806101/) |
-| Saildroneinc | Technical Operations Engineer - Middle East | Dubai, United Arab Emirates | Not disclosed | [View & apply](https://aigradjobs.com/jobs/saildroneinc-technical-operations-engineer-middle-east-4466962009/) |
-| Lemlist | BDR intern | Paris · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/lemlist-bdr-intern-20e017c5-d06/) |
-| Lavendo | Forward Deployed Engineer, AI for Chip Design (San Jose, CA, On-site) | San Jose | $180K – $300K | [View & apply](https://aigradjobs.com/jobs/lavendo-forward-deployed-engineer-ai-for-chip-design-san-jose-ca-on--62449f4b-7a6/) |
-| Grayce | Graduate Business Consultant | London, England, United Kingdom | £26,300 - £28,900 | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-business-consultant-311B9DA147/) |
-| Grayce | Graduate Technology Consultant | Liverpool, England, United Kingdom | £26,300 - £28,900 | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-technology-consultant-2C70CCABD0/) |
-| Grayce | Graduate Software Engineer - Bridgend | Bridgend, Wales, United Kingdom | Not disclosed | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-software-engineer-bridgend-2C18AA5625/) |
-| Grayce | Graduate Data Consultant | Sheffield, England, United Kingdom | £26,300 - £28,900 | [View & apply](https://aigradjobs.com/jobs/grayce-graduate-data-consultant-0A70744259/) |
-| Heidihealth.Com.Au | Growth Intern (3 months) | Melbourne · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/heidihealth-com-au-growth-intern-3-months-7cb4a529-cf8/) |
-| Cclfg | Intern, Investment Data Architecture | Vancouver, British Columbia, Canada | $50,000 - $60,000 CDN | [View & apply](https://aigradjobs.com/jobs/cclfg-intern-investment-data-architecture-4566507009/) |
-| Cclfg | Data Engineer, Private Markets | Toronto, Ontario, Canada | $120,000–$140,000 | [View & apply](https://aigradjobs.com/jobs/cclfg-data-engineer-private-markets-4562156009/) |
-| Nuro | 2027 Summer Intern, MS/PhD, Scenario Reconstruction | Mountain View, California (HQ) | Not disclosed | [View & apply](https://aigradjobs.com/jobs/nuro-2027-summer-intern-ms-phd-scenario-reconstruction-8470431/) |
-| Robinhood | Security Risk Management Intern (Summer 2027) | Menlo Park, CA | Not disclosed | [View & apply](https://aigradjobs.com/jobs/robinhood-security-risk-management-intern-summer-2027-8207970/) |
-| Airbnb | Data Science Intern, Guest &#38; Host (PhD) | San Francisco, CA | $4500 biweekly | [View & apply](https://aigradjobs.com/jobs/airbnb-data-science-intern-guest-host-phd-8506861/) |
-| Curotec | Software Engineer - (RPA/Computer Vision) | Remote job · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/curotec-software-engineer-rpa-computer-vision-2801275/) |
-| Panthalassa | Computational Engineer | Portland, OR | $95,000 - $135,000 | [View & apply](https://aigradjobs.com/jobs/panthalassa-computational-engineer-6269240004/) |
-| Moloco | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-machine-learning-engineer-intern-2027-summer-u-s-8220103003/) |
-| Moloco | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-software-engineer-intern-2027-summer-u-s-8220100003/) |
-| Moloco | Software Engineer Intern (3 months) | Seoul, Korea | Not disclosed | [View & apply](https://aigradjobs.com/jobs/moloco-software-engineer-intern-3-months-8007407003/) |
-| Ambiqmicroinc | MCU Software Security Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-mcu-software-security-summer-intern-4469944009/) |
-| Ambiqmicroinc | Validation Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-validation-summer-intern-4469618009/) |
-| Ambiqmicroinc | Physical Design Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-physical-design-summer-intern-4469598009/) |
-| Ambiqmicroinc | Analog Summer Intern | Austin, Texas, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ambiqmicroinc-analog-summer-intern-4469543009/) |
 
 ## About
 
