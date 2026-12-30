@@ -2,8 +2,8 @@
 
 **Free, updated regularly from direct company career feeds.**
 
-**2743 active listings · 29 first seen in the past 24h · 180 remote listings**
-Last refreshed: 2026-12-30 05:58 UTC.
+**2758 active listings · 31 first seen in the past 24h · 180 remote listings**
+Last refreshed: 2026-12-30 16:02 UTC.
 
 [Browse all jobs](https://aigradjobs.com/) · [AI internships](https://aigradjobs.com/internships/) · [Remote AI jobs](https://aigradjobs.com/remote/) · [Hiring companies](https://aigradjobs.com/companies/) · [Free interview prep and portfolio ideas](https://aigradjobs.com/) · [Join free job alerts](https://aigradjobs.com/#job-alerts)
 
@@ -11,11 +11,23 @@ Last refreshed: 2026-12-30 05:58 UTC.
 
 | Company | Role | Location | Posted pay | Details & free prep |
 | :--- | :--- | :--- | :--- | :--- |
+| Sap | 🆕 Application Engineering Associate &#124; ML for SAP Digital Payments | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-application-engineering-associate-ml-for-sap-digital-payment-e20b28b6cb00/) |
+| Sap | 🆕 Application Engineering Associate &#124; ML for SAP Digital Payments | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-application-engineering-associate-ml-for-sap-digital-payment-cd35f0752a50/) |
+| Sap | 🆕 Application Engineering Associate &#124; AI for SAP Digital Payments | Unspecified | Not disclosed | [View & apply](https://aigradjobs.com/jobs/sap-application-engineering-associate-ai-for-sap-digital-payment-bf1f577b27ba/) |
+| Scalefree | 🆕 Corporate Academy Student (m/w/d) - Data &#38; AI Engineering | Hanover | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scalefree-corporate-academy-student-m-w-d-data-ai-engineering-926922/) |
+| Scalefree | 🆕 Corporate Academy Student (m/w/d) - Data &#38; AI Engineering | Cologne | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scalefree-corporate-academy-student-m-w-d-data-ai-engineering-2040080/) |
+| Scalefree | 🆕 Intern (m/f/d) - Data &#38; AI Engineering | Hanover | Not disclosed | [View & apply](https://aigradjobs.com/jobs/scalefree-intern-m-f-d-data-ai-engineering-1137687/) |
+| Tssconsultancypvtltd | 🆕 Associate Data Research Analyst &#124; Rajkot | Rajkot, , India | Not disclosed | [View & apply](https://aigradjobs.com/jobs/tssconsultancypvtltd-associate-data-research-analyst-rajkot-744000158666/) |
+| Netatmo | 🆕 Internship - Android Software Engineer | Lyon, Auvergne-Rhône-Alpes, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/netatmo-internship-android-software-engineer-744000161526/) |
+| Netatmo | 🆕 Internship – iOS Developer | Boulogne-Billancourt, IDF, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/netatmo-internship-ios-developer-744000155803/) |
+| Semgrep | 🆕 Software Engineer Intern | San Francisco Office · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/semgrep-software-engineer-intern-8e64dc7f-e92/) |
+| Alpadialanguageschoolssa | 🆕 Salesforce Developer | Cairo, Cairo Governorate, Egypt | Not disclosed | [View & apply](https://aigradjobs.com/jobs/alpadialanguageschoolssa-salesforce-developer-744000168225/) |
+| Remedyrobotics | 🆕 Clinical Research Coordinator | San Francisco | $90K – $110K | [View & apply](https://aigradjobs.com/jobs/remedyrobotics-clinical-research-coordinator-95aa7516-4a4/) |
 | Talkdesk2 | 🆕 Applied AI Engineer | Remote - United States | $126,000 to $189,000 | [View & apply](https://aigradjobs.com/jobs/talkdesk2-applied-ai-engineer-8400416/) |
 | Pangramlabs | 🆕 AI Research Intern | Brooklyn | $8K – $11K per month | [View & apply](https://aigradjobs.com/jobs/pangramlabs-ai-research-intern-2d00752c-b3f/) |
 | Idealworks | 🆕 Intern – Data Analytics (m/f/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/idealworks-intern-data-analytics-m-f-d-2863187/) |
 | Mark43 | 🆕 Software Engineer - Universal Search | Manchester | Not disclosed | [View & apply](https://aigradjobs.com/jobs/mark43-software-engineer-universal-search-8360326/) |
-| Launchdarkly | 🆕 Demo Engineer | Remote - US Central | Not disclosed | [View & apply](https://aigradjobs.com/jobs/launchdarkly-demo-engineer-8234657003/) |
+| Launchdarkly | 🆕 Demo Engineer | Remote - US Central | $99,500 - $136,840 | [View & apply](https://aigradjobs.com/jobs/launchdarkly-demo-engineer-8234657003/) |
 | Miter | 🆕 Software Engineer | San Francisco · Hybrid | $160K – $200K | [View & apply](https://aigradjobs.com/jobs/miter-software-engineer-92d95aa3-363/) |
 | Epirus | 🆕 FPGA Engineer | Torrance, California, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/epirus-fpga-engineer-6142451004/) |
 | Lgads | 🆕 Software Engineer II | New York, NY | $128,000 - $176,000/year | [View & apply](https://aigradjobs.com/jobs/lgads-software-engineer-ii-c26a2bee-e3a/) |
@@ -30,16 +42,17 @@ Last refreshed: 2026-12-30 05:58 UTC.
 | Singlestore | 🆕 Software Engineer-Engine-New Grad 2027 | United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/singlestore-software-engineer-engine-new-grad-2027-8205427/) |
 | Blocktech | 🆕 Software Engineer &#124; Internship &#124; Summer '27 | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/blocktech-software-engineer-internship-summer-27-0b610536-94c/) |
 | Activate-Interactive-Pte-Ltd | 🆕 Data Scientist - A26422 | Singapore, Singapore, Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/activate-interactive-pte-ltd-data-scientist-a26422-8F814F7AE5/) |
-| Sitrepsllc | 🆕 Forward Deployed Software Engineer | Remote in the US | Junior (0–3 years of experience): $110,000–$140,000 base. Senior (4+ years): $140,000–$180,000 base. Both levels include bonus and equity. | [View & apply](https://aigradjobs.com/jobs/sitrepsllc-forward-deployed-software-engineer-4465108009/) |
-| Emertongroup | 🆕 Strategy Consultant &#38; Data Scientist (Entry-Level) | PARIS 08, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/emertongroup-strategy-consultant-data-scientist-entry-level-1184617/) |
-| Helprise-1 | 🆕 Sales Operations Engineer with German | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/helprise-1-sales-operations-engineer-with-german-5B3FF42D13/) |
-| Ultralytics | 🆕 Intern | Remote EURO | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ultralytics-intern-1790812/) |
-| Arcesiumllc | 🆕 AI Transformation Intern | New York | Not disclosed | [View & apply](https://aigradjobs.com/jobs/arcesiumllc-ai-transformation-intern-5257251007/) |
-| Mapbox | 🆕 Software Engineering Intern (Summer 2027), Mapbox | Mapbox Helsinki | €3K per month | [View & apply](https://aigradjobs.com/jobs/mapbox-software-engineering-intern-summer-2027-mapbox-38ee5806-3e3/) |
-| Trusteq-Gmbh | 🆕 Cybersecurity &#38; AI Intern / Working Student (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-cybersecurity-ai-intern-working-student-m-w-d-2948796/) |
-| Trusteq-Gmbh | 🆕 AI Strategy Intern (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-ai-strategy-intern-m-w-d-2948788/) |
-| Trusteq-Gmbh | 🆕 AI Engineer Intern (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-ai-engineer-intern-m-w-d-2948781/) |
-| O-I | 🆕 Planning Intern | Lurin, Lurin, Peru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/o-i-planning-intern-744000168261/) |
+| Sitrepsllc | Forward Deployed Software Engineer | Remote in the US | Junior (0–3 years of experience): $110,000–$140,000 base. Senior (4+ years): $140,000–$180,000 base. Both levels include bonus and equity. | [View & apply](https://aigradjobs.com/jobs/sitrepsllc-forward-deployed-software-engineer-4465108009/) |
+| Emertongroup | Strategy Consultant &#38; Data Scientist (Entry-Level) | PARIS 08, Île-de-France, France | Not disclosed | [View & apply](https://aigradjobs.com/jobs/emertongroup-strategy-consultant-data-scientist-entry-level-1184617/) |
+| Helprise-1 | Sales Operations Engineer with German | Warsaw, Masovian Voivodeship, Poland · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/helprise-1-sales-operations-engineer-with-german-5B3FF42D13/) |
+| Ultralytics | Intern | Remote EURO | Not disclosed | [View & apply](https://aigradjobs.com/jobs/ultralytics-intern-1790812/) |
+| Cargurus | Software Development Engineer II, DevX Kubernetes Platform as a Service | Boston, Massachusetts, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/cargurus-software-development-engineer-ii-devx-kubernetes-platform-as-8331003/) |
+| Arcesiumllc | AI Transformation Intern | New York | Not disclosed | [View & apply](https://aigradjobs.com/jobs/arcesiumllc-ai-transformation-intern-5257251007/) |
+| Mapbox | Software Engineering Intern (Summer 2027), Mapbox | Mapbox Helsinki | €3K per month | [View & apply](https://aigradjobs.com/jobs/mapbox-software-engineering-intern-summer-2027-mapbox-38ee5806-3e3/) |
+| Trusteq-Gmbh | Cybersecurity &#38; AI Intern / Working Student (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-cybersecurity-ai-intern-working-student-m-w-d-2948796/) |
+| Trusteq-Gmbh | AI Strategy Intern (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-ai-strategy-intern-m-w-d-2948788/) |
+| Trusteq-Gmbh | AI Engineer Intern (m/w/d) | München | Not disclosed | [View & apply](https://aigradjobs.com/jobs/trusteq-gmbh-ai-engineer-intern-m-w-d-2948781/) |
+| O-I | Planning Intern | Lurin, Lurin, Peru | Not disclosed | [View & apply](https://aigradjobs.com/jobs/o-i-planning-intern-744000168261/) |
 | Vectoratomic | Associate Engineer - Electrical | Pleasanton, California, United States | $80,000 to $110,000 per year | [View & apply](https://aigradjobs.com/jobs/vectoratomic-associate-engineer-electrical-53CDC82E14/) |
 | Queueinc | Mechanical Engineer | HQ - Newark, CA · Hybrid | Not disclosed | [View & apply](https://aigradjobs.com/jobs/queueinc-mechanical-engineer-43357196-2d4/) |
 | Seatgeek | Software Engineer - New Grad | New York, New York | $120,000-$150,000 USD | [View & apply](https://aigradjobs.com/jobs/seatgeek-software-engineer-new-grad-8227548/) |
@@ -148,19 +161,6 @@ Last refreshed: 2026-12-30 05:58 UTC.
 | Flagshippioneeringinc | Research Associate, Proteomics | Cambridge, MA USA | $65,000 - $93,500 | [View & apply](https://aigradjobs.com/jobs/flagshippioneeringinc-research-associate-proteomics-8993691002/) |
 | Deloittenz | 2027 Graduate &#124; Audit &#124; Auckland | Auckland, Auckland, New Zealand | Not disclosed | [View & apply](https://aigradjobs.com/jobs/deloittenz-2027-graduate-audit-auckland-600000000166/) |
 | Highlightta | Software Engineer | New Zealand · Remote | $55K – $70K | [View & apply](https://aigradjobs.com/jobs/highlightta-software-engineer-6301e3d2-519/) |
-| Highlightta | Software Engineer | Brazil · Remote | $55K – $70K | [View & apply](https://aigradjobs.com/jobs/highlightta-software-engineer-2cb44200-03f/) |
-| Temus | IT Ops Engineer | Singapore | Not disclosed | [View & apply](https://aigradjobs.com/jobs/temus-it-ops-engineer-5481185008/) |
-| Evb | AI Video Evaluator | Remote, , OTHER · Remote | Not disclosed | [View & apply](https://aigradjobs.com/jobs/evb-ai-video-evaluator-744000166017/) |
-| Redventures | 2027 Launch Program: Data Science Intern &#124; RVPR | San Juan, PR | Not disclosed | [View & apply](https://aigradjobs.com/jobs/redventures-2027-launch-program-data-science-intern-rvpr-8247217/) |
-| Redventures | 2027 Launch Program: Data Science Intern | Charlotte, NC | $3,846.00 per bi-weekly pay period | [View & apply](https://aigradjobs.com/jobs/redventures-2027-launch-program-data-science-intern-8233284/) |
-| Chalk | Forward Deployed Engineer | NY | $170K – $280K | [View & apply](https://aigradjobs.com/jobs/chalk-forward-deployed-engineer-4daa8b14-53a/) |
-| Apptweak | Business Analyst Intern | Brussels, Brussels, Belgium | Not disclosed | [View & apply](https://aigradjobs.com/jobs/apptweak-business-analyst-intern-2873701/) |
-| Bostonengineeringcorporation | Software Engineer, Robotics and Full Stack Development | Waltham, MA, United States | $90,000 - $135,000 annually | [View & apply](https://aigradjobs.com/jobs/bostonengineeringcorporation-software-engineer-robotics-and-full-stack-development-744000167957/) |
-| Abacus | Engineer, Client Technology Staging | Mooresville, North Carolina, United States | Not disclosed | [View & apply](https://aigradjobs.com/jobs/abacus-engineer-client-technology-staging-8229956003/) |
-| Coreweave | Facilities Command Center Engineer I, Nights | Kenilworth, NJ | $91,000 to $121,000 | [View & apply](https://aigradjobs.com/jobs/coreweave-facilities-command-center-engineer-i-nights-4737322006/) |
-| Clera | Data Engineer | remote · Remote | $150K | [View & apply](https://aigradjobs.com/jobs/clera-data-engineer-ef7478e0-78f/) |
-| Clera | AI Engineering Intern | Munich | €20,000 to €30,000 annually | [View & apply](https://aigradjobs.com/jobs/clera-ai-engineering-intern-dffbd50d-bd5/) |
-| Clera | Founders Associate Intern | Berlin | €2,400 per month | [View & apply](https://aigradjobs.com/jobs/clera-founders-associate-intern-c8d13f78-c16/) |
 
 ## About
 
